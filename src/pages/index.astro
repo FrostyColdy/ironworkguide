@@ -5,75 +5,63 @@ import cities from '../data/cities.json';
 import { getCollection } from 'astro:content';
 import { SITE } from '../config';
 const guides = (await getCollection('guides')).sort((a, b) => +b.data.published - +a.data.published).slice(0, 6);
-const schema = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: SITE.name,
-  url: SITE.url,
-  description: SITE.tagline,
-};
+const schema = { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.tagline };
+const MAX = 150;
+const rows = [
+  { name: 'Wrought iron railing', note: 'stairs, porches, balconies', low: 65, high: 135, href: '/guides/wrought-iron-railing-cost/' },
+  { name: 'Wrought iron fence', note: '4 to 6 feet tall', low: 50, high: 85, href: '/guides/iron-and-aluminum-fence-cost/' },
+  { name: 'Aluminum fence', note: 'ornamental styles', low: 40, high: 75, href: '/guides/iron-and-aluminum-fence-cost/' },
+];
 ---
 <Base title={`${SITE.name}: Iron Railing, Gate & Fence Costs and Local Companies`} description="What iron railings, driveway gates and wrought iron or aluminum fences cost, how to choose, and a directory of local ironwork companies." schema={schema}>
   <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow" style="color:#d9b27a">Railings · Gates · Iron &amp; aluminum fence</p>
-      <h1>Know what your ironwork project should cost, and who to call.</h1>
-      <p>Real price ranges with sources, straight answers on materials, and a list of local railing, gate and iron fence companies.</p>
-      <div class="actions">
-        <a class="btn" href="/cost-calculator/">Estimate my cost</a>
-        <a class="btn btn-ghost" href="/directory/">Find a company</a>
+    <div class="wrap hero-grid">
+      <div>
+        <h1>What should your railing, gate or iron fence cost?</h1>
+        <p class="lede">Installed prices with sources, straight answers on materials, and the local companies that do the work.</p>
+        <div class="actions">
+          <a class="btn" href="/cost-calculator/">Estimate my project</a>
+          <a class="btn btn-line" href="/directory/">Find a company</a>
+        </div>
+      </div>
+      <div class="scale" role="figure" aria-label="Installed price per linear foot">
+        <h2>Installed price per linear foot</h2>
+        <p class="small">Typical national ranges, reviewed {SITE.lastReviewed}</p>
+        {rows.map((r) => (
+          <div class="scale-row">
+            <div class="label"><a href={r.href}>{r.name}</a><span>{r.note}</span></div>
+            <div class="track">
+              <div class="bar" style={`left:${(r.low / MAX) * 100}%;width:${((r.high - r.low) / MAX) * 100}%`}>${r.low}–${r.high}</div>
+            </div>
+          </div>
+        ))}
+        <div class="ticks"><span></span><div class="nums"><span>$0</span><span>$30</span><span>$60</span><span>$90</span><span>$120</span><span>$150</span></div></div>
+        <p class="small" style="margin:18px 0 0">Driveway gates are priced per gate: most automatic gates run $2,380 to $8,000 installed. <a href="/guides/driveway-gate-cost/">Gate costs</a></p>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <h2 style="margin-top:0">Typical installed prices</h2>
-      <table>
-        <thead><tr><th>Project</th><th>Typical range</th><th>Details</th></tr></thead>
-        <tbody>
-          <tr><td>Wrought iron railing</td><td>$65–$135 per linear foot</td><td><a href="/guides/wrought-iron-railing-cost/">Railing cost guide</a></td></tr>
-          <tr><td>Wrought iron fence (4–6 ft)</td><td>$50–$85 per linear foot</td><td><a href="/guides/iron-and-aluminum-fence-cost/">Fence cost guide</a></td></tr>
-          <tr><td>Ornamental aluminum fence</td><td>$40–$75 per linear foot</td><td><a href="/guides/iron-and-aluminum-fence-cost/">Fence cost guide</a></td></tr>
-          <tr><td>Automatic driveway gate</td><td>$2,380–$8,000 for most projects</td><td><a href="/guides/driveway-gate-cost/">Gate cost guide</a></td></tr>
-          <tr><td>Automatic gate repair</td><td>$550–$1,480 typical</td><td><a href="/guides/gate-repair-cost/">Gate repair guide</a></td></tr>
-        </tbody>
-      </table>
-      <p class="fineprint">National ranges from published cost data, reviewed {SITE.lastReviewed}. Sources are listed in each guide.</p>
-    </div>
-  </section>
-
-  <section style="padding-top:0">
-    <div class="wrap">
-      <h2>Find a company by city</h2>
-      <div class="grid">
+  <div class="wrap two-col">
+    <section class="section">
+      <h2>Find a company</h2>
+      <ul class="link-list">
         {cities.map((c) => (
-          <a class="card" href={`/directory/${c.slug}/`}>
-            <span class="eyebrow">{c.stateName}</span>
-            <h3>{c.city}</h3>
-            <p class="meta">{c.listings.length} companies</p>
-          </a>
+          <li><a href={`/directory/${c.slug}/`}><strong>{c.city}, {c.state}</strong><span class="count">{c.listings.length + c.partners.length} companies</span></a></li>
         ))}
-      </div>
-    </div>
-  </section>
-
-  <section style="padding-top:0">
-    <div class="wrap">
-      <h2>Latest guides</h2>
-      <div class="grid">
+      </ul>
+      <p class="small" style="margin-top:12px">More cities every month. Not listed? <a href="/get-quotes/">Send us your project</a> anyway.</p>
+    </section>
+    <section class="section">
+      <h2>Guides</h2>
+      <ul class="link-list">
         {guides.map((g) => (
-          <a class="card" href={`/guides/${g.id}/`}>
-            <span class="eyebrow">{g.data.category}</span>
-            <h3>{g.data.title}</h3>
-            <p class="meta">{g.data.description}</p>
-          </a>
+          <li><a href={`/guides/${g.id}/`}><span><strong>{g.data.title}</strong></span></a></li>
         ))}
-      </div>
-    </div>
-  </section>
+      </ul>
+    </section>
+  </div>
 
-  <section style="padding-top:0">
-    <div class="wrap narrow"><LeadForm /></div>
-  </section>
+  <div class="wrap" style="margin-top:40px">
+    <div class="read"><LeadForm /></div>
+  </div>
 </Base>

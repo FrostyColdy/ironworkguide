@@ -2,6 +2,10 @@
 
 Work top to bottom within each list. Tick `[x]` in the same pull request that adds the page. Add new ideas at the bottom of the right section. Monthly runs: see `CONTENT_PLAYBOOK.md`.
 
+## First priority next run
+
+- [ ] Add `website` for every existing listing whose official site can be confirmed (Atlanta, Houston, DFW, Philadelphia, NYC). Doesn't count toward the 8–12 pages.
+
 ## City directory pages (1–2 per month)
 
 - [x] Atlanta, GA

@@ -50,7 +50,7 @@ File name = URL slug, lowercase with hyphens, e.g. `cable-railing-cost.md` → `
 
 Add an object to `src/data/cities.json` with: `slug` (`city-st`), `city`, `state`, `stateName`, `metroLabel`, `areas` (6–10 real suburbs/neighborhoods), `intro` (2–3 sentences, genuinely local), `localNotes` (3 practical, locally specific tips, e.g. climate, HOA prevalence, historic districts, coastal corrosion), and `listings` (aim for 8–15 companies).
 
-Each listing: `name`, `area`, `services` (short tags), `summary` (one sentence, your own words, only facts from the source), `source` (URL where you found it). Prefer companies that clearly do railings, gates or ornamental/metal fence. Skip anything that looks closed or that you can't verify.
+Each listing: `name`, `area`, `services` (short tags), `summary` (one sentence, your own words, only facts from the source), `source` (URL where you found it). Add `website` (the company's own site, not a directory page) whenever you can confirm it; the page links to it. Prefer companies that clearly do railings, gates or ornamental/metal fence. Skip anything that looks closed or that you can't verify.
 
 ## Shipping
 

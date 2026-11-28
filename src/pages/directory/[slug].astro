@@ -9,21 +9,29 @@ export function getStaticPaths() {
   return cities.map((c) => ({ params: { slug: c.slug }, props: { c } }));
 }
 const { c } = Astro.props;
-const guides = (await getCollection('guides')).sort((a, b) => +b.data.published - +a.data.published).slice(0, 4);
+const guides = (await getCollection('guides')).sort((a, b) => +b.data.published - +a.data.published).slice(0, 5);
+const total = c.partners.length + c.listings.length;
 const title = `Iron Railing, Gate & Fence Companies in ${c.city}, ${c.state}`;
-const description = `${c.listings.length} ornamental iron, gate and railing companies serving ${c.metroLabel}, with local tips and typical costs. Updated ${SITE.lastReviewed}.`;
+const description = `${total} railing, gate and ornamental iron companies serving ${c.metroLabel}, with local tips and typical costs. Updated ${SITE.lastReviewed}.`;
 const pageUrl = `${SITE.url}/directory/${c.slug}/`;
+const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
 const schema = [
   {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: title,
     url: pageUrl,
-    numberOfItems: c.partners.length + c.listings.length,
-    itemListElement: [...c.partners, ...c.listings].map((l, i) => ({
+    numberOfItems: total,
+    itemListElement: [...c.partners, ...c.listings].map((l: any, i) => ({
       '@type': 'ListItem',
       position: i + 1,
-      item: { '@type': 'LocalBusiness', name: l.name, areaServed: l.area, description: l.summary },
+      item: {
+        '@type': 'LocalBusiness',
+        name: l.name,
+        areaServed: l.area,
+        description: l.summary,
+        ...(l.website ? { url: l.website } : {}),
+      },
     })),
   },
   {
@@ -38,68 +46,67 @@ const schema = [
 ---
 <Base title={title} description={description} schema={schema}>
   <div class="wrap">
-    <p class="breadcrumb"><a href="/directory/">Directory</a> › {c.city}</p>
-    <p class="eyebrow">{c.metroLabel} · Updated {SITE.lastReviewed}</p>
+    <p class="crumb"><a href="/directory/">Directory</a> / {c.city}</p>
     <h1>{title}</h1>
-    <p class="lede">{c.intro}</p>
-    <div class="answer">
-      <strong>Quick answer:</strong> {c.listings.length} companies in {c.metroLabel} are listed below, covering railings, driveway gates, gate repair and iron and aluminum fence. Service areas include {c.areas.slice(0, 6).join(', ')} and nearby. For typical prices, see our <a href="/guides/">cost guides</a> or run the <a href="/cost-calculator/">cost calculator</a>.
-    </div>
+    <p class="updated">{total} companies, updated {SITE.lastReviewed}</p>
+    <p class="answer">{c.intro}</p>
 
     {c.partners.length > 0 && (
-      <>
-        <h2>Featured partners in {c.city}</h2>
-        <p class="fineprint">Featured partners pay to receive project requests from this site. That's why they appear first. "Quote service" partners are run by the same team as Ironwork Guide and pass requests to local partner shops. <a href="/about/">How this works</a>.</p>
-        {c.partners.map((p) => (
-          <div class="listing featured">
-            <span class="badge">Featured partner · {p.type}</span>
+      <section class="partners" aria-labelledby="featured">
+        <h2 id="featured">Featured partners</h2>
+        <p class="disclose">Featured partners pay to receive project requests from this site, which is why they're listed first. Quote services are run by the same team as Ironwork Guide and send your request to a local partner shop. <a href="/about/">How this works</a></p>
+        {c.partners.map((p: any) => (
+          <article class="partner">
+            <p class="kind">Featured partner{p.type === 'Quote service' ? ', quote service' : ''}</p>
             <h3>{p.name}</h3>
-            <div class="area">{p.area}</div>
+            <p class="muted" style="margin:4px 0 8px">{p.area}</p>
             <p>{p.summary}</p>
-            <div>{p.services.map((s) => <span class="tag">{s}</span>)}</div>
-            <p style="margin-top:12px">
+            <p class="small" style="margin:0">Does: {p.services.join(', ')}</p>
+            <div class="actions">
               <a class="btn" href="#get-quotes">Request a quote</a>
-              {p.website && <a class="btn btn-ghost" style="margin-left:8px" href={p.website} rel="sponsored noopener" target="_blank">Visit website</a>}
-            </p>
-          </div>
+              {p.website && <a class="btn btn-line" href={p.website} rel="sponsored noopener" target="_blank">Visit {host(p.website)}</a>}
+            </div>
+          </article>
         ))}
-      </>
+      </section>
     )}
 
-    <h2>Companies serving {c.metroLabel}</h2>
-    <p class="fineprint">Listed in no particular order. Compiled from public business directories and company descriptions; we have not inspected anyone's work. Always check licenses, insurance and recent reviews before you hire. Own one of these businesses? <a href="/for-pros/">Claim or correct your listing</a>.</p>
-    {c.listings.map((l) => (
-      <div class="listing">
-        <h3>{l.name}</h3>
-        <div class="area">{l.area}</div>
-        <p>{l.summary}</p>
-        <div>{l.services.map((s) => <span class="tag">{s}</span>)}</div>
-      </div>
-    ))}
-
-    <h2>Before you hire in {c.city}</h2>
-    <ul>
-      {c.localNotes.map((n) => <li>{n}</li>)}
-    </ul>
-
-    <div class="cta-band">
-      <div>
-        <h2>Not sure who to call?</h2>
-        <p>Describe your project once and we will connect you with a company that serves your area.</p>
-      </div>
-      <a class="btn" href="#get-quotes">Get matched</a>
-    </div>
-
-    <LeadForm city={c.slug} heading={`Get quotes in ${c.city}`} />
-
-    <h2>Helpful guides</h2>
-    <div class="grid">
-      {guides.map((g) => (
-        <a class="card" href={`/guides/${g.id}/`}>
-          <span class="eyebrow">{g.data.category}</span>
-          <h3>{g.data.title}</h3>
-        </a>
+    <h2>All companies serving {c.metroLabel}</h2>
+    <p class="small read">Listed alphabetically. Compiled from public business listings and company descriptions. We haven't inspected anyone's work, so check licenses, insurance and recent reviews before you hire. Own one of these businesses? <a href="/for-pros/">Claim or correct your listing</a>.</p>
+    <div class="co-list">
+      {[...c.listings].sort((a: any, b: any) => a.name.localeCompare(b.name)).map((l: any) => (
+        <div class="co">
+          <div>
+            <h3>{l.name}</h3>
+            <div class="where">{l.area}</div>
+            {l.website && <div class="site"><a href={l.website} rel="nofollow noopener" target="_blank">{host(l.website)}</a></div>}
+          </div>
+          <div>
+            <p>{l.summary}</p>
+            <p class="does">Does: {l.services.join(', ')}</p>
+          </div>
+        </div>
       ))}
     </div>
+
+    <h2>Before you hire in {c.city}</h2>
+    <ul class="read">
+      {c.localNotes.map((n: string) => <li>{n}</li>)}
+    </ul>
+
+    <div class="cta-strip">
+      <div>
+        <h2>Not sure who to call?</h2>
+        <p>Describe the job once and we'll send it to a company that serves your area.</p>
+      </div>
+      <a class="btn" href="#get-quotes">Request quotes</a>
+    </div>
+
+    <div class="read"><LeadForm city={c.slug} heading={`Get quotes in ${c.city}`} /></div>
+
+    <h2>Cost guides</h2>
+    <ul class="link-list read">
+      {guides.map((g) => <li><a href={`/guides/${g.id}/`}><strong>{g.data.title}</strong></a></li>)}
+    </ul>
   </div>
 </Base>

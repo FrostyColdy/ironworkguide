@@ -1,11 +1,11 @@
 ---
 import { SITE, SERVICES } from '../config';
 interface Props { city?: string; service?: string; heading?: string; }
-const { city = '', service = '', heading = 'Get matched with a local ironwork pro' } = Astro.props;
+const { city = '', service = '', heading = 'Get quotes from a local ironwork company' } = Astro.props;
 ---
-<div class="card" id="get-quotes">
-  <h2 style="margin-top:0">{heading}</h2>
-  <p class="fineprint">Tell us about the project. We pass your request to a partner company that serves your area and does this type of work. Free, no obligation.</p>
+<div class="form-panel" id="get-quotes">
+  <h2>{heading}</h2>
+  <p class="muted">Describe the job once. We send it to a company that serves your ZIP code and does this kind of work. It's free.</p>
   <form class="stack" action={SITE.formAction} method="POST">
     <input type="hidden" name="_subject" value="New Ironwork Guide request" />
     <input type="hidden" name="_template" value="table" />
@@ -13,7 +13,7 @@ const { city = '', service = '', heading = 'Get matched with a local ironwork pr
     <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
     <input type="hidden" name="source_page" value={Astro.url.pathname} />
     <div class="row-2">
-      <label>Your name<input name="name" required autocomplete="name" /></label>
+      <label>Name<input name="name" required autocomplete="name" /></label>
       <label>Phone<input name="phone" type="tel" required autocomplete="tel" /></label>
     </div>
     <div class="row-2">
@@ -26,11 +26,11 @@ const { city = '', service = '', heading = 'Get matched with a local ironwork pr
         {SERVICES.map((s) => <option value={s} selected={s === service}>{s}</option>)}
       </select>
     </label>
-    <label>Project details (size, style, timing)
-      <textarea name="details" rows="3" placeholder="e.g. 20 ft of front stoop railing, black, would like it before spring"></textarea>
+    <label>About the job
+      <textarea name="details" rows="3" placeholder="Example: about 20 feet of front stoop railing, black, done before spring"></textarea>
     </label>
     {city && <input type="hidden" name="city_page" value={city} />}
-    <button class="btn" type="submit">Request quotes</button>
-    <p class="fineprint">By submitting, you agree that we may share your request with one partner company that serves your area so they can contact you about this project. See <a href="/about/">how this works</a>.</p>
+    <div><button class="btn" type="submit">Request quotes</button></div>
+    <p class="small">We share your request with one partner company that serves your area so they can contact you about this job. <a href="/about/">How this works</a>.</p>
   </form>
 </div>
