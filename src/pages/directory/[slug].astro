@@ -53,11 +53,11 @@ const schema = [
 
     {c.partners.length > 0 && (
       <section class="partners" aria-labelledby="featured">
-        <h2 id="featured">Featured partners</h2>
-        <p class="disclose">Featured partners pay to receive project requests from this site, which is why they're listed first. Quote services are run by the same team as Ironwork Guide and send your request to a local partner shop. <a href="/about/">How this works</a></p>
+        <h2 id="featured">Featured in {c.city}</h2>
+        <p class="disclose">Listed first: companies that pay to receive project requests from this site, and railing brands in our own network that work with local installers. <a href="/about/">How this works</a></p>
         {c.partners.map((p: any) => (
           <article class="partner">
-            <p class="kind">Featured partner{p.type === 'Quote service' ? ', quote service' : ''}</p>
+            <p class="kind">{p.type === 'Quote service' ? 'Our network' : 'Featured partner'}</p>
             <h3>{p.name}</h3>
             <p class="muted" style="margin:4px 0 8px">{p.area}</p>
             <p>{p.summary}</p>
