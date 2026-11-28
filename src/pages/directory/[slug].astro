@@ -19,8 +19,8 @@ const schema = [
     '@type': 'ItemList',
     name: title,
     url: pageUrl,
-    numberOfItems: c.listings.length,
-    itemListElement: c.listings.map((l, i) => ({
+    numberOfItems: c.partners.length + c.listings.length,
+    itemListElement: [...c.partners, ...c.listings].map((l, i) => ({
       '@type': 'ListItem',
       position: i + 1,
       item: { '@type': 'LocalBusiness', name: l.name, areaServed: l.area, description: l.summary },
@@ -45,6 +45,26 @@ const schema = [
     <div class="answer">
       <strong>Quick answer:</strong> {c.listings.length} companies in {c.metroLabel} are listed below, covering railings, driveway gates, gate repair and iron and aluminum fence. Service areas include {c.areas.slice(0, 6).join(', ')} and nearby. For typical prices, see our <a href="/guides/">cost guides</a> or run the <a href="/cost-calculator/">cost calculator</a>.
     </div>
+
+    {c.partners.length > 0 && (
+      <>
+        <h2>Featured partners in {c.city}</h2>
+        <p class="fineprint">Featured partners pay to receive project requests from this site. That's why they appear first. "Quote service" partners are run by the same team as Ironwork Guide and pass requests to local partner shops. <a href="/about/">How this works</a>.</p>
+        {c.partners.map((p) => (
+          <div class="listing featured">
+            <span class="badge">Featured partner · {p.type}</span>
+            <h3>{p.name}</h3>
+            <div class="area">{p.area}</div>
+            <p>{p.summary}</p>
+            <div>{p.services.map((s) => <span class="tag">{s}</span>)}</div>
+            <p style="margin-top:12px">
+              <a class="btn" href="#get-quotes">Request a quote</a>
+              {p.website && <a class="btn btn-ghost" style="margin-left:8px" href={p.website} rel="sponsored noopener" target="_blank">Visit website</a>}
+            </p>
+          </div>
+        ))}
+      </>
+    )}
 
     <h2>Companies serving {c.metroLabel}</h2>
     <p class="fineprint">Listed in no particular order. Compiled from public business directories and company descriptions; we have not inspected anyone's work. Always check licenses, insurance and recent reviews before you hire. Own one of these businesses? <a href="/for-pros/">Claim or correct your listing</a>.</p>
