@@ -1,6 +1,6 @@
-# Ironwork Guide: monthly content playbook
+# Ironwork Guide: weekly content playbook
 
-This file tells whoever (or whatever) runs the monthly content update exactly what to do. Read it fully before writing anything.
+This file tells whoever (or whatever) runs the weekly content update exactly what to do. Read it fully before writing anything.
 
 ## Goal
 
@@ -8,14 +8,14 @@ Build ironworkguide.com into the most useful, most-cited reference on the web fo
 
 Quality beats volume. Google penalizes sites that publish lots of thin or repetitive AI pages, and one bad batch can hurt the whole domain.
 
-## Each monthly run: what to produce
+## Each weekly run: what to produce
 
-**8–12 new or substantially updated pages**, in roughly this mix:
+The update runs **once a week**. Each run produces:
 
-1. **1–2 new city directory pages** (next unchecked cities in `CONTENT_BACKLOG.md`), added to `src/data/cities.json`.
-2. **5–8 new guides** (next unchecked items in `CONTENT_BACKLOG.md`), as markdown files in `src/content/guides/`.
-3. **1–2 refreshes** of the oldest existing guides: re-check every number against current sources, update tables, set `updated:` to today.
-4. Optionally, add a few more verified companies to existing city pages (doesn't count toward the 8–12).
+1. **1–2 new city directory pages**: the next unchecked major metros in `CONTENT_BACKLOG.md`, added to `src/data/cities.json` with `"partners": []`.
+2. **1–2 new guides** from `CONTENT_BACKLOG.md`, as markdown files in `src/content/guides/`.
+3. **Once a month (the first run of the month)**: refresh the 1–2 oldest guides. Re-check every number against current sources, update tables, set `updated:` to today.
+4. Optionally, add a few more verified companies or `website` links to existing city pages.
 
 Then: tick the finished items in `CONTENT_BACKLOG.md`, set `lastReviewed` in `src/config.ts` to the current month, add any new pages to `public/llms.txt`, run `npm run build`, and open a pull request (see "Shipping").
 
@@ -55,8 +55,8 @@ Each listing: `name`, `area`, `services` (short tags), `summary` (one sentence, 
 ## Shipping
 
 1. `npm install` (first time) then `npm run build`. Fix any errors. The build must pass.
-2. Create a branch `content/YYYY-MM`, commit, push.
-3. Open a pull request titled `Monthly content: <Month YYYY>`. In the description, list every new and updated page with a one-line summary, and list anything you skipped and why.
+2. Create a branch `content/YYYY-MM-DD`, commit, push.
+3. Open a pull request titled `Weekly content: <Month D, YYYY>`. In the description, list every new and updated page with a one-line summary, and list anything you skipped and why.
 4. Do **not** merge. Cody reviews and merges; merging publishes the site.
 
 ## Ideas for original data (high value, do when possible)

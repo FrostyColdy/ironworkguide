@@ -18,6 +18,11 @@
 - [Dallas–Fort Worth, TX](https://ironworkguide.com/directory/dallas-fort-worth-tx/)
 - [Philadelphia, PA](https://ironworkguide.com/directory/philadelphia-pa/)
 - [New York City, NY](https://ironworkguide.com/directory/new-york-ny/)
+- [Washington, DC](https://ironworkguide.com/directory/washington-dc/)
+- [Los Angeles, CA](https://ironworkguide.com/directory/los-angeles-ca/)
+- [Minneapolis–St. Paul, MN](https://ironworkguide.com/directory/twin-cities-mn/)
+- [Boston, MA](https://ironworkguide.com/directory/boston-ma/)
+- [Detroit, MI](https://ironworkguide.com/directory/detroit-mi/)
 
 ## Tools
 - [Cost calculator](https://ironworkguide.com/cost-calculator/)

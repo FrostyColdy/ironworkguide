@@ -6,7 +6,7 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 
 - [ ] Add `website` for every existing listing whose official site can be confirmed (Atlanta, Houston, DFW, Philadelphia, NYC). Doesn't count toward the 8–12 pages.
 
-## City directory pages (1–2 per month)
+## City directory pages (1–2 per week)
 
 - [x] Atlanta, GA
 - [x] Houston, TX
@@ -26,15 +26,35 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 - [ ] Charleston, SC
 - [ ] Savannah, GA
 - [ ] New Orleans, LA
-- [ ] Washington, DC (metro)
+- [x] Washington, DC (metro)
 - [ ] Baltimore, MD
-- [ ] Boston, MA
+- [x] Boston, MA
 - [ ] Chicago, IL
-- [ ] Los Angeles, CA
+- [x] Los Angeles, CA
 - [ ] San Diego, CA
 - [ ] Las Vegas, NV
 - [ ] Denver, CO
 - [ ] Jacksonville, FL
+- [x] Minneapolis–St. Paul, MN
+- [x] Detroit, MI
+- [ ] Seattle, WA
+- [ ] Portland, OR
+- [ ] Kansas City, MO
+- [ ] St. Louis, MO
+- [ ] Columbus, OH
+- [ ] Cleveland, OH
+- [ ] Pittsburgh, PA
+- [ ] Indianapolis, IN
+- [ ] Salt Lake City, UT
+- [ ] Sacramento, CA
+- [ ] San Francisco Bay Area, CA
+- [ ] Richmond, VA
+- [ ] Birmingham, AL
+- [ ] Oklahoma City, OK
+- [ ] Milwaukee, WI
+- [ ] Cincinnati, OH
+- [ ] Louisville, KY
+- [ ] Memphis, TN
 - [ ] Northern New Jersey
 - [ ] Long Island, NY
 
