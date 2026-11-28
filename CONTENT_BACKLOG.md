@@ -1,0 +1,104 @@
+# Content backlog
+
+Work top to bottom within each list. Tick `[x]` in the same pull request that adds the page. Add new ideas at the bottom of the right section. Monthly runs: see `CONTENT_PLAYBOOK.md`.
+
+## City directory pages (1–2 per month)
+
+- [x] Atlanta, GA
+- [x] Houston, TX
+- [x] Dallas–Fort Worth, TX
+- [x] Philadelphia, PA
+- [x] New York City, NY
+- [ ] Charlotte, NC
+- [ ] Miami–Fort Lauderdale, FL
+- [ ] San Antonio, TX
+- [ ] Austin, TX
+- [ ] Phoenix, AZ
+- [ ] Tampa, FL
+- [ ] Orlando, FL
+- [ ] Nashville, TN
+- [ ] Raleigh–Durham, NC
+- [ ] Greenville–Spartanburg, SC
+- [ ] Charleston, SC
+- [ ] Savannah, GA
+- [ ] New Orleans, LA
+- [ ] Washington, DC (metro)
+- [ ] Baltimore, MD
+- [ ] Boston, MA
+- [ ] Chicago, IL
+- [ ] Los Angeles, CA
+- [ ] San Diego, CA
+- [ ] Las Vegas, NV
+- [ ] Denver, CO
+- [ ] Jacksonville, FL
+- [ ] Northern New Jersey
+- [ ] Long Island, NY
+
+## Cost guides
+
+- [x] Wrought iron railing cost
+- [x] Wrought iron vs. aluminum fence cost
+- [x] Driveway gate cost
+- [x] Gate repair cost
+- [ ] Cable railing cost (per foot, deck and stair)
+- [ ] Glass railing cost
+- [ ] Aluminum railing cost
+- [ ] Stainless steel railing cost
+- [ ] Front porch / stoop railing cost
+- [ ] Balcony railing cost
+- [ ] Spiral staircase cost
+- [ ] Gate opener cost (swing vs. slide, solar vs. hardwired)
+- [ ] Sliding driveway gate cost
+- [ ] Wrought iron gate cost (walk gates and garden gates)
+- [ ] Pool fence cost (aluminum and iron)
+- [ ] Window guard / security bar cost
+- [ ] Iron railing repair and restoration cost
+- [ ] Wrought iron fence repair and repainting cost
+- [ ] Powder coating vs. galvanizing cost
+- [ ] Iron front door / security door cost
+- [ ] Gate access control cost (keypads, intercoms, app control)
+- [ ] Custom ironwork cost: what makes hand-forged work expensive
+
+## Comparisons
+
+- [ ] Wrought iron vs. aluminum railing
+- [ ] Cable railing vs. glass railing
+- [ ] Swing vs. sliding driveway gates
+- [ ] Solar vs. hardwired gate openers
+- [ ] Wrought iron vs. steel vs. aluminum fence
+- [ ] Powder coating vs. galvanizing vs. paint
+- [ ] Custom fabrication vs. prefab railing sections
+- [ ] Iron fence vs. vinyl or wood fence (for front yards)
+
+## How to choose / hiring
+
+- [x] How to hire an ironwork contractor (12 questions)
+- [ ] How to measure for a railing or fence (linear feet)
+- [ ] What to put in an ironwork contract
+- [ ] How long does custom ironwork take?
+- [ ] Choosing a driveway gate: size, style, clearance
+- [ ] Choosing railing for a historic home
+
+## Codes & permits
+
+- [ ] Residential railing height and baluster spacing rules (IRC overview)
+- [ ] Pool barrier and gate requirements (overview)
+- [ ] Do you need a permit for a fence or driveway gate?
+- [ ] NYC railings, stoops and DOB permits
+- [ ] Philadelphia historic district rules for ironwork
+- [ ] Automatic gate safety standards (UL 325 / ASTM F2200 overview)
+
+## Repair & maintenance
+
+- [ ] How to fix rust on wrought iron railings and fences
+- [ ] Automatic gate not closing: troubleshooting guide
+- [ ] How often to service an automatic gate
+- [ ] Repainting wrought iron: DIY vs. pro
+- [ ] Fixing a sagging iron gate
+
+## Styles
+
+- [ ] Wrought iron railing styles (with photos once partners provide them)
+- [ ] Driveway gate styles
+- [ ] Modern metal railing ideas
+- [ ] Iron fence styles: spear top, flat top, puppy picket

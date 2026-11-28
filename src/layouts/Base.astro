@@ -1,0 +1,86 @@
+---
+import '../styles/global.css';
+import { SITE } from '../config';
+import cities from '../data/cities.json';
+
+interface Props {
+  title: string;
+  description: string;
+  schema?: object | object[];
+  noindex?: boolean;
+}
+const { title, description, schema, noindex = false } = Astro.props;
+const canonical = new URL(Astro.url.pathname, SITE.url).toString();
+const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: SITE.name,
+  url: SITE.url,
+  description: SITE.tagline,
+};
+const schemas = [orgSchema, ...(schema ? (Array.isArray(schema) ? schema : [schema]) : [])];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="logo" href="/"><span class="logo-mark">I</span> {SITE.name}</a>
+        <nav class="nav" aria-label="Main">
+          <a href="/guides/">Guides</a>
+          <a href="/directory/">Directory</a>
+          <a href="/cost-calculator/">Cost calculator</a>
+          <a class="hide-sm" href="/for-pros/">For pros</a>
+          <a class="btn" href="/get-quotes/">Get quotes</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-cols">
+          <div>
+            <h4>{SITE.name}</h4>
+            <p>{SITE.tagline}</p>
+          </div>
+          <div>
+            <h4>Directory</h4>
+            <ul>
+              {cities.map((c) => <li><a href={`/directory/${c.slug}/`}>{c.city}</a></li>)}
+            </ul>
+          </div>
+          <div>
+            <h4>Site</h4>
+            <ul>
+              <li><a href="/guides/">All guides</a></li>
+              <li><a href="/cost-calculator/">Cost calculator</a></li>
+              <li><a href="/get-quotes/">Get matched with a pro</a></li>
+              <li><a href="/for-pros/">Claim or update a listing</a></li>
+              <li><a href="/about/">About &amp; how we make money</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="fineprint" style="margin-top:24px;color:#8c949a">© {new Date().getFullYear()} {SITE.name}. Prices are ranges compiled from published sources and are not quotes. Listings come from public business information; we do not endorse any company.</p>
+      </div>
+    </footer>
+  </body>
+</html>

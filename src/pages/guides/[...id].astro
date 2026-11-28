@@ -1,0 +1,78 @@
+---
+import Base from '../../layouts/Base.astro';
+import LeadForm from '../../components/LeadForm.astro';
+import { getCollection, render } from 'astro:content';
+import cities from '../../data/cities.json';
+import { SITE } from '../../config';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides');
+  return guides.map((g) => ({ params: { id: g.id }, props: { g } }));
+}
+const { g } = Astro.props;
+const { Content } = await render(g);
+const d = g.data;
+const fmt = (dt: Date) => dt.toLocaleDateString('en-US', { year: 'numeric', month: 'long', timeZone: 'UTC' });
+const related = cities.filter((c) => (d.cities ?? cities.map((x) => x.slug)).includes(c.slug));
+const url = `${SITE.url}/guides/${g.id}/`;
+const schema: object[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: d.title,
+    description: d.description,
+    datePublished: d.published.toISOString(),
+    dateModified: (d.updated ?? d.published).toISOString(),
+    mainEntityOfPage: url,
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Guides', item: `${SITE.url}/guides/` },
+      { '@type': 'ListItem', position: 2, name: d.title, item: url },
+    ],
+  },
+];
+if (d.faqs?.length) {
+  schema.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: d.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  });
+}
+---
+<Base title={d.title} description={d.description} schema={schema}>
+  <div class="wrap narrow">
+    <p class="breadcrumb"><a href="/guides/">Guides</a> › {d.category}</p>
+    <p class="eyebrow">{d.category}</p>
+    <h1>{d.title}</h1>
+    <p class="meta">Published {fmt(d.published)}{d.updated && ` · Updated ${fmt(d.updated)}`}</p>
+    <div class="answer"><strong>Quick answer:</strong> {d.quickAnswer}</div>
+    <article class="article">
+      <Content />
+      {d.faqs?.length && (
+        <>
+          <h2>Frequently asked questions</h2>
+          <dl class="faq">
+            {d.faqs.map((f) => (<><dt>{f.q}</dt><dd>{f.a}</dd></>))}
+          </dl>
+        </>
+      )}
+      <h2>Sources</h2>
+      <ol class="sources">
+        {d.sources.map((s) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.title}</a></li>)}
+      </ol>
+      <p class="fineprint">Prices are national ranges from the sources above and change with location, materials and design. They are not quotes. Get two or three written estimates before you hire.</p>
+    </article>
+
+    <h2>Find a company near you</h2>
+    <div class="grid">
+      {related.map((c) => (
+        <a class="card" href={`/directory/${c.slug}/`}><h3>{c.city}</h3><p class="meta">{c.listings.length} companies</p></a>
+      ))}
+    </div>
+    <div style="margin-top:28px"><LeadForm /></div>
+  </div>
+</Base>

@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro';
+import LeadForm from '../components/LeadForm.astro';
+import { SITE } from '../config';
+// Installed price ranges. Each one comes from a source listed on the page.
+const materials = [
+  { id: 'railing', label: 'Wrought iron railing (stairs, porch, balcony)', low: 65, high: 135, note: 'HomeGuide: $65–$135 per linear foot installed.' },
+  { id: 'ironfence', label: 'Wrought iron fence (4–6 ft tall)', low: 50, high: 85, note: 'HomeGuide: $50–$85 per linear foot installed for 4–6 ft heights.' },
+  { id: 'alfence', label: 'Ornamental aluminum fence', low: 40, high: 75, note: 'HomeGuide: $40–$75 per linear foot installed for ornamental aluminum.' },
+];
+const gates = [
+  { id: 'none', label: 'No gate', low: 0, high: 0 },
+  { id: 'manual', label: 'Manual driveway gate', low: 875, high: 3823, note: 'Angi/HomeAdvisor via Bob Vila: about $875–$3,823 typical.' },
+  { id: 'auto', label: 'Automatic driveway gate (gate + opener)', low: 2380, high: 8000, note: 'Angi: most homeowners spend $2,380–$8,000.' },
+  { id: 'opener', label: 'Add an opener to an existing gate', low: 400, high: 5500, note: 'HomeGuide: $400–$5,500 to automate an existing gate.' },
+];
+---
+<Base title="Iron Railing, Fence & Gate Cost Calculator" description="Estimate what an iron railing, wrought iron or aluminum fence, or driveway gate will cost, using published installed price ranges.">
+  <div class="wrap narrow">
+    <p class="eyebrow" style="margin-top:28px">Calculator · Ranges reviewed {SITE.lastReviewed}</p>
+    <h1>Ironwork cost calculator</h1>
+    <p class="lede">A quick ballpark for railings, metal fence and driveway gates, before you call anyone.</p>
+    <div class="card">
+      <form class="stack" id="calc" onsubmit="return false">
+        <label>What are you installing?
+          <select id="mat">
+            {materials.map((m) => <option value={m.id} data-low={m.low} data-high={m.high}>{m.label}</option>)}
+          </select>
+        </label>
+        <label>Length in linear feet
+          <input id="len" type="number" min="0" step="1" value="25" inputmode="numeric" />
+        </label>
+        <label>Driveway gate
+          <select id="gate">
+            {gates.map((g) => <option value={g.id} data-low={g.low} data-high={g.high}>{g.label}</option>)}
+          </select>
+        </label>
+      </form>
+      <div class="calc-result" aria-live="polite">
+        <div class="meta">Estimated installed cost</div>
+        <div class="big" id="out">—</div>
+        <div class="fineprint" id="breakdown"></div>
+      </div>
+    </div>
+    <h2>Where these numbers come from</h2>
+    <ul>
+      {materials.map((m) => <li><strong>{m.label}:</strong> {m.note}</li>)}
+      {gates.filter((g) => g.note).map((g) => <li><strong>{g.label}:</strong> {g.note}</li>)}
+    </ul>
+    <p class="fineprint">These are national ranges, not quotes. Custom designs, hand-forged work, permits, removal of old fence or railing, slopes and access can push the price higher. See the full <a href="/guides/">cost guides</a> for details and sources.</p>
+    <div style="margin-top:28px"><LeadForm heading="Get exact quotes from a local pro" /></div>
+  </div>
+  <script is:inline>
+    (function () {
+      var fmt = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
+      var mat = document.getElementById('mat'), len = document.getElementById('len'), gate = document.getElementById('gate');
+      var out = document.getElementById('out'), br = document.getElementById('breakdown');
+      function calc() {
+        var m = mat.options[mat.selectedIndex], g = gate.options[gate.selectedIndex];
+        var ft = Math.max(0, parseFloat(len.value) || 0);
+        var lo = ft * +m.dataset.low + +g.dataset.low, hi = ft * +m.dataset.high + +g.dataset.high;
+        out.textContent = (lo === 0 && hi === 0) ? '—' : fmt(lo) + ' – ' + fmt(hi);
+        br.textContent = ft + ' ft × $' + m.dataset.low + '–$' + m.dataset.high + ' per ft' + (+g.dataset.high ? ' + gate ' + fmt(+g.dataset.low) + '–' + fmt(+g.dataset.high) : '');
+      }
+      [mat, len, gate].forEach(function (el) { el.addEventListener('input', calc); el.addEventListener('change', calc); });
+      calc();
+    })();
+  </script>
+</Base>

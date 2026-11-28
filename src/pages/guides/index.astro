@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const guides = (await getCollection('guides')).sort((a, b) => +(b.data.updated ?? b.data.published) - +(a.data.updated ?? a.data.published));
+const categories = [...new Set(guides.map((g) => g.data.category))];
+---
+<Base title="Ironwork Guides: Costs, Comparisons & How to Hire" description="Plain-English guides to iron railings, driveway gates, gate repair and iron and aluminum fence: what they cost, how they compare and how to hire.">
+  <div class="wrap">
+    <h1 style="margin-top:28px">Guides</h1>
+    <p class="lede">What railings, gates and metal fences cost, how the options compare, and what to ask before you hire.</p>
+    {categories.map((cat) => (
+      <section style="padding:12px 0">
+        <h2>{cat}</h2>
+        <div class="grid">
+          {guides.filter((g) => g.data.category === cat).map((g) => (
+            <a class="card" href={`/guides/${g.id}/`}>
+              <h3>{g.data.title}</h3>
+              <p class="meta">{g.data.description}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>

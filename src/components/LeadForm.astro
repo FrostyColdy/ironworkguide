@@ -1,0 +1,36 @@
+---
+import { SITE, SERVICES } from '../config';
+interface Props { city?: string; service?: string; heading?: string; }
+const { city = '', service = '', heading = 'Get matched with a local ironwork pro' } = Astro.props;
+---
+<div class="card" id="get-quotes">
+  <h2 style="margin-top:0">{heading}</h2>
+  <p class="fineprint">Tell us about the project. We pass your request to a partner company that serves your area and does this type of work. Free, no obligation.</p>
+  <form class="stack" action={SITE.formAction} method="POST">
+    <input type="hidden" name="_subject" value="New Ironwork Guide request" />
+    <input type="hidden" name="_template" value="table" />
+    <input type="hidden" name="_next" value={`${SITE.url}/thanks/`} />
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+    <input type="hidden" name="source_page" value={Astro.url.pathname} />
+    <div class="row-2">
+      <label>Your name<input name="name" required autocomplete="name" /></label>
+      <label>Phone<input name="phone" type="tel" required autocomplete="tel" /></label>
+    </div>
+    <div class="row-2">
+      <label>Email<input name="email" type="email" autocomplete="email" /></label>
+      <label>ZIP code<input name="zip" required inputmode="numeric" pattern="[0-9]{5}" autocomplete="postal-code" /></label>
+    </div>
+    <label>What do you need?
+      <select name="service" required>
+        <option value="">Choose one</option>
+        {SERVICES.map((s) => <option value={s} selected={s === service}>{s}</option>)}
+      </select>
+    </label>
+    <label>Project details (size, style, timing)
+      <textarea name="details" rows="3" placeholder="e.g. 20 ft of front stoop railing, black, would like it before spring"></textarea>
+    </label>
+    {city && <input type="hidden" name="city_page" value={city} />}
+    <button class="btn" type="submit">Request quotes</button>
+    <p class="fineprint">By submitting, you agree that we may share your request with one partner company that serves your area so they can contact you about this project. See <a href="/about/">how this works</a>.</p>
+  </form>
+</div>

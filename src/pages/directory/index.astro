@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import cities from '../../data/cities.json';
+import { SITE } from '../../config';
+const total = cities.reduce((n, c) => n + c.listings.length, 0);
+---
+<Base title="Ironwork Company Directory: Railings, Gates & Iron Fence by City" description={`Find iron railing, driveway gate and ornamental fence companies by city. ${total} companies across ${cities.length} metro areas.`}>
+  <div class="wrap">
+    <p class="eyebrow" style="margin-top:28px">Directory · Updated {SITE.lastReviewed}</p>
+    <h1>Find an ironwork company near you</h1>
+    <p class="lede">Railing, gate and ornamental fence companies by metro area. We add new cities regularly.</p>
+    <div class="grid" style="margin-top:24px">
+      {cities.map((c) => (
+        <a class="card" href={`/directory/${c.slug}/`}>
+          <span class="eyebrow">{c.stateName}</span>
+          <h3>{c.city}</h3>
+          <p class="meta">{c.listings.length} companies · {c.areas.slice(0, 3).join(', ')}…</p>
+        </a>
+      ))}
+    </div>
+    <p class="fineprint" style="margin-top:24px">Don't see your city? <a href="/get-quotes/">Tell us about your project</a> and we'll try to connect you with a company that serves your area.</p>
+  </div>
+</Base>

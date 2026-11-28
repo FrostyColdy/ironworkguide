@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config';
+---
+<Base title="For Ironwork Companies: Claim Your Listing" description="Own a railing, gate or ornamental iron company? Claim or correct your free listing, or ask about becoming a partner in your area.">
+  <div class="wrap narrow">
+    <h1 style="margin-top:28px">For ironwork companies</h1>
+    <p class="lede">Listings are free. If your company is listed, you can correct it or add details. If it isn't, you can ask to be added.</p>
+    <div class="card">
+      <h2 style="margin-top:0">Claim, correct or add a listing</h2>
+      <form class="stack" action={SITE.formAction} method="POST">
+        <input type="hidden" name="_subject" value="Ironwork Guide listing request" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_next" value={`${SITE.url}/thanks/`} />
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+        <div class="row-2">
+          <label>Company name<input name="company" required /></label>
+          <label>Your name<input name="name" required /></label>
+        </div>
+        <div class="row-2">
+          <label>Phone<input name="phone" type="tel" required /></label>
+          <label>Email<input name="email" type="email" required /></label>
+        </div>
+        <label>City / metro you serve<input name="metro" required /></label>
+        <label>Request
+          <select name="request" required>
+            <option value="">Choose one</option>
+            <option>Claim my listing</option>
+            <option>Correct my listing</option>
+            <option>Add my company</option>
+            <option>Remove my listing</option>
+            <option>Ask about becoming a featured partner</option>
+          </select>
+        </label>
+        <label>Details<textarea name="details" rows="3" placeholder="Services, areas served, website, anything to fix"></textarea></label>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </div>
+    <h2>Featured partners</h2>
+    <p>In each metro we work with a small number of partner companies. Partners receive the project requests homeowners send through this site and are clearly labeled "Featured partner" wherever they appear. Partner status never changes how other companies are described.</p>
+  </div>
+</Base>
