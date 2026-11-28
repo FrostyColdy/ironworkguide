@@ -590,7 +590,22 @@
         "source": "https://www.houzz.co.nz/professionals/blacksmiths-and-welders/delaware-county-pa-us-probr0-bo~t_11960~r_5186677"
       }
     ],
-    "partners": []
+    "partners": [
+      {
+        "name": "Philly Railing Pros",
+        "type": "Quote service",
+        "area": "Philadelphia metro",
+        "services": [
+          "Wrought iron railings",
+          "Stainless steel railings",
+          "Aluminum railings",
+          "Commercial & ADA handrails",
+          "Custom gates"
+        ],
+        "summary": "Railing quote service for the Philadelphia area covering wrought iron, stainless and aluminum railings, commercial and ADA handrails, and custom gates.",
+        "website": "https://www.phillyrailingpros.com/"
+      }
+    ]
   },
   {
     "slug": "new-york-ny",
@@ -706,21 +721,6 @@
         ],
         "summary": "Miscellaneous and ornamental ironwork: railings, fences and gates, steel stairs, window guards and security doors.",
         "source": "https://www.thebluebook.com/iProView/800560"
-      },
-      {
-        "name": "European Custom Iron",
-        "area": "Glendale, Queens",
-        "services": [
-          "Iron railings",
-          "Gates",
-          "Stairs",
-          "Iron doors",
-          "Fire escapes",
-          "Restoration"
-        ],
-        "summary": "Queens shop that forges railings, gates, staircases, doors and fire escape repairs in-house, plus historic restoration, installed across the boroughs.",
-        "source": "https://europeancustomiron.com/",
-        "website": "https://europeancustomiron.com/"
       }
     ],
     "partners": [
@@ -736,6 +736,21 @@
         ],
         "summary": "Railing quote service for New York City covering wrought iron, stainless and aluminum railings, brownstone stoops and commercial handrails.",
         "website": "https://www.railingsnyc.com/"
+      },
+      {
+        "name": "European Custom Iron",
+        "type": "Ironwork company",
+        "area": "Glendale, Queens, serving all five boroughs",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Stairs",
+          "Iron doors",
+          "Fire escapes",
+          "Restoration"
+        ],
+        "summary": "Queens shop that forges railings, gates, staircases, doors and fire escape repairs in-house, plus historic restoration, installed across the boroughs.",
+        "website": "https://europeancustomiron.com/"
       }
     ]
   },
