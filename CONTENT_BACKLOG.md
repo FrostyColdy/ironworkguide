@@ -5,6 +5,7 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 ## First priority next run
 
 - [ ] Add `website` for every existing listing whose official site can be confirmed (Atlanta, Houston, DFW, Philadelphia, NYC). Doesn't count toward the 8–12 pages.
+  - Progress (Dec 2, 2026): 14 added (8 Atlanta, 6 Houston). Still to do: DFW, Philadelphia and NYC, plus 4 Atlanta and 4 Houston listings with no confirmable site. Candidate sites from directories are listed in the Dec 2 pull request; they couldn't be opened during the run.
 
 ## City directory pages (1–2 per week)
 
@@ -13,8 +14,8 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 - [x] Dallas–Fort Worth, TX
 - [x] Philadelphia, PA
 - [x] New York City, NY
-- [ ] Charlotte, NC
-- [ ] Miami–Fort Lauderdale, FL
+- [x] Charlotte, NC
+- [x] Miami–Fort Lauderdale, FL
 - [ ] San Antonio, TX
 - [ ] Austin, TX
 - [ ] Phoenix, AZ
@@ -64,8 +65,8 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 - [x] Wrought iron vs. aluminum fence cost
 - [x] Driveway gate cost
 - [x] Gate repair cost
-- [ ] Cable railing cost (per foot, deck and stair)
-- [ ] Glass railing cost
+- [x] Cable railing cost (per foot, deck and stair)
+- [x] Glass railing cost
 - [ ] Aluminum railing cost
 - [ ] Stainless steel railing cost
 - [ ] Front porch / stoop railing cost
