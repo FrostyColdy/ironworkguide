@@ -10,7 +10,7 @@ export const SITE = {
   // confirmation email to this address — click it once and the form is live.
   leadEmail: 'cody@aimrev.com',
   formAction: 'https://formsubmit.co/cody@aimrev.com',
-  lastReviewed: 'November 2026',
+  lastReviewed: 'December 2026',
 };
 
 export const SERVICES = [

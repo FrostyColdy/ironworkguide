@@ -3,11 +3,11 @@ import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
 ---
 <Base title="For Ironwork Companies: Claim Your Listing" description="Own a railing, gate or ornamental iron company? Claim or correct your free listing, or ask about becoming a partner in your area.">
-  <div class="wrap narrow">
+  <div class="wrap read">
     <h1 style="margin-top:28px">For ironwork companies</h1>
     <p class="lede">Listings are free. If your company is listed, you can correct it or add details. If it isn't, you can ask to be added.</p>
-    <div class="card">
-      <h2 style="margin-top:0">Claim, correct or add a listing</h2>
+    <div class="form-panel">
+      <h2>Claim, correct or add a listing</h2>
       <form class="stack" action={SITE.formAction} method="POST">
         <input type="hidden" name="_subject" value="Ironwork Guide listing request" />
         <input type="hidden" name="_template" value="table" />

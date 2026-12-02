@@ -2,15 +2,20 @@
 
 Work top to bottom within each list. Tick `[x]` in the same pull request that adds the page. Add new ideas at the bottom of the right section. Monthly runs: see `CONTENT_PLAYBOOK.md`.
 
-## City directory pages (1–2 per month)
+## First priority next run
+
+- [ ] Add `website` for every existing listing whose official site can be confirmed (Atlanta, Houston, DFW, Philadelphia, NYC). Doesn't count toward the 8–12 pages.
+  - Progress (Dec 2, 2026): 14 added (8 Atlanta, 6 Houston). Still to do: DFW, Philadelphia and NYC, plus 4 Atlanta and 4 Houston listings with no confirmable site. Candidate sites from directories are listed in the Dec 2 pull request; they couldn't be opened during the run.
+
+## City directory pages (1–2 per week)
 
 - [x] Atlanta, GA
 - [x] Houston, TX
 - [x] Dallas–Fort Worth, TX
 - [x] Philadelphia, PA
 - [x] New York City, NY
-- [ ] Charlotte, NC
-- [ ] Miami–Fort Lauderdale, FL
+- [x] Charlotte, NC
+- [x] Miami–Fort Lauderdale, FL
 - [ ] San Antonio, TX
 - [ ] Austin, TX
 - [ ] Phoenix, AZ
@@ -22,15 +27,35 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 - [ ] Charleston, SC
 - [ ] Savannah, GA
 - [ ] New Orleans, LA
-- [ ] Washington, DC (metro)
+- [x] Washington, DC (metro)
 - [ ] Baltimore, MD
-- [ ] Boston, MA
+- [x] Boston, MA
 - [ ] Chicago, IL
-- [ ] Los Angeles, CA
+- [x] Los Angeles, CA
 - [ ] San Diego, CA
 - [ ] Las Vegas, NV
 - [ ] Denver, CO
 - [ ] Jacksonville, FL
+- [x] Minneapolis–St. Paul, MN
+- [x] Detroit, MI
+- [ ] Seattle, WA
+- [ ] Portland, OR
+- [ ] Kansas City, MO
+- [ ] St. Louis, MO
+- [ ] Columbus, OH
+- [ ] Cleveland, OH
+- [ ] Pittsburgh, PA
+- [ ] Indianapolis, IN
+- [ ] Salt Lake City, UT
+- [ ] Sacramento, CA
+- [ ] San Francisco Bay Area, CA
+- [ ] Richmond, VA
+- [ ] Birmingham, AL
+- [ ] Oklahoma City, OK
+- [ ] Milwaukee, WI
+- [ ] Cincinnati, OH
+- [ ] Louisville, KY
+- [ ] Memphis, TN
 - [ ] Northern New Jersey
 - [ ] Long Island, NY
 
@@ -40,8 +65,8 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 - [x] Wrought iron vs. aluminum fence cost
 - [x] Driveway gate cost
 - [x] Gate repair cost
-- [ ] Cable railing cost (per foot, deck and stair)
-- [ ] Glass railing cost
+- [x] Cable railing cost (per foot, deck and stair)
+- [x] Glass railing cost
 - [ ] Aluminum railing cost
 - [ ] Stainless steel railing cost
 - [ ] Front porch / stoop railing cost
