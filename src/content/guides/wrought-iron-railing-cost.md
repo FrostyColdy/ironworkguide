@@ -1,6 +1,6 @@
 ---
 title: "Wrought Iron Railing Cost: Prices per Foot and What Drives Them"
-description: "Wrought iron railings typically cost $65–$135 per linear foot installed, or about $1,600–$3,400 for a 25-foot stair railing. Here's what changes the price."
+description: "Wrought iron railings typically cost $65–$135 per linear foot installed, or about $1,600–$3,400 for a 25-foot stair railing. Prices by finish and what pushes them up."
 category: "Cost guide"
 published: 2026-11-27
 quickAnswer: "Wrought iron railings typically cost $65 to $135 per linear foot installed. A common 25-foot stair railing runs about $1,600 to $3,400 in total, with most projects landing between $700 and $4,600 depending on length, design and location."

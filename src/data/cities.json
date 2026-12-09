@@ -5,26 +5,192 @@
     "state": "GA",
     "stateName": "Georgia",
     "metroLabel": "Metro Atlanta",
-    "areas": ["Atlanta", "Marietta", "Smyrna", "Alpharetta", "Roswell", "Sandy Springs", "Dunwoody", "Lilburn", "Norcross", "Decatur"],
-    "intro": "Metro Atlanta has a deep bench of iron shops, from one-truck welders to fabricators with showrooms. Homeowners here most often hire for driveway gates, iron and aluminum fences around pools and yards, and porch and stair railings. Hilly lots, heavy tree cover and HOA design rules are the local wrinkles a good installer plans around.",
+    "areas": [
+      "Atlanta",
+      "Marietta",
+      "Smyrna",
+      "Alpharetta",
+      "Roswell",
+      "Sandy Springs",
+      "Dunwoody",
+      "Lilburn",
+      "Norcross",
+      "Decatur"
+    ],
+    "intro": "Metro Atlanta has iron shops of every size, from one-truck welders to fabricators with showrooms. Homeowners here most often hire for driveway gates, iron and aluminum fences around pools and yards, and porch and stair railings. Expect a good installer to ask about slope, tree roots and HOA rules before quoting.",
     "localNotes": [
       "Many Atlanta-area subdivisions have HOA rules on fence height, style and color. Get written HOA approval before you sign a contract.",
       "Sloped yards are common. Ask whether a fence will be racked (follows the slope) or stepped (level panels that drop in steps); it changes price and look.",
       "Humidity is hard on bare steel. For outdoor work, ask for galvanized or powder-coated steel, or consider aluminum."
     ],
     "listings": [
-      { "name": "Atlanta Ornamental, Inc.", "area": "Metro Atlanta", "services": ["Wrought iron fence", "Aluminum fence"], "summary": "Fence installer listed for wrought iron fence work; a past customer review mentions an aluminum fence installation.", "source": "https://www.homeadvisor.com/sp/atlanta-ornamental" },
-      { "name": "Heckelmann Metal Works LLC", "area": "Atlanta (30344)", "services": ["Iron railings", "Custom welding"], "summary": "Designs, fabricates and installs steel handrails and ornamental iron, plus custom welding.", "source": "https://angi.com/companylist/us/ga/atlanta/heckelmann-metal-works-llc-reviews-6606943.htm" },
-      { "name": "Tom's Ornamental Iron Co., Inc.", "area": "Atlanta", "services": ["Iron railings", "Gates", "Balconies"], "summary": "Residential and small-commercial fabricator focused on stair, porch and balcony railings and gates.", "source": "https://atlanta.com/home-services/metal-fabricators/toms-ornamental-iron-co-inc" },
-      { "name": "S & S Metal Works LLC", "area": "Atlanta (30318)", "services": ["Iron railings", "Driveway gates", "Stairs", "Burglar bars"], "summary": "Mobile fabrication and repair: ornamental and standard handrails, staircases, driveway gates, burglar bars and AC cages.", "source": "https://angi.com/companylist/us/ga/atlanta/s-and-s-metal-works-llc-reviews-8529148.htm" },
-      { "name": "Georgia Custom Iron", "area": "Atlanta", "services": ["Wrought iron fence", "Driveway gates", "Automatic gate openers", "Iron railings"], "summary": "Iron fences, swing and sliding driveway gates with automation, pedestrian gates, and porch, stair and balcony railings.", "source": "https://atlanta.com/home-services/fences-gates/georgia-custom-iron" },
-      { "name": "SIA Iron Design", "area": "Atlanta", "services": ["Wrought iron fence", "Driveway gates", "Iron railings", "Pool enclosures"], "summary": "Custom iron and steel fences, driveway and pedestrian gates, pool enclosures, and railings for homes and light commercial.", "source": "https://atlanta.com/home-services/fences-gates/sia-iron-design" },
-      { "name": "Iron Works International, Inc.", "area": "Atlanta (Marietta Blvd NW)", "services": ["Iron work", "Fences", "Gates"], "summary": "Listed under iron works, fence contractors and gates.", "source": "https://prod.bbb.org/us/ga/category/ornamental-iron-contractor" },
-      { "name": "Atlanta Iron Workers, LLC", "area": "Lilburn", "services": ["Iron railings", "Iron doors", "Window guards"], "summary": "Custom fabrication of iron doors, windows and railings.", "source": "https://www.houzz.com/professionals/ironwork/atlanta-ga-us-probr0-bo~t_11834~r_4180439" },
-      { "name": "Silver Creek Iron Works", "area": "Berkeley Lake", "services": ["Iron railings"], "summary": "Family-owned fabricator specializing in interior and exterior steel railings.", "source": "https://www.houzz.com/professionals/ironwork/atlanta-ga-us-probr0-bo~t_11834~r_4180439" },
-      { "name": "JG Iron", "area": "Metro Atlanta", "services": ["Stairs", "Iron railings", "Structural steel"], "summary": "Structural, ornamental and miscellaneous fabrication, from stairs and handrails to light structural steel.", "source": "https://www.angi.com/companylist/us/ga/atlanta/wrought-iron.htm?page=2" },
-      { "name": "National Iron Works", "area": "Metro Atlanta", "services": ["Wrought iron fence", "Iron railings", "Gates", "Spiral stairs"], "summary": "Metal and steel fabrication, wrought iron fence installation, iron handrails, spiral staircases and iron gates.", "source": "https://www.houzz.com/professionals/ironwork/national-iron-works-pfvwus-pf~916213260" },
-      { "name": "Andrew's Ornamental Iron", "area": "Metro Atlanta", "services": ["Gates", "Iron railings", "Wrought iron fence", "Window guards"], "summary": "Custom steel fabrication including entrance gates, ornamental handrails and fencing, and burglar-bar windows and doors.", "source": "https://www.angi.com/companylist/us/ga/atlanta/wrought-iron.htm?page=11" }
+      {
+        "name": "Atlanta Ornamental, Inc.",
+        "area": "Metro Atlanta",
+        "services": [
+          "Wrought iron fence",
+          "Aluminum fence"
+        ],
+        "summary": "Fence installer listed for wrought iron fence work; a past customer review mentions an aluminum fence installation.",
+        "source": "https://www.homeadvisor.com/sp/atlanta-ornamental"
+      },
+      {
+        "name": "Heckelmann Metal Works LLC",
+        "area": "Atlanta (30344)",
+        "services": [
+          "Iron railings",
+          "Custom welding"
+        ],
+        "summary": "Designs, fabricates and installs steel handrails and ornamental iron, plus custom welding.",
+        "source": "https://angi.com/companylist/us/ga/atlanta/heckelmann-metal-works-llc-reviews-6606943.htm",
+        "website": "https://heckelmannmetalworks.com/"
+      },
+      {
+        "name": "Tom's Ornamental Iron Co., Inc.",
+        "area": "Atlanta",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Balconies"
+        ],
+        "summary": "Residential and small-commercial fabricator focused on stair, porch and balcony railings and gates.",
+        "source": "https://atlanta.com/home-services/metal-fabricators/toms-ornamental-iron-co-inc"
+      },
+      {
+        "name": "S & S Metal Works LLC",
+        "area": "Atlanta (30318)",
+        "services": [
+          "Iron railings",
+          "Driveway gates",
+          "Stairs",
+          "Burglar bars"
+        ],
+        "summary": "Mobile fabrication and repair: ornamental and standard handrails, staircases, driveway gates, burglar bars and AC cages.",
+        "source": "https://angi.com/companylist/us/ga/atlanta/s-and-s-metal-works-llc-reviews-8529148.htm",
+        "website": "https://www.snsmetalworks.com/"
+      },
+      {
+        "name": "Georgia Custom Iron",
+        "area": "Atlanta",
+        "services": [
+          "Wrought iron fence",
+          "Driveway gates",
+          "Automatic gate openers",
+          "Iron railings"
+        ],
+        "summary": "Iron fences, swing and sliding driveway gates with automation, pedestrian gates, and porch, stair and balcony railings.",
+        "source": "https://atlanta.com/home-services/fences-gates/georgia-custom-iron"
+      },
+      {
+        "name": "SIA Iron Design",
+        "area": "Atlanta",
+        "services": [
+          "Wrought iron fence",
+          "Driveway gates",
+          "Iron railings",
+          "Pool enclosures"
+        ],
+        "summary": "Custom iron and steel fences, driveway and pedestrian gates, pool enclosures, and railings for homes and light commercial.",
+        "source": "https://atlanta.com/home-services/fences-gates/sia-iron-design",
+        "website": "https://siairondesign.com/"
+      },
+      {
+        "name": "Iron Works International, Inc.",
+        "area": "Atlanta (Marietta Blvd NW)",
+        "services": [
+          "Iron work",
+          "Fences",
+          "Gates"
+        ],
+        "summary": "Listed under iron works, fence contractors and gates.",
+        "source": "https://prod.bbb.org/us/ga/category/ornamental-iron-contractor",
+        "website": "https://www.ironworksintl.net/"
+      },
+      {
+        "name": "Atlanta Iron Workers, LLC",
+        "area": "Lilburn",
+        "services": [
+          "Iron railings",
+          "Iron doors",
+          "Window guards"
+        ],
+        "summary": "Custom fabrication of iron doors, windows and railings.",
+        "source": "https://www.houzz.com/professionals/ironwork/atlanta-ga-us-probr0-bo~t_11834~r_4180439",
+        "website": "https://www.atlantaironworkersllc.com/"
+      },
+      {
+        "name": "Silver Creek Iron Works",
+        "area": "Berkeley Lake",
+        "services": [
+          "Iron railings"
+        ],
+        "summary": "Family-owned fabricator specializing in interior and exterior steel railings.",
+        "source": "https://www.houzz.com/professionals/ironwork/atlanta-ga-us-probr0-bo~t_11834~r_4180439",
+        "website": "https://silvercreekironworks.com/"
+      },
+      {
+        "name": "JG Iron",
+        "area": "Metro Atlanta",
+        "services": [
+          "Stairs",
+          "Iron railings",
+          "Structural steel"
+        ],
+        "summary": "Structural, ornamental and miscellaneous fabrication, from stairs and handrails to light structural steel.",
+        "source": "https://www.angi.com/companylist/us/ga/atlanta/wrought-iron.htm?page=2"
+      },
+      {
+        "name": "National Iron Works",
+        "area": "Metro Atlanta",
+        "services": [
+          "Wrought iron fence",
+          "Iron railings",
+          "Gates",
+          "Spiral stairs"
+        ],
+        "summary": "Metal and steel fabrication, wrought iron fence installation, iron handrails, spiral staircases and iron gates.",
+        "source": "https://www.houzz.com/professionals/ironwork/national-iron-works-pfvwus-pf~916213260",
+        "website": "https://nationalironworks.net/"
+      },
+      {
+        "name": "Andrew's Ornamental Iron",
+        "area": "Metro Atlanta",
+        "services": [
+          "Gates",
+          "Iron railings",
+          "Wrought iron fence",
+          "Window guards"
+        ],
+        "summary": "Custom steel fabrication including entrance gates, ornamental handrails and fencing, and burglar-bar windows and doors.",
+        "source": "https://www.angi.com/companylist/us/ga/atlanta/wrought-iron.htm?page=11",
+        "website": "https://www.andrews-welding.com/"
+      }
+    ],
+    "partners": [
+      {
+        "name": "Atlanta Railing Pros",
+        "type": "Quote service",
+        "area": "Metro Atlanta",
+        "services": [
+          "Wrought iron railings",
+          "Stainless steel railings",
+          "Aluminum railings",
+          "ADA handrails"
+        ],
+        "summary": "Railing specialists serving metro Atlanta: wrought iron, stainless and aluminum railings and commercial handrails.",
+        "website": "https://www.atlantarailingpros.com/"
+      },
+      {
+        "name": "National Ironworks",
+        "type": "Ironwork company",
+        "area": "Metro Atlanta",
+        "services": [
+          "Iron railings",
+          "Handrails"
+        ],
+        "summary": "Family-run Atlanta iron shop doing custom railings and handrails for homes and businesses.",
+        "website": ""
+      }
     ]
   },
   {
@@ -33,7 +199,18 @@
     "state": "TX",
     "stateName": "Texas",
     "metroLabel": "Greater Houston",
-    "areas": ["Houston", "Katy", "Sugar Land", "The Woodlands", "Spring", "Humble", "Cypress", "Pearland", "Kemah", "League City"],
+    "areas": [
+      "Houston",
+      "Katy",
+      "Sugar Land",
+      "The Woodlands",
+      "Spring",
+      "Humble",
+      "Cypress",
+      "Pearland",
+      "Kemah",
+      "League City"
+    ],
     "intro": "In Greater Houston, gates are the big ironwork category: driveway gates, automatic openers and access control, plus the wrought iron and aluminum fence that connects to them. Gate repair is a steady need too, because heat, humidity and storms are hard on motors and hinges.",
     "localNotes": [
       "Coastal areas like Kemah and Galveston see faster corrosion. Ask about galvanizing, marine-grade coatings or aluminum and stainless options.",
@@ -41,17 +218,151 @@
       "Pool fences and gates must meet barrier rules. Ask your installer which code they build to and whether a permit is needed."
     ],
     "listings": [
-      { "name": "Gates and Fences", "area": "Katy", "services": ["Driveway gates", "Automatic gate openers", "Wrought iron fence"], "summary": "Gate and fence company serving the Houston area since 2005; affiliated with River Oaks Access.", "source": "https://angi.com/companylist/us/tx/katy/gates-and-fences-reviews-8722812.htm" },
-      { "name": "Custom Security Fence & Ironworks", "area": "Houston", "services": ["Driveway gates", "Automatic gate openers", "Wrought iron fence", "Iron railings"], "summary": "Iron gates and operators, iron fences, balcony and stair rails, plus wood and chain-link fence for homes and businesses.", "source": "https://angi.com/companylist/us/tx/houston/custom-security-fence-and-ironworks-reviews-130829.htm" },
-      { "name": "Texas Fence", "area": "Houston", "services": ["Driveway gates", "Wrought iron fence"], "summary": "Fencing, driveway gates and wrought iron work.", "source": "https://angi.com/companylist/us/tx/houston/texas-fence-reviews-2344710.htm" },
-      { "name": "Mares Iron Work", "area": "Houston", "services": ["Gates", "Iron doors", "Iron railings", "Wrought iron fence"], "summary": "Iron gates, doors, railings, fencing and ornamental iron work for homeowners, designers and builders.", "source": "https://www.houzz.co.uk/pro/javier-garcia67/mares-iron-work" },
-      { "name": "GTZ Ironworks", "area": "Houston", "services": ["Wrought iron fence", "Gate repair", "Custom ornamental iron"], "summary": "Metal fabrication, welding, wrought iron fence installation and repair, and custom ornamental iron; works with Houston builders.", "source": "https://www.houzz.com/pro/gtzironworks" },
-      { "name": "Iron Fence Master", "area": "Houston", "services": ["Wrought iron fence", "Driveway gates", "Automatic gate openers"], "summary": "Wrought iron fencing and gate installation for residential and commercial clients, including automatic gates and operators.", "source": "https://www.barchart.com/story/news/29181815/iron-fence-master-celebrates-20-years-of-excellence-in-wrought-iron-fencing-in-houston" },
-      { "name": "Fencemaster", "area": "Houston", "services": ["Wrought iron fence", "Aluminum fence", "Driveway gates"], "summary": "Fence company listed for wrought iron, driveway gates and fencing, including aluminum pool enclosures.", "source": "https://angi.com/companylist/us/tx/houston/fencemaster-houston-reviews-129976.htm" },
-      { "name": "A-1 Access & Fence", "area": "Humble", "services": ["Gates", "Automatic gate openers", "Gate repair", "Fences"], "summary": "Fences, gates, automatic openers and access control, both sales and repair.", "source": "https://angi.com/companylist/us/tx/humble/a-1-access-and-fence-reviews-9432989.htm" },
-      { "name": "Guardian Access Gate", "area": "Houston", "services": ["Driveway gates", "Automatic gate openers", "Wrought iron fence"], "summary": "Automatic, driveway and wrought iron gates, plus wrought iron fence installation and repair.", "source": "https://www.homeadvisor.com/rated.guardianaccessgates.156567363.html" },
-      { "name": "Architectural Fabricators", "area": "Houston", "services": ["Driveway gates", "Gate repair", "Wrought iron fence", "Iron railings"], "summary": "Automatic driveway gates, security gates, gate repair and replacement, wrought iron fencing, stair rails and access control.", "source": "https://angi.com/companylist/us/tx/houston/architectural-fabricators-reviews-6323221.htm" },
-      { "name": "Southland Fence & Supply Co.", "area": "Houston (north and west suburbs)", "services": ["Wrought iron fence", "Aluminum fence", "Driveway gates", "Automatic gate openers"], "summary": "Family-owned fence company doing iron, aluminum and custom ornamental iron, plus gates and access control.", "source": "https://www.houzz.com/pro/sigrid75/southland-fence-supply-co" }
+      {
+        "name": "Gates and Fences",
+        "area": "Katy",
+        "services": [
+          "Driveway gates",
+          "Automatic gate openers",
+          "Wrought iron fence"
+        ],
+        "summary": "Gate and fence company serving the Houston area since 2005; affiliated with River Oaks Access.",
+        "source": "https://angi.com/companylist/us/tx/katy/gates-and-fences-reviews-8722812.htm"
+      },
+      {
+        "name": "Custom Security Fence & Ironworks",
+        "area": "Houston",
+        "services": [
+          "Driveway gates",
+          "Automatic gate openers",
+          "Wrought iron fence",
+          "Iron railings"
+        ],
+        "summary": "Iron gates and operators, iron fences, balcony and stair rails, plus wood and chain-link fence for homes and businesses.",
+        "source": "https://angi.com/companylist/us/tx/houston/custom-security-fence-and-ironworks-reviews-130829.htm",
+        "website": "https://customsecurityfence.com/"
+      },
+      {
+        "name": "Texas Fence",
+        "area": "Houston",
+        "services": [
+          "Driveway gates",
+          "Wrought iron fence"
+        ],
+        "summary": "Fencing, driveway gates and wrought iron work.",
+        "source": "https://angi.com/companylist/us/tx/houston/texas-fence-reviews-2344710.htm",
+        "website": "https://texasfence.com/"
+      },
+      {
+        "name": "Mares Iron Work",
+        "area": "Houston",
+        "services": [
+          "Gates",
+          "Iron doors",
+          "Iron railings",
+          "Wrought iron fence"
+        ],
+        "summary": "Iron gates, doors, railings, fencing and ornamental iron work for homeowners, designers and builders.",
+        "source": "https://www.houzz.co.uk/pro/javier-garcia67/mares-iron-work"
+      },
+      {
+        "name": "GTZ Ironworks",
+        "area": "Houston",
+        "services": [
+          "Wrought iron fence",
+          "Gate repair",
+          "Custom ornamental iron"
+        ],
+        "summary": "Metal fabrication, welding, wrought iron fence installation and repair, and custom ornamental iron; works with Houston builders.",
+        "source": "https://www.houzz.com/pro/gtzironworks"
+      },
+      {
+        "name": "Iron Fence Master",
+        "area": "Houston",
+        "services": [
+          "Wrought iron fence",
+          "Driveway gates",
+          "Automatic gate openers"
+        ],
+        "summary": "Wrought iron fencing and gate installation for residential and commercial clients, including automatic gates and operators.",
+        "source": "https://www.barchart.com/story/news/29181815/iron-fence-master-celebrates-20-years-of-excellence-in-wrought-iron-fencing-in-houston",
+        "website": "https://www.ironfencemaster.com/"
+      },
+      {
+        "name": "Fencemaster",
+        "area": "Houston",
+        "services": [
+          "Wrought iron fence",
+          "Aluminum fence",
+          "Driveway gates"
+        ],
+        "summary": "Fence company listed for wrought iron, driveway gates and fencing, including aluminum pool enclosures.",
+        "source": "https://angi.com/companylist/us/tx/houston/fencemaster-houston-reviews-129976.htm",
+        "website": "https://fencemasterhouston.com/"
+      },
+      {
+        "name": "A-1 Access & Fence",
+        "area": "Humble",
+        "services": [
+          "Gates",
+          "Automatic gate openers",
+          "Gate repair",
+          "Fences"
+        ],
+        "summary": "Fences, gates, automatic openers and access control, both sales and repair.",
+        "source": "https://angi.com/companylist/us/tx/humble/a-1-access-and-fence-reviews-9432989.htm",
+        "website": "http://a1accesscontrols.com"
+      },
+      {
+        "name": "Guardian Access Gate",
+        "area": "Houston",
+        "services": [
+          "Driveway gates",
+          "Automatic gate openers",
+          "Wrought iron fence"
+        ],
+        "summary": "Automatic, driveway and wrought iron gates, plus wrought iron fence installation and repair.",
+        "source": "https://www.homeadvisor.com/rated.guardianaccessgates.156567363.html"
+      },
+      {
+        "name": "Architectural Fabricators",
+        "area": "Houston",
+        "services": [
+          "Driveway gates",
+          "Gate repair",
+          "Wrought iron fence",
+          "Iron railings"
+        ],
+        "summary": "Automatic driveway gates, security gates, gate repair and replacement, wrought iron fencing, stair rails and access control.",
+        "source": "https://angi.com/companylist/us/tx/houston/architectural-fabricators-reviews-6323221.htm",
+        "website": "https://www.architecturalfabricators.com/"
+      },
+      {
+        "name": "Southland Fence & Supply Co.",
+        "area": "Houston (north and west suburbs)",
+        "services": [
+          "Wrought iron fence",
+          "Aluminum fence",
+          "Driveway gates",
+          "Automatic gate openers"
+        ],
+        "summary": "Family-owned fence company doing iron, aluminum and custom ornamental iron, plus gates and access control.",
+        "source": "https://www.houzz.com/pro/sigrid75/southland-fence-supply-co",
+        "website": "https://www.southlandfence.com/"
+      }
+    ],
+    "partners": [
+      {
+        "name": "Ornamental Iron of Houston",
+        "type": "Ironwork company",
+        "area": "Greater Houston",
+        "services": [
+          "Wrought iron",
+          "Stainless & cable railings"
+        ],
+        "summary": "Houston iron shop focused on residential wrought iron, with stainless steel and cable railing work.",
+        "website": ""
+      }
     ]
   },
   {
@@ -60,7 +371,18 @@
     "state": "TX",
     "stateName": "Texas",
     "metroLabel": "Dallas–Fort Worth",
-    "areas": ["Dallas", "Fort Worth", "Plano", "Frisco", "McKinney", "Carrollton", "Arlington", "Southlake", "Wylie", "Denton"],
+    "areas": [
+      "Dallas",
+      "Fort Worth",
+      "Plano",
+      "Frisco",
+      "McKinney",
+      "Carrollton",
+      "Arlington",
+      "Southlake",
+      "Wylie",
+      "Denton"
+    ],
     "intro": "DFW has a long tradition of ornamental iron: decorative fence and pool fence, driveway gates, and stair and balcony rails in newer suburbs. Several shops here have been fabricating for decades, and many do both residential and commercial work.",
     "localNotes": [
       "North Texas clay soil shifts. Ask how deep posts are set and how the installer handles soil movement around gates.",
@@ -68,14 +390,114 @@
       "Many suburbs have HOAs with fence and gate design rules; get approval in writing first."
     ],
     "listings": [
-      { "name": "Lonestar Fence and Railing", "area": "Carrollton (North DFW)", "services": ["Wrought iron fence", "Gates", "Iron railings", "Pool fence"], "summary": "Custom ornamental iron fencing and gates, pool fencing, stair rails, handrails and ramp railings across North Dallas suburbs.", "source": "https://www.houzz.com/professionals/fencing-and-gate-sales-and-construction/lonestar-fence-and-railing-pfvwus-pf~1578100564" },
-      { "name": "DFW Ironman Corp.", "area": "Fort Worth", "services": ["Gates", "Wrought iron fence", "Iron railings", "Balconies"], "summary": "Custom metal fabrication and welding: wrought iron gates, fences, railings and balconies.", "source": "https://www.thebluebook.com/iProView/1459530/dfw-ironman-corp/subcontractors/" },
-      { "name": "Iron Passion LLC", "area": "Dallas–Fort Worth", "services": ["Stairs", "Iron railings", "Driveway gates", "Balconies"], "summary": "Staircases and railings, driveway and garden gates, balconies, window inserts and iron doors.", "source": "https://www.houzz.com/professionals/ironwork/iron-passion-llc-pfvwus-pf~882290413?" },
-      { "name": "Aaron Ornamental Iron", "area": "Fort Worth", "services": ["Driveway gates", "Metal restoration", "Custom ornamental iron"], "summary": "Ornamental iron design and fabrication since the mid-1980s, including driveway gates and metal restoration.", "source": "https://angi.com/companylist/us/tx/fort-worth/aaron-ornamental-iron-inc-reviews-1.htm" },
-      { "name": "JC Ornamental Iron Works, Inc.", "area": "Wylie", "services": ["Wrought iron fence", "Gates"], "summary": "Standard and custom ornamental fence designs with a showroom.", "source": "https://www.thebluebook.com/iProView/337525/jc-ornamental-iron-works-inc/manufacturers/" },
-      { "name": "Varis Iron Works", "area": "Dallas–Fort Worth", "services": ["Fences", "Iron railings", "Stairs", "Mobile welding"], "summary": "Fences, ornamental ironwork, railings, stairs and mobile welding.", "source": "https://www.thebluebook.com/iProView/403255/varis-iron-works/subcontractors/" },
-      { "name": "Dunnagan Iron Works", "area": "Fort Worth", "services": ["Driveway gates", "Iron railings", "Balconies", "Fences"], "summary": "Long-running shop doing driveway and walkway gates, handrails, balcony rails, fencing and security doors.", "source": "https://angi.com/companylist/us/tx/fort-worth/dunnagan-iron-works-reviews-300616.htm" },
-      { "name": "JAG Iron Works LLC", "area": "Dallas–Fort Worth", "services": ["Fences", "Iron work"], "summary": "Listed under fence contractors and iron works.", "source": "https://bbb.org/us/tx/colleyville/category/ornamental-metal-work" }
+      {
+        "name": "Lonestar Fence and Railing",
+        "area": "Carrollton (North DFW)",
+        "services": [
+          "Wrought iron fence",
+          "Gates",
+          "Iron railings",
+          "Pool fence"
+        ],
+        "summary": "Custom ornamental iron fencing and gates, pool fencing, stair rails, handrails and ramp railings across North Dallas suburbs.",
+        "source": "https://www.houzz.com/professionals/fencing-and-gate-sales-and-construction/lonestar-fence-and-railing-pfvwus-pf~1578100564"
+      },
+      {
+        "name": "DFW Ironman Corp.",
+        "area": "Fort Worth",
+        "services": [
+          "Gates",
+          "Wrought iron fence",
+          "Iron railings",
+          "Balconies"
+        ],
+        "summary": "Custom metal fabrication and welding: wrought iron gates, fences, railings and balconies.",
+        "source": "https://www.thebluebook.com/iProView/1459530/dfw-ironman-corp/subcontractors/"
+      },
+      {
+        "name": "Iron Passion LLC",
+        "area": "Dallas–Fort Worth",
+        "services": [
+          "Stairs",
+          "Iron railings",
+          "Driveway gates",
+          "Balconies"
+        ],
+        "summary": "Staircases and railings, driveway and garden gates, balconies, window inserts and iron doors.",
+        "source": "https://www.houzz.com/professionals/ironwork/iron-passion-llc-pfvwus-pf~882290413?"
+      },
+      {
+        "name": "Aaron Ornamental Iron",
+        "area": "Fort Worth",
+        "services": [
+          "Driveway gates",
+          "Metal restoration",
+          "Custom ornamental iron"
+        ],
+        "summary": "Ornamental iron design and fabrication since the mid-1980s, including driveway gates and metal restoration.",
+        "source": "https://angi.com/companylist/us/tx/fort-worth/aaron-ornamental-iron-inc-reviews-1.htm",
+        "website": "https://www.aaronornamental.com/"
+      },
+      {
+        "name": "JC Ornamental Iron Works, Inc.",
+        "area": "Wylie",
+        "services": [
+          "Wrought iron fence",
+          "Gates"
+        ],
+        "summary": "Standard and custom ornamental fence designs with a showroom.",
+        "source": "https://www.thebluebook.com/iProView/337525/jc-ornamental-iron-works-inc/manufacturers/"
+      },
+      {
+        "name": "Varis Iron Works",
+        "area": "Dallas–Fort Worth",
+        "services": [
+          "Fences",
+          "Iron railings",
+          "Stairs",
+          "Mobile welding"
+        ],
+        "summary": "Fences, ornamental ironwork, railings, stairs and mobile welding.",
+        "source": "https://www.thebluebook.com/iProView/403255/varis-iron-works/subcontractors/"
+      },
+      {
+        "name": "Dunnagan Iron Works",
+        "area": "Fort Worth",
+        "services": [
+          "Driveway gates",
+          "Iron railings",
+          "Balconies",
+          "Fences"
+        ],
+        "summary": "Long-running shop doing driveway and walkway gates, handrails, balcony rails, fencing and security doors.",
+        "source": "https://angi.com/companylist/us/tx/fort-worth/dunnagan-iron-works-reviews-300616.htm"
+      },
+      {
+        "name": "JAG Iron Works LLC",
+        "area": "Dallas–Fort Worth",
+        "services": [
+          "Fences",
+          "Iron work"
+        ],
+        "summary": "Listed under fence contractors and iron works.",
+        "source": "https://bbb.org/us/tx/colleyville/category/ornamental-metal-work",
+        "website": "https://jagironworks.com/"
+      }
+    ],
+    "partners": [
+      {
+        "name": "Dallas Handrails",
+        "type": "Quote service",
+        "area": "Dallas–Fort Worth",
+        "services": [
+          "Wrought iron railings",
+          "Stainless steel railings",
+          "Aluminum railings",
+          "Handrails"
+        ],
+        "summary": "Railing specialists serving Dallas–Fort Worth: wrought iron, stainless and aluminum railings and handrails for homes and businesses.",
+        "website": "https://www.dallashandrails.com/"
+      }
     ]
   },
   {
@@ -84,7 +506,15 @@
     "state": "PA",
     "stateName": "Pennsylvania",
     "metroLabel": "Greater Philadelphia",
-    "areas": ["Philadelphia", "Main Line", "Delaware County", "Montgomery County", "Bucks County", "Chester County", "South Jersey"],
+    "areas": [
+      "Philadelphia",
+      "Main Line",
+      "Delaware County",
+      "Montgomery County",
+      "Bucks County",
+      "Chester County",
+      "South Jersey"
+    ],
     "intro": "Philadelphia's rowhomes, stoops and older housing stock make railings the city's core ironwork need: step and porch rails, balconies, window guards and repairs to old iron. The suburbs add gates and decorative fence. Several shops here have been operating for close to a century.",
     "localNotes": [
       "Historic districts in Philadelphia can require review before exterior changes. Ask your installer whether your block is affected.",
@@ -92,14 +522,105 @@
       "Freeze-thaw cycles crack concrete around posts. Ask how posts are anchored into steps and stoops."
     ],
     "listings": [
-      { "name": "Anvil Iron Works", "area": "South Philadelphia (Washington Ave)", "services": ["Iron railings", "Balconies", "Window guards", "Stairs"], "summary": "Family-owned since 1940; designs, makes and installs window and door guards, steel stairs, railings and balconies.", "source": "https://startpage.mapquest.com/us/pennsylvania/anvil-iron-works-365761293" },
-      { "name": "Crescent Iron Works", "area": "Philadelphia (Grays Ave)", "services": ["Stairs", "Ornamental metal"], "summary": "Family-owned full-service metal fabricator founded in 1931, known for ornamental and monumental stairs.", "source": "https://mapquest.com/us/pennsylvania/4901-grays-ave-corporation-427544474" },
-      { "name": "Salini Brothers Ornamental Iron Work", "area": "Philadelphia (N 2nd St)", "services": ["Iron railings", "Gates", "Fences"], "summary": "Ornamental iron for homes, including gates, fences and railings, plus structural and sheet-metal work.", "source": "https://homeguide.com/pa/philadelphia/welding/salini-brothers-ornamental-iron-work-fksc2HdpX" },
-      { "name": "Allen's Iron Works", "area": "Delaware County", "services": ["Iron railings", "Gates"], "summary": "Serving Delaware County since 1976 with ornamental iron railings and custom gates.", "source": "https://www.yellowpages.com/university-city-pa/ornamental-metal-work" },
-      { "name": "EH Ironworks, Inc.", "area": "Greater Philadelphia", "services": ["Gates", "Iron railings", "Stairs"], "summary": "Over 35 years of custom ornamental work: gates, wrought iron railings, cantilever steps and spiral stairs.", "source": "https://thebluebook.com/iProView/804704" },
-      { "name": "SSS Welding & Services", "area": "Philadelphia", "services": ["Iron railings"], "summary": "Wrought iron railings for home exteriors and interiors and for commercial properties.", "source": "https://thumbtack.com/pa/philadelphia/metal-fabricators/sss-welding-services/service/461656650019536902" },
-      { "name": "Compass Ironworks", "area": "Philadelphia (Huntingdon St)", "services": ["Custom ornamental metal"], "summary": "Custom design-build metal fabricator.", "source": "https://www.houzz.co.nz/professionals/blacksmiths-and-welders/c/Radnor--PA" },
-      { "name": "Ironfire Railings", "area": "Main Line (Ardmore)", "services": ["Iron railings", "Gates"], "summary": "Artist blacksmith specializing in wrought iron gates and railings.", "source": "https://www.houzz.co.nz/professionals/blacksmiths-and-welders/delaware-county-pa-us-probr0-bo~t_11960~r_5186677" }
+      {
+        "name": "Anvil Iron Works",
+        "area": "South Philadelphia (Washington Ave)",
+        "services": [
+          "Iron railings",
+          "Balconies",
+          "Window guards",
+          "Stairs"
+        ],
+        "summary": "Family-owned since 1940; designs, makes and installs window and door guards, steel stairs, railings and balconies.",
+        "source": "https://startpage.mapquest.com/us/pennsylvania/anvil-iron-works-365761293",
+        "website": "https://anviliron.net/"
+      },
+      {
+        "name": "Crescent Iron Works",
+        "area": "Philadelphia (Grays Ave)",
+        "services": [
+          "Stairs",
+          "Ornamental metal"
+        ],
+        "summary": "Family-owned full-service metal fabricator founded in 1931, known for ornamental and monumental stairs.",
+        "source": "https://mapquest.com/us/pennsylvania/4901-grays-ave-corporation-427544474"
+      },
+      {
+        "name": "Salini Brothers Ornamental Iron Work",
+        "area": "Philadelphia (N 2nd St)",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Fences"
+        ],
+        "summary": "Ornamental iron for homes, including gates, fences and railings, plus structural and sheet-metal work.",
+        "source": "https://homeguide.com/pa/philadelphia/welding/salini-brothers-ornamental-iron-work-fksc2HdpX"
+      },
+      {
+        "name": "Allen's Iron Works",
+        "area": "Delaware County",
+        "services": [
+          "Iron railings",
+          "Gates"
+        ],
+        "summary": "Serving Delaware County since 1976 with ornamental iron railings and custom gates.",
+        "source": "https://www.yellowpages.com/university-city-pa/ornamental-metal-work"
+      },
+      {
+        "name": "EH Ironworks, Inc.",
+        "area": "Greater Philadelphia",
+        "services": [
+          "Gates",
+          "Iron railings",
+          "Stairs"
+        ],
+        "summary": "Over 35 years of custom ornamental work: gates, wrought iron railings, cantilever steps and spiral stairs.",
+        "source": "https://thebluebook.com/iProView/804704"
+      },
+      {
+        "name": "SSS Welding & Services",
+        "area": "Philadelphia",
+        "services": [
+          "Iron railings"
+        ],
+        "summary": "Wrought iron railings for home exteriors and interiors and for commercial properties.",
+        "source": "https://thumbtack.com/pa/philadelphia/metal-fabricators/sss-welding-services/service/461656650019536902"
+      },
+      {
+        "name": "Compass Ironworks",
+        "area": "Philadelphia (Huntingdon St)",
+        "services": [
+          "Custom ornamental metal"
+        ],
+        "summary": "Custom design-build metal fabricator.",
+        "source": "https://www.houzz.co.nz/professionals/blacksmiths-and-welders/c/Radnor--PA"
+      },
+      {
+        "name": "Ironfire Railings",
+        "area": "Main Line (Ardmore)",
+        "services": [
+          "Iron railings",
+          "Gates"
+        ],
+        "summary": "Artist blacksmith specializing in wrought iron gates and railings.",
+        "source": "https://www.houzz.co.nz/professionals/blacksmiths-and-welders/delaware-county-pa-us-probr0-bo~t_11960~r_5186677"
+      }
+    ],
+    "partners": [
+      {
+        "name": "Philly Railing Pros",
+        "type": "Quote service",
+        "area": "Philadelphia metro",
+        "services": [
+          "Wrought iron railings",
+          "Stainless steel railings",
+          "Aluminum railings",
+          "Commercial & ADA handrails",
+          "Custom gates"
+        ],
+        "summary": "Railing specialists serving the Philadelphia area: wrought iron, stainless and aluminum railings, commercial and ADA handrails, and custom gates.",
+        "website": "https://www.phillyrailingpros.com/"
+      }
     ]
   },
   {
@@ -108,7 +629,15 @@
     "state": "NY",
     "stateName": "New York",
     "metroLabel": "New York City",
-    "areas": ["Brooklyn", "Queens", "Manhattan", "Bronx", "Staten Island", "Long Island", "Westchester"],
+    "areas": [
+      "Brooklyn",
+      "Queens",
+      "Manhattan",
+      "Bronx",
+      "Staten Island",
+      "Long Island",
+      "Westchester"
+    ],
     "intro": "New York City is the biggest ironwork market in the country: stoop and stair railings, gates, window guards, fire escapes and cellar doors on brownstones and multifamily buildings. Work here often involves permits, landmarks rules and building violations, so experience with the city's process matters as much as welding skill.",
     "localNotes": [
       "Some railing, stair and fire-escape work needs Department of Buildings filings. Ask who pulls permits and handles inspections.",
@@ -116,14 +645,1451 @@
       "Window guards are required in many apartments where children live. Confirm the installer uses approved guards."
     ],
     "listings": [
-      { "name": "A-1 Iron Works", "area": "Brooklyn", "services": ["Wrought iron fence", "Gates", "Iron railings", "Window guards"], "summary": "Brooklyn shop serving the tri-state area: fences, gates, railings, porches, staircases, fire escapes, window guards and cellar doors.", "source": "https://www.thebluebook.com/iProView/372988/a-1-iron-works/manufacturers/" },
-      { "name": "Lopopolo Iron Works", "area": "Brooklyn", "services": ["Iron railings", "Gates", "Balconies", "Restoration"], "summary": "Over 50 years of ornamental work: railings, gates, balconies, spiral stairs, window and tree guards, and landmark metal restoration.", "source": "https://www.brooklynpaper.com/home-pros/metal-ironwork/d536069ea2e1a5/lopopolo-iron-works-2495-mcdonald-ave-brooklyn-ny-11223/" },
-      { "name": "New Age Ironworks Inc.", "area": "Brooklyn", "services": ["Stairs", "Iron railings", "Fences", "Gates"], "summary": "Steel and wrought iron stairs, railings, fences, gates, fire escapes and window guards.", "source": "https://angi.com/companylist/us/ny/brooklyn/new-age-ironworks-inc-reviews-332891.htm" },
-      { "name": "NY Iron Work", "area": "New York City", "services": ["Iron railings", "Gates", "Fire escapes", "Window guards"], "summary": "Residential and commercial: railings, stairs, gates, window guards, steel fence, fire escapes and cellar doors.", "source": "https://www.thumbtack.com/ny/brooklyn/metal-fabricators/ny-iron-work/service/175483881095177441" },
-      { "name": "A&Z Ironworks, LLC", "area": "Queens", "services": ["Iron railings", "Fences", "Gates", "Window guards"], "summary": "Ornamental and structural steel: interior and exterior railings, fences, gates, window guards, decks and staircases.", "source": "https://www.angi.com/companylist/us/ny/queens/wrought-iron.htm" },
-      { "name": "Venezia Ornamental Iron Works", "area": "Brooklyn", "services": ["Custom ornamental iron"], "summary": "Ornamental iron shop handling projects from estimate through installation.", "source": "https://www.amny.com/home-pros/metal-ironwork/d536050445c9b7/venezia-ornamental-iron-works-885-e-51st-st-brooklyn-ny-11203" },
-      { "name": "A.J Ironworks", "area": "Brooklyn", "services": ["Iron railings", "Gates", "Decks"], "summary": "Family-owned iron work and metal fabrication company in Brooklyn since 1992.", "source": "https://angi.com/companylist/us/ny/brooklyn/a-j-iron-works-reviews-2552075.htm" },
-      { "name": "Petrillo Iron Works", "area": "New York City", "services": ["Iron railings", "Fences", "Gates", "Stairs"], "summary": "Miscellaneous and ornamental ironwork: railings, fences and gates, steel stairs, window guards and security doors.", "source": "https://www.thebluebook.com/iProView/800560" }
+      {
+        "name": "A-1 Iron Works",
+        "area": "Brooklyn",
+        "services": [
+          "Wrought iron fence",
+          "Gates",
+          "Iron railings",
+          "Window guards"
+        ],
+        "summary": "Brooklyn shop serving the tri-state area: fences, gates, railings, porches, staircases, fire escapes, window guards and cellar doors.",
+        "source": "https://www.thebluebook.com/iProView/372988/a-1-iron-works/manufacturers/"
+      },
+      {
+        "name": "Lopopolo Iron Works",
+        "area": "Brooklyn",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Balconies",
+          "Restoration"
+        ],
+        "summary": "Over 50 years of ornamental work: railings, gates, balconies, spiral stairs, window and tree guards, and landmark metal restoration.",
+        "source": "https://www.brooklynpaper.com/home-pros/metal-ironwork/d536069ea2e1a5/lopopolo-iron-works-2495-mcdonald-ave-brooklyn-ny-11223/",
+        "website": "http://www.ironworkdesigns.com/"
+      },
+      {
+        "name": "New Age Ironworks Inc.",
+        "area": "Brooklyn",
+        "services": [
+          "Stairs",
+          "Iron railings",
+          "Fences",
+          "Gates"
+        ],
+        "summary": "Steel and wrought iron stairs, railings, fences, gates, fire escapes and window guards.",
+        "source": "https://angi.com/companylist/us/ny/brooklyn/new-age-ironworks-inc-reviews-332891.htm"
+      },
+      {
+        "name": "NY Iron Work",
+        "area": "New York City",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Fire escapes",
+          "Window guards"
+        ],
+        "summary": "Residential and commercial: railings, stairs, gates, window guards, steel fence, fire escapes and cellar doors.",
+        "source": "https://www.thumbtack.com/ny/brooklyn/metal-fabricators/ny-iron-work/service/175483881095177441"
+      },
+      {
+        "name": "A&Z Ironworks, LLC",
+        "area": "Queens",
+        "services": [
+          "Iron railings",
+          "Fences",
+          "Gates",
+          "Window guards"
+        ],
+        "summary": "Ornamental and structural steel: interior and exterior railings, fences, gates, window guards, decks and staircases.",
+        "source": "https://www.angi.com/companylist/us/ny/queens/wrought-iron.htm"
+      },
+      {
+        "name": "Venezia Ornamental Iron Works",
+        "area": "Brooklyn",
+        "services": [
+          "Custom ornamental iron"
+        ],
+        "summary": "Ornamental iron shop handling projects from estimate through installation.",
+        "source": "https://www.amny.com/home-pros/metal-ironwork/d536050445c9b7/venezia-ornamental-iron-works-885-e-51st-st-brooklyn-ny-11203",
+        "website": "https://veneziairon.com/"
+      },
+      {
+        "name": "A.J Ironworks",
+        "area": "Brooklyn",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Decks"
+        ],
+        "summary": "Family-owned iron work and metal fabrication company in Brooklyn since 1992.",
+        "source": "https://angi.com/companylist/us/ny/brooklyn/a-j-iron-works-reviews-2552075.htm"
+      },
+      {
+        "name": "Petrillo Iron Works",
+        "area": "New York City",
+        "services": [
+          "Iron railings",
+          "Fences",
+          "Gates",
+          "Stairs"
+        ],
+        "summary": "Miscellaneous and ornamental ironwork: railings, fences and gates, steel stairs, window guards and security doors.",
+        "source": "https://www.thebluebook.com/iProView/800560"
+      }
+    ],
+    "partners": [
+      {
+        "name": "Railings NYC",
+        "type": "Quote service",
+        "area": "New York City",
+        "services": [
+          "Wrought iron railings",
+          "Stainless steel railings",
+          "Brownstone stoops",
+          "Commercial handrails"
+        ],
+        "summary": "Railing specialists serving New York City: wrought iron, stainless and aluminum railings, brownstone stoops and commercial handrails.",
+        "website": "https://www.railingsnyc.com/"
+      },
+      {
+        "name": "European Custom Iron",
+        "type": "Ironwork company",
+        "area": "Glendale, Queens, serving all five boroughs",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Stairs",
+          "Iron doors",
+          "Fire escapes",
+          "Restoration"
+        ],
+        "summary": "Queens shop that forges railings, gates, staircases, doors and fire escape repairs in-house, plus historic restoration, installed across the boroughs.",
+        "website": "https://europeancustomiron.com/"
+      }
+    ]
+  },
+  {
+    "slug": "washington-dc",
+    "city": "Washington",
+    "state": "DC",
+    "stateName": "District of Columbia",
+    "metroLabel": "the DC metro area",
+    "areas": [
+      "Washington, DC",
+      "Arlington",
+      "Alexandria",
+      "Bethesda",
+      "Silver Spring",
+      "Fairfax",
+      "Rockville",
+      "McLean"
+    ],
+    "intro": "Around DC, most ironwork is on rowhouses and older homes: stoop and porch railings, window guards, security doors and repairs to original iron. The Maryland and Virginia suburbs add driveway gates, pool gates and decorative fence.",
+    "localNotes": [
+      "Much of DC is in designated historic districts. Exterior changes visible from the street can need historic preservation review, so ask your installer before you sign.",
+      "Many rowhouse railings anchor into old brick or stone steps. Ask how posts will be set and whether the steps need repair first.",
+      "Rules differ across DC, Maryland and Virginia, and HOAs are common in the suburbs. Confirm who handles permits for your address."
+    ],
+    "partners": [
+      {
+        "name": "DC Railing Pros",
+        "type": "Quote service",
+        "area": "DC, Northern Virginia and Maryland",
+        "services": [
+          "Stair railings",
+          "Deck & porch railings",
+          "Iron & metal railings",
+          "Cable & glass railings",
+          "Railing repair"
+        ],
+        "summary": "Railing specialists serving DC, Northern Virginia and Maryland: stair, deck, porch, iron, cable and glass railings and repairs.",
+        "website": "https://dcrailingpros.com/"
+      },
+      {
+        "name": "DC Handrails",
+        "type": "Quote service",
+        "area": "DC, Northern Virginia and Maryland",
+        "services": [
+          "Outdoor step handrails",
+          "Interior stair handrails",
+          "Wrought iron handrails",
+          "ADA & commercial handrails",
+          "Handrail repair"
+        ],
+        "summary": "Handrail specialists serving the DC area: outdoor step rails, interior stair rails, wrought iron and ADA handrails.",
+        "website": "https://dchandrails.com/"
+      }
+    ],
+    "listings": [
+      {
+        "name": "City Ornamental Iron Inc.",
+        "area": "Landover, MD",
+        "services": [
+          "Iron railings",
+          "Fences",
+          "Gates",
+          "Window guards",
+          "Stairs"
+        ],
+        "summary": "Ornamental iron company serving the DC area for over 50 years: railings, fences, stairways, porches, gates, window guards and security gates.",
+        "source": "https://angi.com/companylist/us/md/hyattsville/city-ornamental-iron-inc-reviews-6364173.htm"
+      },
+      {
+        "name": "Emerald Ironworks",
+        "area": "Washington, DC area",
+        "services": [
+          "Driveway gates",
+          "Gates",
+          "Iron railings",
+          "Fences"
+        ],
+        "summary": "Design-build metal shop specializing in custom driveway gates for high-end homes, plus pool and garden gates, railings and fencing.",
+        "source": "https://www.houzz.com/professionals/architects-and-building-designers/emerald-ironworks-pfvwus-pf~2013514103"
+      },
+      {
+        "name": "Naty Iron Work",
+        "area": "Beltsville, MD",
+        "services": [
+          "Iron railings",
+          "Fences",
+          "Gates",
+          "Doors",
+          "Balconies"
+        ],
+        "summary": "Serves Maryland, DC and Virginia with wrought iron fences, gates, doors, railings, stairways, balconies and ramps, including repairs.",
+        "source": "https://angi.com/companylist/us/md/beltsville/naty-iron-work-reviews-7602989.htm"
+      },
+      {
+        "name": "Antietam Iron Works",
+        "area": "Maryland, serving the DC metro",
+        "services": [
+          "Iron railings",
+          "Fences",
+          "Gates",
+          "Balconies"
+        ],
+        "summary": "Small family-owned shop since 1982 that hand-forges wrought iron railings, fences, balconies and gates.",
+        "source": "https://www.fultoncountypa.com/?p=4828"
+      },
+      {
+        "name": "New Generation Iron Works LLC",
+        "area": "Maryland, DC and Virginia",
+        "services": [
+          "Iron railings",
+          "Stairs",
+          "Custom metal"
+        ],
+        "summary": "Standard and custom metal fabrication for homes and businesses, including staircases and railings.",
+        "source": "https://www.houzz.com/professionals/staircases-and-railings/new-generation-iron-works-pfvwus-pf~2018037647"
+      },
+      {
+        "name": "Capitol Iron Works",
+        "area": "Gaithersburg, MD",
+        "services": [
+          "Iron railings",
+          "Cable railings",
+          "Gates",
+          "Steel fence",
+          "Window guards"
+        ],
+        "summary": "Fabricates and installs handrails, iron and cable railings, stairs, gates, steel fence, window guards and balconies around DC, Maryland and Virginia.",
+        "source": "https://angi.com/companylist/us/md/gaithersburg/capitol-iron-works-reviews-8595835.htm"
+      },
+      {
+        "name": "MC Metal Works",
+        "area": "DC, Maryland and Virginia",
+        "services": [
+          "Iron railings",
+          "Stairs",
+          "Ornamental iron"
+        ],
+        "summary": "Residential and commercial welding and fabrication focused on railings, stairs and ornamental ironwork.",
+        "source": "https://www.thebluebook.com/iProView/1651631/mc-metal-works/subcontractors/"
+      }
+    ]
+  },
+  {
+    "slug": "los-angeles-ca",
+    "city": "Los Angeles",
+    "state": "CA",
+    "stateName": "California",
+    "metroLabel": "Greater Los Angeles",
+    "areas": [
+      "Los Angeles",
+      "Pasadena",
+      "Glendale",
+      "Burbank",
+      "Santa Monica",
+      "Long Beach",
+      "San Fernando Valley",
+      "South Bay"
+    ],
+    "intro": "Greater LA has a long tradition of wrought iron on Spanish and Mediterranean homes, alongside modern glass and cable railings on hillside houses and decks. Driveway gates, security doors and pool fencing are everyday jobs here.",
+    "localNotes": [
+      "Homes near the coast see faster corrosion. Ask about galvanizing, powder coating, stainless or aluminum.",
+      "Some railing, guardrail and gate work needs a building permit. Ask your installer who pulls it for your city.",
+      "Pool fences and gates have barrier requirements. Confirm the gate is self-closing and self-latching."
+    ],
+    "partners": [
+      {
+        "name": "LA Railing Pros",
+        "type": "Quote service",
+        "area": "Greater Los Angeles",
+        "services": [
+          "Glass railings",
+          "Cable railings",
+          "Stair railings",
+          "Iron & steel railings",
+          "Deck & balcony railings",
+          "Railing repair"
+        ],
+        "summary": "Railing specialists serving greater Los Angeles: glass, cable, stair, iron, deck and balcony railings and repairs.",
+        "website": "https://larailingpros.com/"
+      },
+      {
+        "name": "LA Handrails",
+        "type": "Quote service",
+        "area": "Greater Los Angeles",
+        "services": [
+          "Outdoor step handrails",
+          "Interior stair handrails",
+          "Metal handrails",
+          "ADA & commercial handrails",
+          "Handrail repair"
+        ],
+        "summary": "Handrail specialists serving greater Los Angeles: outdoor step rails, interior stair rails, metal and ADA handrails.",
+        "website": "https://losangeleshandrails.com/"
+      }
+    ],
+    "listings": [
+      {
+        "name": "Isaac's Ironworks Inc.",
+        "area": "North Hollywood",
+        "services": [
+          "Iron doors",
+          "Balcony railings",
+          "Fences",
+          "Gates",
+          "Spiral stairs",
+          "Cable railings"
+        ],
+        "summary": "Family-owned custom shop doing entry doors, balcony and interior railings, fences and gates, pool enclosures, spiral stairs, and electric gate repair.",
+        "source": "https://angi.com/companylist/us/ca/north-hollywood/isaac%27s-ironworks-inc-reviews-4599421.htm"
+      },
+      {
+        "name": "Los Angeles Iron Works",
+        "area": "Los Angeles (Baxter St)",
+        "services": [
+          "Driveway gates",
+          "Iron railings",
+          "Stainless & aluminum railings",
+          "Fences"
+        ],
+        "summary": "Driveway gates, stainless and aluminum railings, wrought iron stairs and railings, pedestrian gates and fencing.",
+        "source": "https://www.angi.com/companylist/us/ca/los-angeles/wrought-iron.htm"
+      },
+      {
+        "name": "West Coast Metalcrafts, Inc.",
+        "area": "Long Beach",
+        "services": [
+          "Iron railings",
+          "Fences",
+          "Gates",
+          "Stairs",
+          "Window bars"
+        ],
+        "summary": "Long Beach fabricator of window bars, screen doors, step railings, fencing, gates, staircases and pool fence.",
+        "source": "https://www.houzz.com/professionals/ironwork/west-coast-metalcrafts-inc-pfvwus-pf~1705257781"
+      },
+      {
+        "name": "JRC Wrought Iron",
+        "area": "Rosemead",
+        "services": [
+          "Gates",
+          "Security doors",
+          "Wrought iron"
+        ],
+        "summary": "Wrought iron manufacturer and installer serving Los Angeles County and north Orange County.",
+        "source": "https://angi.com/companylist/us/ca/rosemead/jrc-wrought-iron-reviews-7690824.htm"
+      },
+      {
+        "name": "Unique Iron Art",
+        "area": "Los Angeles",
+        "services": [
+          "Gates",
+          "Fences",
+          "Iron railings"
+        ],
+        "summary": "Custom iron shop building high-end gates, fencing and railings across LA and the San Gabriel Valley.",
+        "source": "https://www.houzz.com/professionals/ironwork/unique-iron-art-pfvwus-pf~1478624339"
+      },
+      {
+        "name": "Perez Brothers Iron Works",
+        "area": "Westside Los Angeles",
+        "services": [
+          "Iron railings",
+          "Balconies",
+          "Stairs",
+          "Fences",
+          "Iron doors"
+        ],
+        "summary": "Family-owned shop with over 27 years of custom wrought iron for Beverly Hills, Malibu, the Palisades and Santa Monica.",
+        "source": "https://mapquest.com/us/california/perez-brothers-ornamental-iron-works-403511003"
+      },
+      {
+        "name": "RG Fine Iron Works",
+        "area": "Greater Los Angeles",
+        "services": [
+          "Estate gates",
+          "Iron railings",
+          "Stairs",
+          "Fences",
+          "Gate access systems"
+        ],
+        "summary": "Estate and entry gates, staircases, interior and exterior railings, fencing and gate access systems, with historical reproduction work.",
+        "source": "https://www.houzz.co.uk/pro/rgfineiron/rg-fine-iron-works"
+      },
+      {
+        "name": "JL Ironworks",
+        "area": "Los Angeles (S Main St)",
+        "services": [
+          "Wrought iron"
+        ],
+        "summary": "Listed for wrought iron work in Los Angeles.",
+        "source": "https://www.angi.com/companylist/us/ca/los-angeles/wrought-iron.htm?page=2"
+      }
+    ]
+  },
+  {
+    "slug": "twin-cities-mn",
+    "city": "Minneapolis–St. Paul",
+    "state": "MN",
+    "stateName": "Minnesota",
+    "metroLabel": "the Twin Cities",
+    "areas": [
+      "Minneapolis",
+      "St. Paul",
+      "Edina",
+      "Bloomington",
+      "Minnetonka",
+      "Plymouth",
+      "Maple Grove",
+      "Woodbury"
+    ],
+    "intro": "In the Twin Cities, the bread-and-butter job is the exterior step and porch railing on older homes, followed by deck railings and decorative iron fence. Several shops here have been fabricating for 50 to 70 years.",
+    "localNotes": [
+      "Freeze-thaw cycles and de-icing salt are hard on steel. Ask for galvanizing or powder coating on any outdoor railing.",
+      "Concrete steps heave in winter. Ask how posts are anchored so railings don't loosen.",
+      "Exterior work slows in winter. Book early if you want a spring install."
+    ],
+    "partners": [
+      {
+        "name": "Twin Cities Railing Pros",
+        "type": "Quote service",
+        "area": "Minneapolis, St. Paul and suburbs",
+        "services": [
+          "Deck railings",
+          "Porch railings",
+          "Stair railings",
+          "Cable & glass railings",
+          "Railing repair"
+        ],
+        "summary": "Railing specialists serving the Twin Cities: deck, porch, stair, cable and glass railings and repairs.",
+        "website": "https://twincitiesrailingpros.com/"
+      },
+      {
+        "name": "Twin Cities Handrails",
+        "type": "Quote service",
+        "area": "Minneapolis, St. Paul and suburbs",
+        "services": [
+          "Outdoor step handrails",
+          "Interior stair handrails",
+          "Metal handrails",
+          "ADA & commercial handrails",
+          "Handrail repair"
+        ],
+        "summary": "Handrail specialists serving the Twin Cities: outdoor step rails, basement and interior stair rails, metal and ADA handrails.",
+        "website": "https://twincitieshandrails.com/"
+      }
+    ],
+    "listings": [
+      {
+        "name": "Loftus Ornamental Iron",
+        "area": "Minneapolis (Plymouth area)",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Stairs",
+          "Cable railings",
+          "Fences"
+        ],
+        "summary": "Family-owned since 1970, making custom interior and exterior railings, gates, stairs, cable railings and ornamental fence.",
+        "source": "https://startpage.mapquest.com/us/minnesota/loftus-ornamental-iron-639296845"
+      },
+      {
+        "name": "Anchor Iron Co.",
+        "area": "Twin Cities",
+        "services": [
+          "Iron railings",
+          "Aluminum railings",
+          "Custom metal"
+        ],
+        "summary": "Custom iron railings for stairs, decks and balconies, in wrought iron or aluminum, with over 70 years in the Minneapolis area.",
+        "source": "https://www.anchoriron.com/metal-iron-works-minneapolis-mn",
+        "website": "https://www.anchoriron.com/"
+      },
+      {
+        "name": "Midwest Wrought Iron",
+        "area": "Minneapolis",
+        "services": [
+          "Wrought iron fence",
+          "Gates",
+          "Iron railings",
+          "Stairs"
+        ],
+        "summary": "Designing and building wrought iron fences, gates, railings and staircases since 1974, with historic preservation work.",
+        "source": "https://mapquest.com/us/minnesota/midwest-wrought-iron-7180076"
+      },
+      {
+        "name": "O'Brien Ornamental Iron, Inc.",
+        "area": "Golden Valley",
+        "services": [
+          "Iron railings",
+          "Aluminum railings"
+        ],
+        "summary": "Residential ornamental iron manufacturer, including cast-post aluminum railings and repairs.",
+        "source": "https://www.arcat.com/company/obrien-ornamental-iron-49955"
+      },
+      {
+        "name": "Iron Maiden Metal Fabricating, LLC",
+        "area": "Minneapolis",
+        "services": [
+          "Iron railings",
+          "Fences",
+          "Window bars"
+        ],
+        "summary": "Ornamental iron work focused on railings and fences, plus security window bars, in steel, stainless and aluminum.",
+        "source": "https://angi.com/companylist/us/mn/minneapolis/iron-maiden-metal-fabricating,-llc-reviews-8160454.htm"
+      },
+      {
+        "name": "Boe Ornamental Iron, Inc.",
+        "area": "St. Paul",
+        "services": [
+          "Ornamental iron",
+          "Fences"
+        ],
+        "summary": "Listed under ornamental metal work, fence contractors and iron works.",
+        "source": "https://bbb.org/us/mn/utica/category/ornamental-metal-work"
+      },
+      {
+        "name": "Able Rail",
+        "area": "St. Paul",
+        "services": [
+          "Iron railings",
+          "Fences"
+        ],
+        "summary": "Listed under fence contractors, iron works and ornamental metal work.",
+        "source": "https://bbb.org/us/mn/winona/category/ornamental-metal-work"
+      },
+      {
+        "name": "Bauer Metal",
+        "area": "St. Paul",
+        "services": [
+          "Custom metal",
+          "Iron railings"
+        ],
+        "summary": "Custom upscale architectural metalwork for designers, builders and homeowners.",
+        "source": "https://www.houzz.com/professionals/ironwork/blaine-mn-us-probr0-bo~t_11834~r_5018651"
+      }
+    ]
+  },
+  {
+    "slug": "boston-ma",
+    "city": "Boston",
+    "state": "MA",
+    "stateName": "Massachusetts",
+    "metroLabel": "Greater Boston",
+    "areas": [
+      "Boston",
+      "Cambridge",
+      "Somerville",
+      "Brookline",
+      "Newton",
+      "Quincy",
+      "Everett",
+      "The South Shore"
+    ],
+    "intro": "Greater Boston's older housing means a lot of railing repair and replacement on stoops, porches and roof decks, plus fire escape work on multifamily buildings. Many shops here also do gates, fences and spiral stairs.",
+    "localNotes": [
+      "Massachusetts requires fire escapes to be inspected and certified by a licensed professional every five years. Ask whether a shop is licensed for fire escape certification.",
+      "Historic neighborhoods like Back Bay and Beacon Hill have design review for exterior changes. Check before you replace visible ironwork.",
+      "Road salt and freeze-thaw cycles eat at railings. Ask about galvanizing and how posts are set into masonry."
+    ],
+    "partners": [],
+    "listings": [
+      {
+        "name": "Boston Iron Works",
+        "area": "Georgetown, MA",
+        "services": [
+          "Iron railings",
+          "Spiral stairs",
+          "Fire escapes",
+          "Fences",
+          "Gates"
+        ],
+        "summary": "Spiral staircases, railings, fire escapes, structural steel, fences and gates, with a showroom in Georgetown.",
+        "source": "https://business.google.com/v/boston-iron-works/05540980029551880420/cf59/_"
+      },
+      {
+        "name": "Nino's Iron Works",
+        "area": "Everett, MA",
+        "services": [
+          "Iron railings",
+          "Fire escapes",
+          "Fences",
+          "Gates",
+          "Window guards"
+        ],
+        "summary": "Over 30 years of wrought iron railings, fire escapes, fences and gates, spiral stairs and window guards, plus fire escape certification.",
+        "source": "https://www.thebluebook.com/iProView/806291/nino-s-iron-works-inc/subcontractors/"
+      },
+      {
+        "name": "South Shore Ornamental Iron Co.",
+        "area": "North Pembroke, MA",
+        "services": [
+          "Wrought iron fence",
+          "Aluminum fence",
+          "Driveway gates",
+          "Iron railings"
+        ],
+        "summary": "Custom aluminum, stainless and wrought iron fences, gates and railings south of Boston for over 47 years.",
+        "source": "https://www.thebluebook.com/iProView/941058/south-shore-ornamental-iron-co/subcontractors/"
+      },
+      {
+        "name": "Malatos Iron Works (MIW Corporation)",
+        "area": "Greater Boston",
+        "services": [
+          "Fences",
+          "Gates",
+          "Iron railings"
+        ],
+        "summary": "Fabricating and installing fences, gates, guardrails and ornamental rails around Back Bay and Greater Boston since 1972.",
+        "source": "https://miwcorporation.com",
+        "website": "https://miwcorporation.com/"
+      },
+      {
+        "name": "Eddie's Iron Works",
+        "area": "Everett, MA",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Fences",
+          "Spiral stairs",
+          "Fire escapes"
+        ],
+        "summary": "Custom wrought iron railings and handrails, gates, fences, spiral stairs, balconies and fire escapes.",
+        "source": "https://www.thumbtack.com/ma/everett/stairs-and-railings/eddies-iron-works/service/414526294004023304"
+      },
+      {
+        "name": "Weld Right",
+        "area": "Greater Boston",
+        "services": [
+          "Fences",
+          "Gates",
+          "Iron railings",
+          "Balconies"
+        ],
+        "summary": "Residential and commercial welding: iron fences and gates, railings and stairs, balconies and security grilles.",
+        "source": "https://angi.com/companylist/us/ma/everett/weld-right-reviews-176415.htm"
+      },
+      {
+        "name": "Amaral Industries",
+        "area": "Bellingham, MA",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Fences",
+          "Fire escapes"
+        ],
+        "summary": "Family-owned shop making custom indoor and outdoor railings, gates, fences, fireplace screens and fire escapes.",
+        "source": "https://www.bostonmagazine.com/property/2019/02/27/amaral-industries-bellingham/"
+      },
+      {
+        "name": "Adam Iron Works, Inc.",
+        "area": "Holbrook, MA",
+        "services": [
+          "Iron work",
+          "Gates",
+          "Ornamental iron"
+        ],
+        "summary": "Listed under iron works, gates and ornamental metal work.",
+        "source": "https://bbb.org/us/ma/canton/category/ornamental-metal-work"
+      }
+    ]
+  },
+  {
+    "slug": "detroit-mi",
+    "city": "Detroit",
+    "state": "MI",
+    "stateName": "Michigan",
+    "metroLabel": "Metro Detroit",
+    "areas": [
+      "Detroit",
+      "Grosse Pointe",
+      "Birmingham",
+      "Royal Oak",
+      "Troy",
+      "Novi",
+      "Dearborn",
+      "Ann Arbor"
+    ],
+    "intro": "Metro Detroit ironwork runs from porch and stair railings on older brick homes to fence, gates and modern glass and cable railings in the suburbs. A few shops here have been forging ornamental iron for 30 to 40 years.",
+    "localNotes": [
+      "Road salt and freeze-thaw cycles are hard on steel. Ask for galvanizing or powder coating on exterior work.",
+      "Older porches and steps often need masonry repair before new railings go in. Ask your installer to check.",
+      "Some suburbs and historic districts have design rules for front-yard fences and railings. Check before you order."
+    ],
+    "partners": [],
+    "listings": [
+      {
+        "name": "Diseños Ornamental Iron",
+        "area": "Southwest Detroit",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Fences",
+          "Stairs"
+        ],
+        "summary": "Family-owned ornamental iron contractor with more than 40 years of residential and commercial work, including forged scrollwork.",
+        "source": "https://angi.com/companylist/us/mi/detroit/disenos-ornamental-iron-reviews-2318414.htm"
+      },
+      {
+        "name": "Troy Ornamental Iron & Fence",
+        "area": "Troy, MI",
+        "services": [
+          "Wrought iron fence",
+          "Aluminum fence",
+          "Iron railings",
+          "Gates & openers"
+        ],
+        "summary": "Family-run for over 20 years, making iron and aluminum fence and railings, gates and gate operators, and staircases.",
+        "source": "https://www.houzz.com/professionals/fencing-and-gate-sales-and-construction/troy-ornamental-iron-and-fence-pfvwus-pf~25837895"
+      },
+      {
+        "name": "San Marino Iron Works",
+        "area": "Southeast Michigan",
+        "services": [
+          "Iron railings",
+          "Fences",
+          "Gates",
+          "Spiral stairs"
+        ],
+        "summary": "Family-owned for over 30 years, making hand-forged railings, fencing, gates, spiral staircases and steel decks.",
+        "source": "https://mapquest.com/us/michigan/san-marino-iron-289467875"
+      },
+      {
+        "name": "Lankton Metal Design",
+        "area": "Ann Arbor and Bloomfield Hills",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Custom metal"
+        ],
+        "summary": "Custom railings and gates in classic European, Art Deco and Art Nouveau styles, plus fireplace screens and range hoods.",
+        "source": "https://www.houzz.com/pro/lankton/lankton-metal-design"
+      },
+      {
+        "name": "Great Lakes Metal Fabrication",
+        "area": "Western Wayne and Oakland counties",
+        "services": [
+          "Glass railings",
+          "Cable railings",
+          "Stairs",
+          "Railing repair"
+        ],
+        "summary": "Glass and cable railings, railing installation and repair, stair design and decorative metalwork.",
+        "source": "https://www.houzz.co.nz/pro/greatlakesmetalfab/great-lakes-metal-fabrication"
+      },
+      {
+        "name": "Heavenly Gates Fence and Iron",
+        "area": "Detroit",
+        "services": [
+          "Fences",
+          "Gates",
+          "Ornamental iron"
+        ],
+        "summary": "Fence contractor and ornamental metal shop serving Wayne, Oakland and Macomb counties.",
+        "source": "https://bbb.org/us/mi/category/ornamental-metal-work"
+      }
+    ]
+  },
+  {
+    "slug": "charlotte-nc",
+    "city": "Charlotte",
+    "state": "NC",
+    "stateName": "North Carolina",
+    "metroLabel": "Charlotte metro",
+    "areas": [
+      "Charlotte",
+      "Matthews",
+      "Mint Hill",
+      "Huntersville",
+      "Cornelius",
+      "Concord",
+      "Gastonia",
+      "Monroe",
+      "Fort Mill, SC",
+      "Rock Hill, SC"
+    ],
+    "intro": "The Charlotte metro reaches from Mecklenburg County into Union, Cabarrus and Gaston counties and south into York and Lancaster counties in South Carolina, so many shops work on both sides of the state line. Many of the iron shops here are small fabricators in Charlotte, Matthews and Monroe, while larger fence companies handle aluminum and ornamental steel fence and gates. Typical jobs are porch and stair railings, iron or aluminum fence, and driveway gates with openers.",
+    "localNotes": [
+      "Charlotte has eight local historic districts: Dilworth, Fourth Ward, Hermitage Court, McCrorey Heights, Oaklawn Park, Plaza Midwood, Wesley Heights and Wilmore. The city says new or replacement fencing and other exterior changes there typically need a Certificate of Appropriateness from the Historic District Commission before work starts, so check with the commission first.",
+      "Inside Charlotte city limits, a fence or wall built along a city street typically needs a free Fence and Wall Certificate from the Charlotte Department of Transportation instead of a permit, and it can't sit in the sight triangle at an intersection. Fences entirely in back or side yards aren't part of that program; check the city's zoning rules for height limits.",
+      "Fort Mill, Tega Cay, Rock Hill and Indian Land are in South Carolina, and towns like Matthews, Huntersville and Concord set their own rules. Check with the town or county where the property sits, and with your HOA if you have one, before ordering a fence or gate."
+    ],
+    "partners": [],
+    "listings": [
+      {
+        "name": "Boudreaux's Iron Shop",
+        "area": "Charlotte",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Aluminum fence",
+          "Stairs"
+        ],
+        "summary": "Fabricates custom ornamental wrought iron railings, staircases, gates and aluminum fences, and does repairs and restorations in iron, aluminum and steel.",
+        "source": "https://homeguide.com/nc/huntersville/welding/boudreaux-s-iron-shop-PHxyUljg3G"
+      },
+      {
+        "name": "Watson Steel & Iron Works",
+        "area": "Matthews",
+        "services": [
+          "Iron railings",
+          "Driveway gates",
+          "Stairs",
+          "Balconies"
+        ],
+        "summary": "Steel and iron fabrication shop whose residential work covers iron driveway gates, railings, staircases, balconies, window bars and fencing, alongside commercial structural steel.",
+        "source": "https://clutch.co/profile/watson-steel-iron-works"
+      },
+      {
+        "name": "Decorative Iron of North Carolina",
+        "area": "Charlotte",
+        "services": [
+          "Iron railings",
+          "Balconies"
+        ],
+        "summary": "Makes custom-designed balconies and railings and also sells standard balcony and railing designs online.",
+        "source": "https://www.houzz.co.nz/professionals/blacksmiths-and-welders/c/Myers-Park--NC"
+      },
+      {
+        "name": "Ben Andrews",
+        "area": "Charlotte",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Custom metal"
+        ],
+        "summary": "Artist blacksmith making custom hand-forged railings, gates, arbors, fireplace accessories and architectural pieces.",
+        "source": "https://www.houzz.co.nz/professionals/blacksmiths-and-welders/charlotte"
+      },
+      {
+        "name": "Master Fabrication",
+        "area": "Charlotte",
+        "services": [
+          "Iron railings",
+          "Stairs",
+          "Gates"
+        ],
+        "summary": "Custom metal shop focused on wrought iron railings and balusters that also builds ornamental gates and fences and does welding repairs.",
+        "source": "https://www.thumbtack.com/nc/charlotte/stairs-and-railings/master-fabrication/service/246979946449232899"
+      },
+      {
+        "name": "Prestige Iron Work",
+        "area": "Matthews",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Wrought iron fence"
+        ],
+        "summary": "Metal fabrication shop making custom railings, fences, gates and doors in iron, aluminum and stainless steel for homes and businesses.",
+        "source": "https://www.houzz.jp/pro/prestigeiron1/prestige-iron-work"
+      },
+      {
+        "name": "J&P Metal Arts, Inc.",
+        "area": "Monroe",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Balconies",
+          "Custom metal"
+        ],
+        "summary": "Small metalwork and powder-coating shop whose projects include handrails, fences, balconies, gates and banisters, plus repairs.",
+        "source": "https://www.thumbtack.com/nc/monroe/metal-fabricators/jp-metal-arts-inc/service/213762975242626237"
+      },
+      {
+        "name": "James Iron & Steel, Inc.",
+        "area": "Monroe",
+        "services": [
+          "Wrought iron fence",
+          "Gates",
+          "Iron railings",
+          "Stairs"
+        ],
+        "summary": "Residential and commercial ornamental iron work in Monroe and nearby areas, including fencing, gates, railings, stairs and doors.",
+        "source": "https://startpage.mapquest.com/us/north-carolina/james-iron-steel-inc-352289126"
+      },
+      {
+        "name": "Palmetto Iron & Forge",
+        "area": "Fort Mill, SC",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Custom metal"
+        ],
+        "summary": "Custom metalwork for homes and businesses: handrails, entrance and pedestrian gates, accessibility rails, furniture and historic restoration.",
+        "source": "https://prod.bbb.org/us/sc/fort-mill/profile/iron-works/palmetto-iron-and-forge-0473-92019789"
+      },
+      {
+        "name": "Piedmont Classical Iron",
+        "area": "Greater Charlotte",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Custom metal"
+        ],
+        "summary": "Iron and metal fabricator offering custom iron handrails, custom metal gates and ornamental ironwork across the greater Charlotte area.",
+        "source": "https://www.homeadvisor.com/rated.PiedmontClassicalIron.46523066.html"
+      },
+      {
+        "name": "American Fence and Supply Co.",
+        "area": "Charlotte",
+        "services": [
+          "Aluminum fence",
+          "Wrought iron fence",
+          "Driveway gates",
+          "Automatic gate openers"
+        ],
+        "summary": "Fence contractor and supplier with residential, commercial and gate-automation divisions, offering aluminum and steel ornamental fence, wrought iron fence, and driveway gate installation and repair.",
+        "source": "https://www.houzz.co.uk/pro/webuser-8653112/american-fence-and-supply-co"
+      },
+      {
+        "name": "Ornamental Fence Solutions, LLC",
+        "area": "Charlotte",
+        "services": [
+          "Aluminum fence",
+          "Driveway gates",
+          "Automatic gate openers"
+        ],
+        "summary": "Designs and installs fences and custom gates, including aluminum and steel ornamental fence and gates with access controls.",
+        "source": "https://www.houzz.com/professionals/fencing-and-gate-sales-and-construction/ornamental-fence-solutions-llc-pfvwus-pf~941051447"
+      },
+      {
+        "name": "Superior Fence & Rail of Charlotte",
+        "area": "Huntersville",
+        "services": [
+          "Aluminum fence",
+          "Gates"
+        ],
+        "summary": "Local office of a fence company network that installs aluminum fencing in several styles and custom walk and double-entry gates across the metro.",
+        "source": "https://www.superiorfenceandrail.com/charlotte/huntersville-fence-company",
+        "website": "https://www.superiorfenceandrail.com/charlotte/"
+      },
+      {
+        "name": "Hurd Contracting and Fabrication LLC",
+        "area": "Gastonia",
+        "services": [
+          "Custom metal",
+          "Iron fence repair"
+        ],
+        "summary": "Fabricator listed for wrought iron fence repair that handles commercial repairs and installations, custom residential projects and specialty metal work.",
+        "source": "https://www.houzz.com/professionals/ironwork/charlotte-nc-us-project-type-wrought-iron-fence-repair-probr1-bo~t_11834~r_4460243~sv_29574"
+      }
+    ]
+  },
+  {
+    "slug": "miami-fort-lauderdale-fl",
+    "city": "Miami–Fort Lauderdale",
+    "state": "FL",
+    "stateName": "Florida",
+    "metroLabel": "Miami-Dade and Broward",
+    "areas": [
+      "Miami",
+      "Miami Beach",
+      "Coral Gables",
+      "Hialeah",
+      "Kendall",
+      "Homestead",
+      "Fort Lauderdale",
+      "Hollywood",
+      "Pembroke Pines",
+      "Pompano Beach"
+    ],
+    "intro": "Ironwork in Miami-Dade and Broward runs from hand-forged gates and stair railings to aluminum pool fences, balcony railings and motorized driveway gates, and many local shops work in both iron and aluminum. Both counties sit in Florida's High-Velocity Hurricane Zone, so expect permit paperwork for new fences, gates and exterior railings.",
+    "localNotes": [
+      "Miami-Dade and Broward are in Florida's High-Velocity Hurricane Zone. Permits for aluminum and other metal fences typically need a product approval (a Notice of Acceptance) or drawings sealed by an engineer or architect, and Miami-Dade's checklist asks for an HOA approval letter where one applies. Check with your city or county building department before you order.",
+      "If a fence or gate will serve as a pool barrier, Florida's pool safety law typically calls for a barrier at least 4 feet high, with gates that open outward away from the pool and close and latch on their own. Tell your installer up front and confirm the details with your building department.",
+      "Salt air near the ocean and Biscayne Bay is hard on metal. Ask what finish you are getting (galvanizing, powder coat) and what fasteners will be used, since mixing metals, such as aluminum with plain steel screws, can speed up corrosion."
+    ],
+    "partners": [],
+    "listings": [
+      {
+        "name": "Toledo Iron Works",
+        "area": "Miami",
+        "services": [
+          "Iron railings",
+          "Driveway gates",
+          "Wrought iron fence",
+          "Stairs"
+        ],
+        "summary": "Family-founded ornamental metal shop, in business since 1969, making hand-forged gates, fencing, railings and staircases in styles from scrollwork to contemporary.",
+        "source": "https://www.houzz.com.au/pro/toledo-iron_works/toledo-iron-works"
+      },
+      {
+        "name": "Noral Iron Designs, Inc.",
+        "area": "Fort Lauderdale",
+        "services": [
+          "Iron railings",
+          "Driveway gates",
+          "Balconies",
+          "Custom metal"
+        ],
+        "summary": "Custom architectural metal shop working in steel, aluminum, stainless and bronze, making stair railings, spiral stairs, balconies, driveway and garden gates mainly for Broward clients.",
+        "source": "https://www.houzz.com.au/pro/noraliron/noral-iron-designs-inc"
+      },
+      {
+        "name": "Dario's Custom Iron Art, Inc.",
+        "area": "Northwest Miami-Dade",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Wrought iron fence",
+          "Custom metal"
+        ],
+        "summary": "Family-run South Florida iron shop making custom gates, fences, stair railings, doors and pergolas for homes and businesses.",
+        "source": "https://www.houzz.com.sg/pro/darioscustomironart/darios-custom-iron-art"
+      },
+      {
+        "name": "Avion Metal Works, Inc.",
+        "area": "North Miami Beach",
+        "services": [
+          "Iron railings",
+          "Aluminum railings",
+          "Driveway gates",
+          "Balconies"
+        ],
+        "summary": "Makes wrought iron and aluminum stair and balcony railings, driveway gates, fences, doors and window guards to each client's design.",
+        "source": "https://www.houzz.co.uk/pro/joan-maurice/avion-metal-works-inc"
+      },
+      {
+        "name": "Rivas Metals Design Inc",
+        "area": "Hialeah",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Wrought iron fence",
+          "Custom metal"
+        ],
+        "summary": "Family-run shop doing custom wrought ironwork, including interior and exterior railings, gates, fences and entry doors in iron, aluminum, stainless steel and glass.",
+        "source": "https://www.houzz.com.au/pro/rivasmetaldesignsinc/rivas-metals-design-inc"
+      },
+      {
+        "name": "Hevia Aluminum & Iron Works, Inc.",
+        "area": "Miami",
+        "services": [
+          "Iron railings",
+          "Aluminum railings",
+          "Gates",
+          "Aluminum fence"
+        ],
+        "summary": "Aluminum and iron shop established in 1979 that makes custom railings, gates, fencing and trellises for homes and businesses.",
+        "source": "https://startpage.mapquest.com/us/florida/hevia-aluminum-iron-works-4374034"
+      },
+      {
+        "name": "Griffiths Metal Products Inc.",
+        "area": "South Miami-Dade",
+        "services": [
+          "Aluminum fence",
+          "Driveway gates",
+          "Automatic gate openers",
+          "Iron railings"
+        ],
+        "summary": "Family-owned fence and metal company founded in 1961, doing fencing, driveway gates and gate motors, railings and spiral stairs from Coral Gables south to Homestead (it does not serve Broward).",
+        "source": "https://angi.com/companylist/us/fl/miami/griffiths-metal-products-inc-reviews-383702.htm"
+      },
+      {
+        "name": "1 Quick Aluminum & Iron Work Inc",
+        "area": "Miami",
+        "services": [
+          "Iron railings",
+          "Driveway gates",
+          "Aluminum fence",
+          "Stairs"
+        ],
+        "summary": "Custom interior and exterior metalwork, from hand-forged and glass railings to driveway gates, security fencing and stair and balcony railings.",
+        "source": "https://www.homeadvisor.com/rated.1quickaluminumironworkinc.155731258.html"
+      },
+      {
+        "name": "ADB Designs Inc",
+        "area": "Hollywood",
+        "services": [
+          "Gates",
+          "Iron railings",
+          "Balconies",
+          "Custom metal"
+        ],
+        "summary": "Small studio making custom, hand-forged entrance gates, railings, balconies and lighting in iron, aluminum and bronze for homes and commercial projects.",
+        "source": "https://thumbtack.com/fl/hollywood/metal-fabricators/adb-designs-inc/service/416537533767745549"
+      },
+      {
+        "name": "Rod's Reliable Welding",
+        "area": "Fort Lauderdale",
+        "services": [
+          "Iron railings",
+          "Driveway gates",
+          "Aluminum fence",
+          "Gate repair"
+        ],
+        "summary": "On-site welding and fabrication shop that builds and installs custom indoor and outdoor railings, fences, and driveway and security gates, and handles repairs.",
+        "source": "https://www.thumbtack.com/fl/fort-lauderdale/fences/rods-reliable-welding/service/253141280006997104"
+      },
+      {
+        "name": "Fine Edge Industries LLC",
+        "area": "Pembroke Park",
+        "services": [
+          "Wrought iron fence",
+          "Gates",
+          "Iron railings",
+          "Gate repair"
+        ],
+        "summary": "Welding and fabrication company that installs and repairs wrought iron fence, custom gates and handrails, with mobile welding across Miami-Dade, Broward and Palm Beach.",
+        "source": "https://www.homeadvisor.com/rated.fineedgeindustries.158682855.html"
+      },
+      {
+        "name": "Florida Pro Welding LLC",
+        "area": "Fort Lauderdale",
+        "services": [
+          "Gates",
+          "Aluminum fence",
+          "Stairs",
+          "Balconies"
+        ],
+        "summary": "Family-owned welding and fabrication shop building custom gates, aluminum fencing, staircases, balconies and handrails.",
+        "source": "https://www.thumbtack.com/business/586137438621728769"
+      },
+      {
+        "name": "CBR Steel Fabricators",
+        "area": "Pompano Beach",
+        "services": [
+          "Gates",
+          "Iron railings",
+          "Stairs",
+          "Custom metal"
+        ],
+        "summary": "Family-owned fabricator doing structural and ornamental metalwork, including gates, fences, staircases and railings, and handling city permits for its jobs.",
+        "source": "https://www.thumbtack.com/fl/pompano-beach/stairs-and-railings/cbr-steel-fabricators/service/520283205414273028"
+      },
+      {
+        "name": "Gate Motors Unlimited",
+        "area": "Miami (serves Miami-Dade and Broward)",
+        "services": [
+          "Automatic gate openers",
+          "Gate repair"
+        ],
+        "summary": "Installs and services automatic gate opener motors for homes and businesses, including solar-powered setups, from Florida City to Fort Lauderdale.",
+        "source": "https://www.thumbtack.com/fl/miami/fences/gate-motors-unlimited/service/436563123403513858"
+      }
+    ]
+  },
+  {
+    "slug": "san-antonio-tx",
+    "city": "San Antonio",
+    "state": "TX",
+    "stateName": "Texas",
+    "metroLabel": "Bexar County and the Hill Country edge",
+    "areas": [
+      "San Antonio",
+      "Alamo Heights",
+      "Stone Oak",
+      "Helotes",
+      "Leon Valley",
+      "Boerne",
+      "New Braunfels",
+      "Schertz",
+      "Universal City",
+      "Seguin"
+    ],
+    "intro": "San Antonio has a long line of family iron shops, several in business for 40 years or more, that build security bars, stair and porch railings, iron doors and driveway gates. Ornamental iron is also a common front-yard choice here because the city's fence rules allow a taller front fence when it is mostly open.",
+    "localNotes": [
+      "Inside San Antonio city limits, building or repairing more than 25% of a fence typically needs a permit from Development Services. Front-yard fences are generally limited to 3 feet if solid, or 5 feet if the fence is predominantly open (about 70% open), which is how most iron fences are built. Confirm with Development Services before you order.",
+      "Properties with a historic zoning overlay, such as those in La Villita, St. Paul Square or the downtown districts, need a Certificate of Appropriateness from the Office of Historic Preservation for exterior changes, including work in side and rear yards. Get that approval before a shop starts fabricating.",
+      "Boerne, New Braunfels, Schertz, Seguin and other suburbs are separate cities with their own fence and permit rules, and many newer subdivisions have HOA design rules too. Check both before you pick a style or height."
+    ],
+    "partners": [],
+    "listings": [
+      {
+        "name": "Hernandez Iron Works",
+        "area": "San Antonio (West Side)",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Wrought iron fence",
+          "Window guards"
+        ],
+        "summary": "Local, family-owned shop in business since 1980 that builds fences, gates, handrails, window guards, iron doors and fire-escape releases for homes and businesses.",
+        "source": "https://www.hernandezironworks.com/services",
+        "website": "https://www.hernandezironworks.com/"
+      },
+      {
+        "name": "Serrato's Fence & Welding",
+        "area": "San Antonio (near downtown)",
+        "services": [
+          "Iron railings",
+          "Driveway gates",
+          "Wrought iron fence",
+          "Window guards"
+        ],
+        "summary": "In business since 1994, building burglar bars, residential and commercial fences and gates, driveway gates and arches, and stair, porch and balcony railings across Bexar County.",
+        "source": "https://serratosfencesandwelding.com/",
+        "website": "https://serratosfencesandwelding.com/"
+      },
+      {
+        "name": "Aztec Fence & Ornamental Iron",
+        "area": "San Antonio",
+        "services": [
+          "Wrought iron fence",
+          "Gates",
+          "Gate operators",
+          "Railings"
+        ],
+        "summary": "Family-run fence and iron company dating to 1954 that installs wrought iron, wood and chain-link fence, custom gates and gate operators, and stair and handrails.",
+        "source": "https://www.aztecfencesa.com/wrought-iron-fencing",
+        "website": "https://www.aztecfencesa.com/"
+      },
+      {
+        "name": "Alamo City Custom Welding",
+        "area": "San Antonio (East Side)",
+        "services": [
+          "Railings",
+          "Automatic gates",
+          "Fences",
+          "Stairs"
+        ],
+        "summary": "Welding and fabrication shop doing staircases, handrails, fencing and automatic gates, including gate repairs, for homes, businesses and apartment communities.",
+        "source": "https://www.alamocitycustomwelding.com/",
+        "website": "https://www.alamocitycustomwelding.com/"
+      },
+      {
+        "name": "Oscar's Custom Iron Works",
+        "area": "San Antonio (Blanco Rd)",
+        "services": [
+          "Iron railings",
+          "Driveway gates",
+          "Balconies",
+          "Stairs"
+        ],
+        "summary": "Long-running custom iron shop making staircases, handrails, balconies, fencing, gates and iron doors.",
+        "source": "https://angi.com/companylist/us/tx/san-antonio/oscar%27s-custom-iron-works-reviews-6652031.htm"
+      },
+      {
+        "name": "San Marcos Iron Doors",
+        "area": "San Antonio (North Central) and San Marcos",
+        "services": [
+          "Iron doors",
+          "Gates",
+          "Railings"
+        ],
+        "summary": "Iron door company with showrooms in San Antonio and San Marcos that also sells gates and interior and exterior staircase railings.",
+        "source": "http://www.sanmarcosirondoors.com",
+        "website": "http://www.sanmarcosirondoors.com"
+      },
+      {
+        "name": "16 Ga. Industries",
+        "area": "Spring Branch",
+        "services": [
+          "Railings",
+          "Gates",
+          "Wrought iron fence",
+          "Balconies"
+        ],
+        "summary": "Hill Country metal shop doing interior and exterior railings, Juliet balconies, gate fabrication and installation, and wrought iron fence work from San Antonio to Kerrville.",
+        "source": "https://www.houzz.com/professionals/ironwork/16-ga-industries-pfvwus-pf~346564873"
+      },
+      {
+        "name": "Shelton's Outback Fence Co.",
+        "area": "New Braunfels",
+        "services": [
+          "Wrought iron fence",
+          "Aluminum fence",
+          "Driveway gates"
+        ],
+        "summary": "Fence contractor around New Braunfels, Seguin and Canyon Lake that installs and repairs wrought iron and aluminum fence and installs automatic and driveway gates.",
+        "source": "https://www.houzz.com/professionals/fencing-and-gate-sales-and-construction/shelton-s-outback-fence-co-pfvwus-pf~2081708405",
+        "website": "https://sheltonsoutbackfence.com/"
+      },
+      {
+        "name": "M. G. Welding & Fences",
+        "area": "San Antonio area",
+        "services": [
+          "Wrought iron fence",
+          "Driveway gates",
+          "Fence repair"
+        ],
+        "summary": "Welding and fence company in business since 2001 that installs and repairs wrought iron fence and installs driveway and security gates.",
+        "source": "https://www.homeadvisor.com/rated.mgweldingfences.158986278.html"
+      }
+    ]
+  },
+  {
+    "slug": "austin-tx",
+    "city": "Austin",
+    "state": "TX",
+    "stateName": "Texas",
+    "metroLabel": "Travis, Williamson and Hays counties",
+    "areas": [
+      "Austin",
+      "Round Rock",
+      "Pflugerville",
+      "Cedar Park",
+      "Leander",
+      "Georgetown",
+      "Lakeway",
+      "Dripping Springs",
+      "Buda",
+      "Kyle"
+    ],
+    "intro": "Austin's iron work splits between established fence companies that manufacture ornamental iron fence and gates, and small custom welding shops that build stair railings, handrails and one-off gates. Automatic gates are common on larger lots in the western Hill Country suburbs, and several local firms specialize in gate operators and gate repair.",
+    "localNotes": [
+      "In the City of Austin, a fence typically needs a permit if it is in a floodplain, taller than 7 feet, or serves as a pool barrier. Solid fences on a property line are generally capped at 6 feet, but ornamental fences that are 20% solid or less, like most iron fence, are not held to those height limits. Confirm with Development Services before you build.",
+      "Lots in Austin's wildland-urban interface may need extra review for fences over 6 feet, and properties in local historic districts have their own design standards. Austin's Land Use Assistance appointments are the place to check before you order.",
+      "Round Rock, Cedar Park, Georgetown, Pflugerville and the other suburbs set their own fence rules, and many subdivisions add HOA limits on fence style, height and color. Check both before you sign a quote."
+    ],
+    "partners": [],
+    "listings": [
+      {
+        "name": "Northwest Fence & Iron",
+        "area": "Northeast Austin (Dessau Rd)",
+        "services": [
+          "Wrought iron fence",
+          "Driveway gates",
+          "Railings"
+        ],
+        "summary": "Fence company operating since the early 1990s that manufactures and installs ornamental iron fence and gates, with a fabrication division that makes deck railings.",
+        "source": "https://angi.com/companylist/us/tx/austin/northwest-fence-and-iron-reviews-282747.htm",
+        "website": "http://www.nwiron.com/"
+      },
+      {
+        "name": "Viking Fence",
+        "area": "North Austin",
+        "services": [
+          "Wrought iron fence",
+          "Driveway gates",
+          "Automatic gates"
+        ],
+        "summary": "Texas fence company founded in 1972 that installs residential wrought iron and ornamental fence, iron gates and automatic driveway gates.",
+        "source": "https://www.vikingfence.com/?p=30553",
+        "website": "https://www.vikingfence.com/"
+      },
+      {
+        "name": "Capital City Gates",
+        "area": "West Austin",
+        "services": [
+          "Driveway gates",
+          "Gate repair",
+          "Gate openers",
+          "Access control"
+        ],
+        "summary": "Gate specialist since 2017 that builds custom iron gates and installs, repairs and maintains automatic gates and their operators and controls.",
+        "source": "https://www.bbb.org/us/tx/austin/profile/gates/capital-city-gates-llc-0825-1000139479",
+        "website": "https://www.fixmygateaustin.com/"
+      },
+      {
+        "name": "Compound Security Specialists",
+        "area": "South Austin",
+        "services": [
+          "Gate openers",
+          "Custom gates",
+          "Access control"
+        ],
+        "summary": "Security and gate company in business since 1987 that installs gate operators, keypads and card readers and builds custom gates and ironwork.",
+        "source": "https://angi.com/companylist/us/tx/austin/compound-security-specialists-reviews-337630.htm"
+      },
+      {
+        "name": "Iron Forged By Design",
+        "area": "Austin",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Iron doors",
+          "Stairs"
+        ],
+        "summary": "Blacksmith and fabrication shop making iron doors, gates, handrails and stairs and doing wrought iron fence installation and repair.",
+        "source": "https://www.houzz.com/professionals/ironwork/iron-forged-by-design-pfvwus-pf~1169252405"
+      },
+      {
+        "name": "Loose Cannon Industries",
+        "area": "Austin",
+        "services": [
+          "Gates",
+          "Railings",
+          "Wrought iron fence",
+          "Custom metal"
+        ],
+        "summary": "Family-owned custom fabrication shop doing fencing, gates, railings and metal art for homes and light commercial work.",
+        "source": "https://www.houzz.com/professionals/ironwork/loose-cannon-industries-pfvwus-pf~473199469",
+        "website": "https://www.loosecannonatx.com/"
+      },
+      {
+        "name": "KBG Welding",
+        "area": "North Austin / Pflugerville",
+        "services": [
+          "Handrails",
+          "Wrought iron fence",
+          "Custom metal"
+        ],
+        "summary": "Locally owned welding shop that builds steel handrails, installs and repairs wrought iron fence, and makes shade structures, carports and other custom steel work.",
+        "source": "https://www.houzz.com/professionals/ironwork/kbg-welding-pfvwus-pf~977027886",
+        "website": "https://kbgwelding.com/"
+      },
+      {
+        "name": "VC Cuellar Welding",
+        "area": "Leander",
+        "services": [
+          "Wrought iron fence",
+          "Custom metal"
+        ],
+        "summary": "Family-owned ornamental iron and welding shop serving central Texas for about two decades, doing wrought iron fence installation and repair and steel fabrication.",
+        "source": "https://www.houzz.com/professionals/ironwork/vc-cuellar-welding-pfvwus-pf~126358052",
+        "website": "https://www.vccuellarwelding.com/"
+      },
+      {
+        "name": "DezIron",
+        "area": "Buda",
+        "services": [
+          "Iron railings",
+          "Cable railings",
+          "Wrought iron fence",
+          "Stairs"
+        ],
+        "summary": "Ornamental metal shop with more than 20 years of experience making custom metal railings and stairs, cable railings and wrought iron fence.",
+        "source": "https://www.homeadvisor.com/rated.DezIron.55963336.html"
+      },
+      {
+        "name": "Munoz Ironwork",
+        "area": "Kyle",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Balconies",
+          "Stairs"
+        ],
+        "summary": "Iron shop making interior and exterior railings, straight and curved iron staircases, balconies, arched and square gates, and fencing.",
+        "source": "https://angi.com/companylist/us/tx/kyle/munoz-ironwork-reviews-2020805.htm"
+      }
     ]
   }
 ]

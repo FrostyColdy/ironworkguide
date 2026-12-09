@@ -44,12 +44,11 @@ if (d.faqs?.length) {
 }
 ---
 <Base title={d.title} description={d.description} schema={schema}>
-  <div class="wrap narrow">
-    <p class="breadcrumb"><a href="/guides/">Guides</a> › {d.category}</p>
-    <p class="eyebrow">{d.category}</p>
+  <div class="wrap">
+    <p class="crumb"><a href="/guides/">Guides</a> / {d.category}</p>
     <h1>{d.title}</h1>
-    <p class="meta">Published {fmt(d.published)}{d.updated && ` · Updated ${fmt(d.updated)}`}</p>
-    <div class="answer"><strong>Quick answer:</strong> {d.quickAnswer}</div>
+    <p class="updated">Published {fmt(d.published)}{d.updated && `, updated ${fmt(d.updated)}`}</p>
+    <p class="answer">{d.quickAnswer}</p>
     <article class="article">
       <Content />
       {d.faqs?.length && (
@@ -64,15 +63,15 @@ if (d.faqs?.length) {
       <ol class="sources">
         {d.sources.map((s) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.title}</a></li>)}
       </ol>
-      <p class="fineprint">Prices are national ranges from the sources above and change with location, materials and design. They are not quotes. Get two or three written estimates before you hire.</p>
+      <p class="small">Prices are national ranges from the sources above and change with location, materials and design. They are not quotes. Get two or three written estimates before you hire.</p>
     </article>
 
     <h2>Find a company near you</h2>
-    <div class="grid">
+    <ul class="link-list read">
       {related.map((c) => (
-        <a class="card" href={`/directory/${c.slug}/`}><h3>{c.city}</h3><p class="meta">{c.listings.length} companies</p></a>
+        <li><a href={`/directory/${c.slug}/`}><strong>{c.city}, {c.state}</strong><span class="count">{c.listings.length + c.partners.length} companies</span></a></li>
       ))}
-    </div>
-    <div style="margin-top:28px"><LeadForm /></div>
+    </ul>
+    <div class="read" style="margin-top:40px"><LeadForm /></div>
   </div>
 </Base>

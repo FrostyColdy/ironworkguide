@@ -17,6 +17,7 @@ const orgSchema = {
   '@type': 'Organization',
   name: SITE.name,
   url: SITE.url,
+  logo: `${SITE.url}/favicon.svg`,
   description: SITE.tagline,
 };
 const schemas = [orgSchema, ...(schema ? (Array.isArray(schema) ? schema : [schema]) : [])];
@@ -37,12 +38,18 @@ const schemas = [orgSchema, ...(schema ? (Array.isArray(schema) ? schema : [sche
     <meta property="og:site_name" content={SITE.name} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet" />
     {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
   </head>
   <body>
     <header class="site-header">
       <div class="wrap">
-        <a class="logo" href="/"><span class="logo-mark">I</span> {SITE.name}</a>
+        <a class="logo" href="/" aria-label={`${SITE.name} home`}>
+          <svg width="22" height="30" viewBox="0 0 22 30" aria-hidden="true"><path d="M11 0 L16 8 L13 8 L13 30 L9 30 L9 8 L6 8 Z" fill="#24503a"/><rect x="0" y="18" width="22" height="3" fill="#24503a"/></svg>
+          {SITE.name}
+        </a>
         <nav class="nav" aria-label="Main">
           <a href="/guides/">Guides</a>
           <a href="/directory/">Directory</a>
@@ -59,27 +66,27 @@ const schemas = [orgSchema, ...(schema ? (Array.isArray(schema) ? schema : [sche
       <div class="wrap">
         <div class="footer-cols">
           <div>
-            <h4>{SITE.name}</h4>
-            <p>{SITE.tagline}</p>
+            <h3>{SITE.name}</h3>
+            <p class="muted">{SITE.tagline}</p>
+            <p class="small">Prices are ranges from published sources, not quotes. Listings come from public business information; featured partners are labeled. <a href="/about/">How we make money</a>.</p>
           </div>
           <div>
-            <h4>Directory</h4>
+            <h3>Cities</h3>
             <ul>
               {cities.map((c) => <li><a href={`/directory/${c.slug}/`}>{c.city}</a></li>)}
             </ul>
           </div>
           <div>
-            <h4>Site</h4>
+            <h3>Site</h3>
             <ul>
-              <li><a href="/guides/">All guides</a></li>
+              <li><a href="/guides/">Guides</a></li>
               <li><a href="/cost-calculator/">Cost calculator</a></li>
-              <li><a href="/get-quotes/">Get matched with a pro</a></li>
-              <li><a href="/for-pros/">Claim or update a listing</a></li>
-              <li><a href="/about/">About &amp; how we make money</a></li>
+              <li><a href="/get-quotes/">Get quotes</a></li>
+              <li><a href="/for-pros/">Claim a listing</a></li>
+              <li><a href="/about/">About</a></li>
             </ul>
           </div>
         </div>
-        <p class="fineprint" style="margin-top:24px;color:#8c949a">© {new Date().getFullYear()} {SITE.name}. Prices are ranges compiled from published sources and are not quotes. Listings come from public business information; we do not endorse any company.</p>
       </div>
     </footer>
   </body>
