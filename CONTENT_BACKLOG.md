@@ -6,6 +6,7 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 
 - [ ] Add `website` for every existing listing whose official site can be confirmed (Atlanta, Houston, DFW, Philadelphia, NYC). Doesn't count toward the 8–12 pages.
   - Progress (Dec 2, 2026): 14 added (8 Atlanta, 6 Houston). Still to do: DFW, Philadelphia and NYC, plus 4 Atlanta and 4 Houston listings with no confirmable site. Candidate sites from directories are listed in the Dec 2 pull request; they couldn't be opened during the run.
+  - Progress (Dec 9, 2026): 3 more confirmed (Anvil Iron Works in Philadelphia, Venezia Ornamental Iron Works in NYC, JAG Iron Works in DFW). Still unconfirmed: Lonestar Fence and Railing, Iron Passion LLC, A.J Ironworks (sites would not load), and A-1 Iron Works (its site shows a Stony Point, NY address, so the match is uncertain). The other DFW, Philadelphia and NYC listings have no company site in public directories.
 
 ## City directory pages (1–2 per week)
 
@@ -16,8 +17,8 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 - [x] New York City, NY
 - [x] Charlotte, NC
 - [x] Miami–Fort Lauderdale, FL
-- [ ] San Antonio, TX
-- [ ] Austin, TX
+- [x] San Antonio, TX
+- [x] Austin, TX
 - [ ] Phoenix, AZ
 - [ ] Tampa, FL
 - [ ] Orlando, FL
@@ -67,8 +68,8 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 - [x] Gate repair cost
 - [x] Cable railing cost (per foot, deck and stair)
 - [x] Glass railing cost
-- [ ] Aluminum railing cost
-- [ ] Stainless steel railing cost
+- [x] Aluminum railing cost
+- [x] Stainless steel railing cost
 - [ ] Front porch / stoop railing cost
 - [ ] Balcony railing cost
 - [ ] Spiral staircase cost

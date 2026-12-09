@@ -9,6 +9,8 @@
 - [Gate repair cost](https://ironworkguide.com/guides/gate-repair-cost/): automatic and iron gate repairs
 - [Cable railing cost](https://ironworkguide.com/guides/cable-railing-cost/): installed prices per foot for deck and stair cable railing, by post material
 - [Glass railing cost](https://ironworkguide.com/guides/glass-railing-cost/): installed prices per foot by mounting system and glass type
+- [Aluminum railing cost](https://ironworkguide.com/guides/aluminum-railing-cost/): installed prices per foot, kit prices and code basics
+- [Stainless steel railing cost](https://ironworkguide.com/guides/stainless-steel-railing-cost/): installed prices per foot, post prices and 304 vs. 316 vs. 2205 grades
 
 ## Hiring
 - [How to hire an ironwork contractor](https://ironworkguide.com/guides/how-to-hire-an-ironwork-contractor/)
@@ -27,6 +29,8 @@
 - [Detroit, MI](https://ironworkguide.com/directory/detroit-mi/)
 - [Charlotte, NC](https://ironworkguide.com/directory/charlotte-nc/)
 - [Miami–Fort Lauderdale, FL](https://ironworkguide.com/directory/miami-fort-lauderdale-fl/)
+- [San Antonio, TX](https://ironworkguide.com/directory/san-antonio-tx/)
+- [Austin, TX](https://ironworkguide.com/directory/austin-tx/)
 
 ## Tools
 - [Cost calculator](https://ironworkguide.com/cost-calculator/)
