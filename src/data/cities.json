@@ -2091,5 +2091,291 @@
         "source": "https://angi.com/companylist/us/tx/kyle/munoz-ironwork-reviews-2020805.htm"
       }
     ]
+  },
+  {
+    "slug": "phoenix-az",
+    "city": "Phoenix",
+    "state": "AZ",
+    "stateName": "Arizona",
+    "metroLabel": "Phoenix metro (the Valley)",
+    "areas": [
+      "Phoenix",
+      "Scottsdale",
+      "Paradise Valley",
+      "Tempe",
+      "Mesa",
+      "Chandler",
+      "Gilbert",
+      "Glendale",
+      "Peoria",
+      "Cave Creek"
+    ],
+    "intro": "Phoenix-area iron shops build a lot of courtyard and entry gates, security doors, view fences and pool fencing, alongside stair and balcony railings for custom homes. Pool barriers are a big part of the work here, because Arizona law sets minimum rules for fences and gates around residential pools.",
+    "localNotes": [
+      "Arizona's pool enclosure law (A.R.S. 36-1681) typically calls for a barrier at least 5 feet high with no openings a 4-inch sphere can pass through, and gates that open outward from the pool and close and latch on their own, with the latch at least 54 inches up or on the pool side. Many Valley cities have their own pool ordinances that can be stricter, so confirm with your city before you build.",
+      "In the City of Phoenix, the city's fence guide says a permit is typically needed for fences over 3 feet high, front-yard fences are generally limited to 3 feet, and side and rear fences to 6 feet. Going higher takes a variance. Check current rules with Planning and Development before you order.",
+      "Many Valley neighborhoods have HOAs that set fence and gate colors, styles and heights. Get HOA approval in writing first, and ask your installer what finish they use, since strong sun is hard on paint."
+    ],
+    "partners": [],
+    "listings": [
+      {
+        "name": "House of Iron",
+        "area": "Phoenix (South 15th St)",
+        "services": [
+          "Iron railings",
+          "Driveway gates",
+          "Pool fence",
+          "Window guards"
+        ],
+        "summary": "Wrought iron shop in business since 1970 that builds and installs pool safety fencing, entry and driveway gates, spiral stairs, railings and window guards.",
+        "source": "https://angi.com/companylist/us/az/phoenix/house-of-iron-reviews-6799063.htm"
+      },
+      {
+        "name": "Freitag's Custom Wrought Iron",
+        "area": "North Phoenix",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Pool fence",
+          "Spiral stairs"
+        ],
+        "summary": "Custom ironwork company that designs, fabricates and installs railings, courtyard and other gates, pool and view fences, doors and spiral staircases.",
+        "source": "https://freitagscustomiron.com/",
+        "website": "https://freitagscustomiron.com/"
+      },
+      {
+        "name": "Santa Fe Custom Iron Works",
+        "area": "North Phoenix (Deer Valley)",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Fences",
+          "Stairs"
+        ],
+        "summary": "Custom iron shop making balcony and stair railings, gates, fences, doors and staircases, including spiral stairs.",
+        "source": "https://santafecustomironworks.com/",
+        "website": "https://santafecustomironworks.com/"
+      },
+      {
+        "name": "Gary's Gates",
+        "area": "Phoenix",
+        "services": [
+          "Gates",
+          "Fences",
+          "Window guards"
+        ],
+        "summary": "Custom gate builder working since 2000 that also makes fencing, window guards and plasma-cut designs.",
+        "source": "https://garysgates.com/",
+        "website": "https://garysgates.com/"
+      },
+      {
+        "name": "Quintana's Iron Design",
+        "area": "West Phoenix",
+        "services": [
+          "Gates",
+          "Handrails",
+          "Custom metal"
+        ],
+        "summary": "Small iron shop making custom iron gates, handrails, furniture and decorative pieces.",
+        "source": "https://quintanasirondesign.com/",
+        "website": "https://quintanasirondesign.com/"
+      },
+      {
+        "name": "A B Wrought Iron Works",
+        "area": "North Phoenix",
+        "services": [
+          "Gates",
+          "Pool fence",
+          "Security doors",
+          "Fences"
+        ],
+        "summary": "Wrought iron company with about two decades of experience doing custom iron, fences, pool fencing, iron gates and powder-coated security doors.",
+        "source": "https://angi.com/companylist/us/az/phoenix/a-b-wrought-iron-works-reviews-432519.htm"
+      },
+      {
+        "name": "Allied Gate Co. (Allied Iron)",
+        "area": "Tempe",
+        "services": [
+          "Gates",
+          "Railings",
+          "Gate automation",
+          "Security doors"
+        ],
+        "summary": "Iron shop making gates, railings, wrought iron entry and security doors and window guards, and installing gate automation.",
+        "source": "https://angi.com/companylist/us/az/tempe/allied-gate-co-reviews-4117529.htm"
+      },
+      {
+        "name": "Creative Metals AZ",
+        "area": "Tempe",
+        "services": [
+          "Driveway gates",
+          "Automatic gates",
+          "Wrought iron fence"
+        ],
+        "summary": "Gate and fence company that installs driveway and automatic gates, wrought iron fence, dog runs and wrought iron doors.",
+        "source": "https://www.houzz.com/professionals/fencing-and-gate-sales-and-construction/creative-metals-az-pfvwus-pf~1958333029"
+      },
+      {
+        "name": "Artistic Alloys",
+        "area": "Scottsdale",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Iron doors",
+          "Fences"
+        ],
+        "summary": "Metal shop making iron entry doors, wrought iron gates, metal stair railings, steel windows and doors, and doing fence installation and repair.",
+        "source": "https://www.houzz.co.uk/pro/artisticalloys/artistic-alloy-s-design"
+      },
+      {
+        "name": "Acacia Custom Metal Works",
+        "area": "North Central Phoenix",
+        "services": [
+          "Wrought iron fence",
+          "Iron doors",
+          "Custom metal"
+        ],
+        "summary": "Blacksmith and fabrication shop doing wrought iron fence installation and repair, entry doors, steel doors and windows, and custom lighting.",
+        "source": "https://www.houzz.co.uk/pro/acaciametalscott/acacia-custom-metal-works"
+      }
+    ]
+  },
+  {
+    "slug": "tampa-fl",
+    "city": "Tampa Bay",
+    "state": "FL",
+    "stateName": "Florida",
+    "metroLabel": "Hillsborough, Pinellas and Pasco",
+    "areas": [
+      "Tampa",
+      "St. Petersburg",
+      "Clearwater",
+      "Largo",
+      "Pinellas Park",
+      "Brandon",
+      "Plant City",
+      "Wesley Chapel",
+      "Odessa",
+      "Holiday"
+    ],
+    "intro": "Tampa Bay has several long-running ornamental metal shops, a few dating to the early 1950s, that make railings, driveway and walk gates, fences and balconies in both iron and aluminum. Gate automation is its own specialty here, with dedicated companies that build, automate and service driveway and community gates.",
+    "localNotes": [
+      "In the City of Tampa, front-yard fences on residential lots are generally limited to 3 feet if solid and 4 feet if open, like decorative wrought iron. Side and rear fences next to other homes are typically capped at 6 feet. Confirm the current rules and permit needs with the city before you order.",
+      "Fences in Tampa's local historic districts, including Ybor City, Hyde Park, Seminole Heights and Tampa Heights, need a Certificate of Appropriateness from the Architectural Review Commission or, in Ybor, the Barrio Latino Commission. Get it before fabrication starts.",
+      "If a fence or gate will serve as a pool barrier, Florida's pool safety law typically calls for a barrier at least 4 feet high, with gates that open outward away from the pool and close and latch on their own. Near the bay and the Gulf, ask what finish and fasteners you're getting, since salt air is hard on metal."
+    ],
+    "partners": [],
+    "listings": [
+      {
+        "name": "Ornamental Design Inc.",
+        "area": "Tampa (East)",
+        "services": [
+          "Iron railings",
+          "Driveway gates",
+          "Walk gates",
+          "Fences"
+        ],
+        "summary": "Ornamental metal shop founded in 1950 that makes custom railings, drive and walk gates and fencing, and does repairs, for homes, gated communities and businesses across Tampa Bay.",
+        "source": "https://odi-tampa.com/",
+        "website": "https://odi-tampa.com/"
+      },
+      {
+        "name": "Mary Lame Wrought Iron & Aluminum",
+        "area": "Holiday (Pasco County)",
+        "services": [
+          "Iron railings",
+          "Aluminum railings",
+          "Gates",
+          "Balconies"
+        ],
+        "summary": "Wrought iron and aluminum company dating to 1952 that makes custom railings and staircases, gates and fences, balconies and decorative ironwork.",
+        "source": "https://marylame.com/",
+        "website": "https://marylame.com/"
+      },
+      {
+        "name": "Iron Transformation",
+        "area": "Clearwater",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Fences",
+          "Iron doors"
+        ],
+        "summary": "Pinellas-based shop making railings, fences, custom gates, staircases and iron entry doors, and doing on-site repainting and repair.",
+        "source": "https://irontransformation.com/",
+        "website": "https://irontransformation.com/"
+      },
+      {
+        "name": "That Metal Shop Inc",
+        "area": "Pinellas Park",
+        "services": [
+          "Railings",
+          "Gates",
+          "Fences",
+          "Spiral stairs"
+        ],
+        "summary": "Pinellas Park shop with more than 20 years in business (formerly Republic Aluminum and Steel) doing ornamental railings, gates, fences, spiral stairs and aluminum and steel fabrication.",
+        "source": "https://www.houzz.com/professionals/staircases-and-railings/that-metal-shop-inc-pfvwus-pf~915927744"
+      },
+      {
+        "name": "Best Made Enterprises, Inc.",
+        "area": "Tampa",
+        "services": [
+          "Iron and aluminum fence",
+          "Gates",
+          "Railings",
+          "Gate operators"
+        ],
+        "summary": "Fence and iron company in business since 1989 that fabricates, installs and repairs ornamental iron and aluminum fence and gates, gate operators, burglar bars and stair railings.",
+        "source": "https://prod.bbb.org/us/fl/tampa/profile/fence-contractors/best-made-enterprises-inc-0653-22000677"
+      },
+      {
+        "name": "Franken-Fab, LLC",
+        "area": "Tampa (Sulphur Springs)",
+        "services": [
+          "Wrought iron fence",
+          "Iron repair",
+          "Welding"
+        ],
+        "summary": "Welding and iron shop with more than 20 years of experience doing wrought iron fence installation and repair and metal restoration.",
+        "source": "https://angi.com/companylist/us/fl/tampa/frankenfab-llc-reviews-1.htm"
+      },
+      {
+        "name": "Gate Tech Inc.",
+        "area": "Plant City",
+        "services": [
+          "Driveway gates",
+          "Gate repair",
+          "Gate openers",
+          "Access control"
+        ],
+        "summary": "Family gate business, renamed Gate Tech in 1996, that fabricates custom gates and fences and installs, automates and repairs driveway gates and entry systems.",
+        "source": "https://angi.com/companylist/us/fl/plant-city/gate-tech-inc-reviews-2335273.htm"
+      },
+      {
+        "name": "Metals & Nature",
+        "area": "Plant City",
+        "services": [
+          "Garden gates",
+          "Driveway gates",
+          "Railings",
+          "Fences"
+        ],
+        "summary": "Iron garden and decor business, open since 1985, selling iron garden and driveway gates, railings, fences and custom designs, with installation available.",
+        "source": "https://metalsandnature.com/",
+        "website": "https://metalsandnature.com/"
+      },
+      {
+        "name": "Automated Gates & Engineering",
+        "area": "Tampa Bay",
+        "services": [
+          "Automatic gates",
+          "Gate repair",
+          "Call boxes"
+        ],
+        "summary": "Gate company that installs and services gate systems, driveway gates and call boxes.",
+        "source": "https://angi.com/companylist/us/fl/tampa/automated-gates-and-engineering-reviews-458083.htm"
+      }
+    ]
   }
 ]
