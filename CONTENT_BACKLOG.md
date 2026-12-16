@@ -2,19 +2,26 @@
 
 Work top to bottom within each list. Tick `[x]` in the same pull request that adds the page. Add new ideas at the bottom of the right section. Monthly runs: see `CONTENT_PLAYBOOK.md`.
 
-## City directory pages (1–2 per month)
+## First priority next run
+
+- [ ] Add `website` for every existing listing whose official site can be confirmed (Atlanta, Houston, DFW, Philadelphia, NYC). Doesn't count toward the 8–12 pages.
+  - Progress (Dec 2, 2026): 14 added (8 Atlanta, 6 Houston). Still to do: DFW, Philadelphia and NYC, plus 4 Atlanta and 4 Houston listings with no confirmable site. Candidate sites from directories are listed in the Dec 2 pull request; they couldn't be opened during the run.
+  - Progress (Dec 9, 2026): 3 more confirmed (Anvil Iron Works in Philadelphia, Venezia Ornamental Iron Works in NYC, JAG Iron Works in DFW). Still unconfirmed: Lonestar Fence and Railing, Iron Passion LLC, A.J Ironworks (sites would not load), and A-1 Iron Works (its site shows a Stony Point, NY address, so the match is uncertain). The other DFW, Philadelphia and NYC listings have no company site in public directories.
+  - Progress (Dec 16, 2026): searched again for Lonestar Fence and Railing, Iron Passion LLC and A.J Ironworks; still no company site that could be opened and matched. Consider closing this item once Cody has clicked through the candidates listed in the Dec 2 and Dec 9 pull requests.
+
+## City directory pages (1–2 per week)
 
 - [x] Atlanta, GA
 - [x] Houston, TX
 - [x] Dallas–Fort Worth, TX
 - [x] Philadelphia, PA
 - [x] New York City, NY
-- [ ] Charlotte, NC
-- [ ] Miami–Fort Lauderdale, FL
-- [ ] San Antonio, TX
-- [ ] Austin, TX
-- [ ] Phoenix, AZ
-- [ ] Tampa, FL
+- [x] Charlotte, NC
+- [x] Miami–Fort Lauderdale, FL
+- [x] San Antonio, TX
+- [x] Austin, TX
+- [x] Phoenix, AZ
+- [x] Tampa, FL
 - [ ] Orlando, FL
 - [ ] Nashville, TN
 - [ ] Raleigh–Durham, NC
@@ -22,15 +29,35 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 - [ ] Charleston, SC
 - [ ] Savannah, GA
 - [ ] New Orleans, LA
-- [ ] Washington, DC (metro)
+- [x] Washington, DC (metro)
 - [ ] Baltimore, MD
-- [ ] Boston, MA
+- [x] Boston, MA
 - [ ] Chicago, IL
-- [ ] Los Angeles, CA
+- [x] Los Angeles, CA
 - [ ] San Diego, CA
 - [ ] Las Vegas, NV
 - [ ] Denver, CO
 - [ ] Jacksonville, FL
+- [x] Minneapolis–St. Paul, MN
+- [x] Detroit, MI
+- [ ] Seattle, WA
+- [ ] Portland, OR
+- [ ] Kansas City, MO
+- [ ] St. Louis, MO
+- [ ] Columbus, OH
+- [ ] Cleveland, OH
+- [ ] Pittsburgh, PA
+- [ ] Indianapolis, IN
+- [ ] Salt Lake City, UT
+- [ ] Sacramento, CA
+- [ ] San Francisco Bay Area, CA
+- [ ] Richmond, VA
+- [ ] Birmingham, AL
+- [ ] Oklahoma City, OK
+- [ ] Milwaukee, WI
+- [ ] Cincinnati, OH
+- [ ] Louisville, KY
+- [ ] Memphis, TN
 - [ ] Northern New Jersey
 - [ ] Long Island, NY
 
@@ -40,12 +67,12 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 - [x] Wrought iron vs. aluminum fence cost
 - [x] Driveway gate cost
 - [x] Gate repair cost
-- [ ] Cable railing cost (per foot, deck and stair)
-- [ ] Glass railing cost
-- [ ] Aluminum railing cost
-- [ ] Stainless steel railing cost
-- [ ] Front porch / stoop railing cost
-- [ ] Balcony railing cost
+- [x] Cable railing cost (per foot, deck and stair)
+- [x] Glass railing cost
+- [x] Aluminum railing cost
+- [x] Stainless steel railing cost
+- [x] Front porch / stoop railing cost
+- [x] Balcony railing cost
 - [ ] Spiral staircase cost
 - [ ] Gate opener cost (swing vs. slide, solar vs. hardwired)
 - [ ] Sliding driveway gate cost
