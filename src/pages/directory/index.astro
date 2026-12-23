@@ -2,22 +2,17 @@
 import Base from '../../layouts/Base.astro';
 import cities from '../../data/cities.json';
 import { SITE } from '../../config';
-const total = cities.reduce((n, c) => n + c.listings.length, 0);
+const total = cities.reduce((n, c) => n + c.listings.length + c.partners.length, 0);
 ---
 <Base title="Ironwork Company Directory: Railings, Gates & Iron Fence by City" description={`Find iron railing, driveway gate and ornamental fence companies by city. ${total} companies across ${cities.length} metro areas.`}>
   <div class="wrap">
-    <p class="eyebrow" style="margin-top:28px">Directory · Updated {SITE.lastReviewed}</p>
-    <h1>Find an ironwork company near you</h1>
-    <p class="lede">Railing, gate and ornamental fence companies by metro area. We add new cities regularly.</p>
-    <div class="grid" style="margin-top:24px">
+    <h1 style="margin-top:32px">Railing, gate and iron fence companies by city</h1>
+    <p class="lede">{total} companies across {cities.length} metro areas, updated {SITE.lastReviewed}. New cities are added every month.</p>
+    <ul class="link-list read" style="margin-top:28px">
       {cities.map((c) => (
-        <a class="card" href={`/directory/${c.slug}/`}>
-          <span class="eyebrow">{c.stateName}</span>
-          <h3>{c.city}</h3>
-          <p class="meta">{c.listings.length} companies · {c.areas.slice(0, 3).join(', ')}…</p>
-        </a>
+        <li><a href={`/directory/${c.slug}/`}><span><strong>{c.city}, {c.state}</strong><span class="desc">{c.areas.slice(0, 5).join(', ')}</span></span><span class="count">{c.listings.length + c.partners.length} companies</span></a></li>
       ))}
-    </div>
-    <p class="fineprint" style="margin-top:24px">Don't see your city? <a href="/get-quotes/">Tell us about your project</a> and we'll try to connect you with a company that serves your area.</p>
+    </ul>
+    <p class="small" style="margin-top:16px">Don't see your city? <a href="/get-quotes/">Send us your project</a> and we'll try to find a company that serves your area.</p>
   </div>
 </Base>
