@@ -2377,5 +2377,258 @@
         "source": "https://angi.com/companylist/us/fl/tampa/automated-gates-and-engineering-reviews-458083.htm"
       }
     ]
+  },
+  {
+    "slug": "orlando-fl",
+    "city": "Orlando",
+    "state": "FL",
+    "stateName": "Florida",
+    "metroLabel": "Orange, Seminole, Osceola and Lake",
+    "areas": [
+      "Orlando",
+      "Winter Park",
+      "Winter Garden",
+      "Windermere",
+      "Ocoee",
+      "Apopka",
+      "Altamonte Springs",
+      "Lake Mary",
+      "Sanford",
+      "Kissimmee"
+    ],
+    "intro": "Orlando's metal shops build railings, gates and fences in both wrought iron and aluminum, and aluminum is especially common for pool fences, porch railings and screened lanais. Several local companies focus on automatic and security gates for homes, gated communities and businesses.",
+    "localNotes": [
+      "In the City of Orlando, a 1- or 2-family home typically doesn't need a fence permit for a wood, vinyl, aluminum or wrought iron fence 6 feet or lower, outside historic districts. A permit is needed for powered or vehicle gates, pool barriers and fences over 6 feet. Front-yard fences are generally limited to 4 feet, and driveway gates must sit at least 20 feet back from the property line. Confirm with the city before you build.",
+      "Fences in Orlando's historic districts or on landmark properties need a Certificate of Appropriateness and a permit. Winter Park, Kissimmee, Sanford and the other nearby cities set their own rules, and many subdivisions add HOA limits.",
+      "If a fence or gate will serve as a pool barrier, Florida's pool safety law typically calls for a barrier at least 4 feet high, with gates that open outward away from the pool and close and latch on their own. Tell your installer up front."
+    ],
+    "partners": [],
+    "listings": [
+      {
+        "name": "Home From Rome",
+        "area": "Orlando (Parramore / West Church St)",
+        "services": [
+          "Iron railings",
+          "Aluminum railings",
+          "Gates",
+          "Fences"
+        ],
+        "summary": "Family-owned metal shop founded in 2005 that makes wrought iron and aluminum railings, gates and fencing for homes and commercial clients across 11 Central Florida counties.",
+        "source": "http://www.homefromrome.com",
+        "website": "http://www.homefromrome.com"
+      },
+      {
+        "name": "American Security & Ornamental Gates & Controls",
+        "area": "Orlando (West)",
+        "services": [
+          "Driveway gates",
+          "Security gates",
+          "Railings",
+          "Access control"
+        ],
+        "summary": "Gate company with more than 40 years in business doing residential and commercial wrought iron and aluminum gates, security gates, perimeter fence, railings and access control.",
+        "source": "https://angi.com/companylist/us/fl/orlando/american-security-and-ornamental-gates-and-controls-reviews-393434.htm"
+      },
+      {
+        "name": "Rose Fence Company",
+        "area": "East Orlando",
+        "services": [
+          "Fences",
+          "Gates",
+          "Railings",
+          "Automated gates"
+        ],
+        "summary": "Long-running Orlando fence company that installs fence and gates, railings, automated entry gates and access controls.",
+        "source": "https://www.yellowpages.com/orlando-fl/iron-work"
+      },
+      {
+        "name": "Creative Metal Studio Inc",
+        "area": "Apopka and Mount Dora",
+        "services": [
+          "Iron railings",
+          "Custom metal"
+        ],
+        "summary": "Metal fabrication and welding shop listed with the BBB under iron railings, with locations in Apopka and Mount Dora.",
+        "source": "https://bbb.org/us/fl/orlando/category/ornamental-iron-contractor"
+      },
+      {
+        "name": "Railing Max, LLC",
+        "area": "South Orlando",
+        "services": [
+          "Cable railings",
+          "Glass railings",
+          "Stainless railings",
+          "Pool fence"
+        ],
+        "summary": "Railing installer doing stainless steel cable, rod and glass railings for stairs, balconies and pool fences, indoors and out.",
+        "source": "https://www.homeadvisor.com/rated.RailingMax.123213159.html"
+      },
+      {
+        "name": "Major League Aluminum, Inc.",
+        "area": "Northwest Orlando",
+        "services": [
+          "Aluminum railings",
+          "Porches",
+          "Patio enclosures"
+        ],
+        "summary": "Aluminum contractor whose founder has more than 35 years in the industry, installing aluminum railings, porches, carports, glass rooms and patios.",
+        "source": "https://www.houzz.co.uk/pro/majorleaguealuminum/major-league-aluminum-inc"
+      },
+      {
+        "name": "MasterIronLife",
+        "area": "Winter Park",
+        "services": [
+          "Railings",
+          "Gates",
+          "Fences",
+          "Powder coating"
+        ],
+        "summary": "Small metalwork shop doing railing installation, ornamental iron gates and fences, powder coating and repairs around Orlando and Central Florida.",
+        "source": "https://www.thumbtack.com/fl/winter-park/stairs-and-railings/masterironlife/service/560273616547102725"
+      },
+      {
+        "name": "Florida Fence Products, Inc.",
+        "area": "Ocoee",
+        "services": [
+          "Fences",
+          "Custom metal"
+        ],
+        "summary": "Fence sales and installation company with metal fabrication, listed with the BBB under railing.",
+        "source": "https://www.bbb.org/us/fl/fern-park/category/railing"
+      },
+      {
+        "name": "Carter Welding & Fabrication LLC",
+        "area": "West Orlando (Pine Hills)",
+        "services": [
+          "Fences",
+          "Ornamental metal",
+          "Welding"
+        ],
+        "summary": "Welding and fabrication shop listed for fence work and ornamental metal work in the Orlando area.",
+        "source": "https://www.bbb.org/us/fl/ocoee/category/iron-works"
+      }
+    ]
+  },
+  {
+    "slug": "nashville-tn",
+    "city": "Nashville",
+    "state": "TN",
+    "stateName": "Tennessee",
+    "metroLabel": "Middle Tennessee",
+    "areas": [
+      "Nashville",
+      "East Nashville",
+      "Brentwood",
+      "Franklin",
+      "Madison",
+      "Hendersonville",
+      "Goodlettsville",
+      "Mount Juliet",
+      "Murfreesboro",
+      "Antioch"
+    ],
+    "intro": "Middle Tennessee has a deep bench of ornamental iron shops, including family firms that have served Nashville for more than 60 years. Typical work includes porch and stair handrails, driveway and entry gates, iron fence and false balconies, plus higher-end custom railings for new homes in Williamson County.",
+    "localNotes": [
+      "In Metro Nashville, residential fences generally don't need a permit. Within the first 10 feet of the front setback, solid fences are typically limited to 30 inches, but open fences like wrought iron can go up to 72 inches. Side and rear fences can generally reach 8 feet. Confirm with Metro Codes before you build.",
+      "Properties in Nashville's historic and conservation overlays may need review by the Metro Historic Zoning Commission before exterior work. Call the commission to check before you order a fence or railing.",
+      "Franklin, Brentwood, Murfreesboro, Hendersonville and other nearby cities set their own fence rules, and many subdivisions have HOA design rules. Check both before you pick a style or height."
+    ],
+    "partners": [],
+    "listings": [
+      {
+        "name": "Madison Steel & Iron Works",
+        "area": "Madison",
+        "services": [
+          "Iron railings",
+          "Driveway gates",
+          "Fences",
+          "Balconies"
+        ],
+        "summary": "Ornamental iron shop serving a 50-mile radius around Nashville for more than 65 years, making handrails, driveway and entry gates, fencing, false balconies and window bars.",
+        "source": "http://www.madisonsteeltn.com",
+        "website": "http://www.madisonsteeltn.com"
+      },
+      {
+        "name": "Franklin Iron Works",
+        "area": "Franklin",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Fences",
+          "Stairs"
+        ],
+        "summary": "Williamson County iron shop doing railings, gates, fencing, stairs, pool-side railings and balconies for homes and commercial projects.",
+        "source": "https://www.franklinironworks.org",
+        "website": "https://www.franklinironworks.org"
+      },
+      {
+        "name": "Modern Iron Concepts, Inc",
+        "area": "Nashville (Zimmerlee St)",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Fences",
+          "Custom metal"
+        ],
+        "summary": "Custom metal shop making railings, gates, fences, furniture and lighting for homes and businesses.",
+        "source": "https://www.houzz.com/professionals/ironwork/modern-iron-concepts-inc-pfvwus-pf~563143523"
+      },
+      {
+        "name": "Herndon & Merry, Inc.",
+        "area": "Nashville (Cockrill Bend)",
+        "services": [
+          "Custom ironwork",
+          "Railings",
+          "Gates"
+        ],
+        "summary": "Long-running Nashville shop that designs, makes and installs custom decorative ironwork.",
+        "source": "https://www.houzz.com/professionals/ironwork/herndon-and-merry-inc-pfvwus-pf~1797014198"
+      },
+      {
+        "name": "Herendon Iron Work",
+        "area": "Nashville area",
+        "services": [
+          "Iron railings",
+          "Porch handrails"
+        ],
+        "summary": "Owner-run wrought iron business, on its own since 2007, making wrought iron railings and porch handrails around Nashville.",
+        "source": "http://keithherendon.com",
+        "website": "http://keithherendon.com"
+      },
+      {
+        "name": "DC's Welding and Ornamental Iron",
+        "area": "Murfreesboro",
+        "services": [
+          "Handrails",
+          "Gates",
+          "Fences",
+          "Spiral stairs"
+        ],
+        "summary": "Middle Tennessee shop in business since 1987 doing fencing, handrails, gates, spiral staircases and on-site welding repair.",
+        "source": "https://www.houzz.com/professionals/ironwork/dc-s-welding-and-ornamental-iron-pfvwus-pf~1351280743"
+      },
+      {
+        "name": "Steel Beautiful Welding & Fabrication",
+        "area": "Nashville",
+        "services": [
+          "Wrought iron fence",
+          "Aluminum fence",
+          "Driveway gates",
+          "Gate repair"
+        ],
+        "summary": "Fence and gate shop that installs and repairs wrought iron and aluminum fence and installs and repairs driveway gates.",
+        "source": "https://www.houzz.com/professionals/fencing-and-gate-sales-and-construction/steel-beautiful-welding-and-fabrication-pfvwus-pf~916561004"
+      },
+      {
+        "name": "Music City Iron Works",
+        "area": "Nashville",
+        "services": [
+          "Iron railings",
+          "Ornamental metal"
+        ],
+        "summary": "Nashville iron company in business for about five decades, listed for ornamental metal work and railings.",
+        "source": "https://www.yellowpages.com/nashville-tn/iron-work"
+      }
+    ]
   }
 ]

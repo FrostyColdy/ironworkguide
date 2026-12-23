@@ -22,8 +22,8 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 - [x] Austin, TX
 - [x] Phoenix, AZ
 - [x] Tampa, FL
-- [ ] Orlando, FL
-- [ ] Nashville, TN
+- [x] Orlando, FL
+- [x] Nashville, TN
 - [ ] Raleigh–Durham, NC
 - [ ] Greenville–Spartanburg, SC
 - [ ] Charleston, SC
@@ -73,8 +73,8 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 - [x] Stainless steel railing cost
 - [x] Front porch / stoop railing cost
 - [x] Balcony railing cost
-- [ ] Spiral staircase cost
-- [ ] Gate opener cost (swing vs. slide, solar vs. hardwired)
+- [x] Spiral staircase cost
+- [x] Gate opener cost (swing vs. slide, solar vs. hardwired)
 - [ ] Sliding driveway gate cost
 - [ ] Wrought iron gate cost (walk gates and garden gates)
 - [ ] Pool fence cost (aluminum and iron)
