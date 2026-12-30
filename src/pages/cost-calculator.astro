@@ -16,11 +16,10 @@ const gates = [
 ];
 ---
 <Base title="Iron Railing, Fence & Gate Cost Calculator" description="Estimate what an iron railing, wrought iron or aluminum fence, or driveway gate will cost, using published installed price ranges.">
-  <div class="wrap narrow">
-    <p class="eyebrow" style="margin-top:28px">Calculator · Ranges reviewed {SITE.lastReviewed}</p>
-    <h1>Ironwork cost calculator</h1>
-    <p class="lede">A quick ballpark for railings, metal fence and driveway gates, before you call anyone.</p>
-    <div class="card">
+  <div class="wrap read">
+    <h1 style="margin-top:32px">Ironwork cost calculator</h1>
+    <p class="lede">A ballpark for railings, metal fence and driveway gates before you call anyone. Ranges reviewed {SITE.lastReviewed}.</p>
+    <div class="calc">
       <form class="stack" id="calc" onsubmit="return false">
         <label>What are you installing?
           <select id="mat">
@@ -37,9 +36,9 @@ const gates = [
         </label>
       </form>
       <div class="calc-result" aria-live="polite">
-        <div class="meta">Estimated installed cost</div>
+        <div class="muted">Estimated installed cost</div>
         <div class="big" id="out">—</div>
-        <div class="fineprint" id="breakdown"></div>
+        <div class="small" id="breakdown"></div>
       </div>
     </div>
     <h2>Where these numbers come from</h2>
@@ -47,8 +46,8 @@ const gates = [
       {materials.map((m) => <li><strong>{m.label}:</strong> {m.note}</li>)}
       {gates.filter((g) => g.note).map((g) => <li><strong>{g.label}:</strong> {g.note}</li>)}
     </ul>
-    <p class="fineprint">These are national ranges, not quotes. Custom designs, hand-forged work, permits, removal of old fence or railing, slopes and access can push the price higher. See the full <a href="/guides/">cost guides</a> for details and sources.</p>
-    <div style="margin-top:28px"><LeadForm heading="Get exact quotes from a local pro" /></div>
+    <p class="small">These are national ranges, not quotes. Custom designs, hand-forged work, permits, removal of old fence or railing, slopes and access can push the price higher. See the full <a href="/guides/">cost guides</a> for details and sources.</p>
+    <div style="margin-top:28px"><LeadForm heading="Get real quotes from a local company" /></div>
   </div>
   <script is:inline>
     (function () {
