@@ -2630,5 +2630,264 @@
         "source": "https://www.yellowpages.com/nashville-tn/iron-work"
       }
     ]
+  },
+  {
+    "slug": "raleigh-nc",
+    "city": "Raleigh–Durham",
+    "state": "NC",
+    "stateName": "North Carolina",
+    "metroLabel": "the Triangle",
+    "areas": [
+      "Raleigh",
+      "Durham",
+      "Cary",
+      "Chapel Hill",
+      "Apex",
+      "Wake Forest",
+      "Garner",
+      "Morrisville",
+      "Holly Springs",
+      "Fuquay-Varina"
+    ],
+    "intro": "The Triangle has a mix of long-running ornamental iron shops in Raleigh, Garner and Durham and newer fabricators serving fast-growing suburbs like Cary, Apex and Wake Forest. Typical work includes porch and stair railings, driveway and garden gates, iron and aluminum fence, balconies and spiral stairs.",
+    "localNotes": [
+      "In Raleigh, you typically need a permit before you add, move or replace 50% or more of a residential fence, and a zoning permit can be needed for smaller repairs if the material, height or location changes. Confirm with the City of Raleigh permit desk before work starts.",
+      "If your home is in a Raleigh local historic district or is a Raleigh Historic Landmark, exterior changes such as fences and railings typically need a Certificate of Appropriateness from the Raleigh Historic Development Commission, and that approval may be needed before you apply for a permit.",
+      "Rules change from town to town. Durham's code typically limits street-front fences to 4 feet outside its Rural Tier and allows 8 feet on sides and rear away from the street, while Cary generally doesn't require a permit for fences 8 feet or under unless they sit near a major road. Check your own town and HOA before ordering."
+    ],
+    "partners": [],
+    "listings": [
+      {
+        "name": "Cast Iron Elegance",
+        "area": "Raleigh (Purser Dr)",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Spiral stairs",
+          "Fences"
+        ],
+        "summary": "Triangle ornamental iron shop, in business since 2005, making iron railings, gates, spiral stairs, window guards and fencing, with in-house powder coating.",
+        "source": "https://castironelegance.com",
+        "website": "https://castironelegance.com"
+      },
+      {
+        "name": "Raleigh Wrought Iron Co.",
+        "area": "Raleigh (Garner Rd)",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Balconies",
+          "Fences",
+          "Repair"
+        ],
+        "summary": "Raleigh shop founded in 1998 that designs, forges and installs railings, gates, balconies and fences, and repairs and restores old ironwork across the Triangle.",
+        "source": "https://raleighwroughtironandfence.com",
+        "website": "https://raleighwroughtironandfence.com"
+      },
+      {
+        "name": "Fence & Iron Fabrication, LLC",
+        "area": "Raleigh",
+        "services": [
+          "Iron gates",
+          "Iron fence",
+          "Aluminum fence",
+          "Railings"
+        ],
+        "summary": "Raleigh fabricator doing custom iron gates, iron and aluminum fence, railings and balconies.",
+        "source": "https://thumbtack.com/nc/raleigh/stairs-and-railings/fence-iron-fabrication-llc/service/535766356854128642"
+      },
+      {
+        "name": "Bill's Iron Shop Inc",
+        "area": "Durham (Glover Rd)",
+        "services": [
+          "Ornamental iron",
+          "Metal work"
+        ],
+        "summary": "Long-running Durham shop listed for ornamental metal work and sheet metal work.",
+        "source": "https://www.yellowpages.com/durham-nc/mip/bills-iron-shop-inc-458779526"
+      },
+      {
+        "name": "Tarheel Metal Craft",
+        "area": "Garner",
+        "services": [
+          "Ornamental iron",
+          "Steel fabrication"
+        ],
+        "summary": "Garner shop listed for ornamental metal work and steel fabrication, with more than 60 years in business per its listing.",
+        "source": "https://www.yellowpages.com/garner-nc/mip/tarheel-metal-craft-1927975"
+      },
+      {
+        "name": "Pickle Iron Company of Raleigh",
+        "area": "Raleigh (North Raleigh)",
+        "services": [
+          "Ornamental iron"
+        ],
+        "summary": "North Raleigh business listed for iron work and ornamental metal work.",
+        "source": "https://www.yellowpages.com/raleigh-nc/mip/pickle-iron-company-of-raleigh-1114267"
+      },
+      {
+        "name": "Decorative Iron Work",
+        "area": "Raleigh (Fayetteville Rd)",
+        "services": [
+          "Ornamental iron"
+        ],
+        "summary": "South Raleigh business listed for decorative iron work.",
+        "source": "https://www.yellowpages.com/raleigh-nc/mip/decorative-iron-work-536482424"
+      },
+      {
+        "name": "Wake Forest Welding & Iron Works",
+        "area": "Wake Forest",
+        "services": [
+          "Iron work",
+          "Welding"
+        ],
+        "summary": "Wake Forest shop listed for iron work and welding.",
+        "source": "https://www.yellowpages.com/wake-forest-nc/mip/wake-forest-welding-iron-works-4820072"
+      },
+      {
+        "name": "BAMPRO LLC",
+        "area": "Durham (Taylor St)",
+        "services": [
+          "Aluminum",
+          "Stairs",
+          "Iron work"
+        ],
+        "summary": "Durham business listed for iron work, aluminum products and stair building.",
+        "source": "https://www.yellowpages.com/durham-nc/mip/bampro-llc-497736612"
+      }
+    ]
+  },
+  {
+    "slug": "greenville-sc",
+    "city": "Greenville–Spartanburg",
+    "state": "SC",
+    "stateName": "South Carolina",
+    "metroLabel": "the Upstate",
+    "areas": [
+      "Greenville",
+      "Spartanburg",
+      "Greer",
+      "Simpsonville",
+      "Mauldin",
+      "Easley",
+      "Taylors",
+      "Boiling Springs",
+      "Piedmont",
+      "Travelers Rest"
+    ],
+    "intro": "Greenville and Spartanburg have several family ornamental iron shops that have been in business for decades, plus smaller fabricators in Easley, Taylors, Boiling Springs and the foothills. Typical work includes stair and porch railings, driveway and walk gates, wrought iron fence and pool fencing.",
+    "localNotes": [
+      "Greenville County's building code typically requires pool barriers at least 48 inches tall with self-closing, self-latching gates that open away from the pool, and openings small enough that a 4-inch ball can't pass through. Iron and aluminum pool fence should be built to that standard. Confirm with Greenville County Building Safety or your city before you buy.",
+      "The City of Greenville has preservation overlay districts where exterior changes go to its Design Review Board for a Certificate of Appropriateness, and Greenville County has its own Historic Preservation Commission. If your home is in a historic district, check before ordering a fence or railing.",
+      "Greenville, Spartanburg, Greer, Simpsonville and the other Upstate towns each set their own fence height and permit rules, and many newer subdivisions have HOA design rules. Check both before you pick a style or height."
+    ],
+    "partners": [],
+    "listings": [
+      {
+        "name": "Estate Wrought Iron Inc",
+        "area": "Greenville (Donkle Rd)",
+        "services": [
+          "Iron railings",
+          "Stair railings",
+          "Ornamental iron"
+        ],
+        "summary": "Greenville iron shop listed for stair railings and ornamental metal work, with close to 40 years in business per its listing.",
+        "source": "https://www.yellowpages.com/greenville-sc/mip/estate-wrought-iron-inc-5746869"
+      },
+      {
+        "name": "Wickliffe's Ornamental Iron Works Inc",
+        "area": "Greenville (Woodruff Rd)",
+        "services": [
+          "Ornamental iron",
+          "Gates",
+          "Accessibility railings"
+        ],
+        "summary": "Long-running Greenville ornamental iron shop listed for iron work, gates and accessibility work.",
+        "source": "https://www.yellowpages.com/greenville-sc/mip/wickliffes-ornamental-iron-works-inc-19113789"
+      },
+      {
+        "name": "Browning Ornamental Iron Plus Welding",
+        "area": "Greenville (Poinsett Hwy)",
+        "services": [
+          "Ornamental iron",
+          "Welding"
+        ],
+        "summary": "Greenville shop listed for ornamental iron work and welding.",
+        "source": "https://www.yellowpages.com/greenville-sc/mip/browning-ornamental-iron-plus-welding-8541864"
+      },
+      {
+        "name": "Frank's Ornamental Iron Works",
+        "area": "Greenville (Donaldson Rd)",
+        "services": [
+          "Ornamental iron",
+          "Fences"
+        ],
+        "summary": "Greenville business listed for ornamental metal work and fence installation.",
+        "source": "https://www.yellowpages.com/greenville-sc/mip/franks-ornamental-iron-works-2980912"
+      },
+      {
+        "name": "Southern Iron LLC",
+        "area": "Greenville",
+        "services": [
+          "Iron railings",
+          "Gates",
+          "Driveway gates",
+          "Fences"
+        ],
+        "summary": "Greenville welding and fabrication business doing wrought iron railings, gates, driveway gates, fencing and metal restoration.",
+        "source": "https://angi.com/companylist/us/sc/greenville/southern-iron-llc-reviews-11041795.htm"
+      },
+      {
+        "name": "Easley Ornamental Iron Works",
+        "area": "Easley",
+        "services": [
+          "Ornamental iron"
+        ],
+        "summary": "Easley business listed for ornamental iron work.",
+        "source": "https://www.yellowpages.com/easley-sc/mip/easley-ornamental-iron-works-6673450"
+      },
+      {
+        "name": "PMT Iron Works",
+        "area": "Taylors",
+        "services": [
+          "Gates",
+          "Steel fabrication"
+        ],
+        "summary": "Taylors shop listed for iron work, gates and steel fabrication.",
+        "source": "https://www.yellowpages.com/taylors-sc/mip/pmt-iron-works-481270537"
+      },
+      {
+        "name": "Accent Iron Works",
+        "area": "Boiling Springs",
+        "services": [
+          "Wrought iron",
+          "Gates",
+          "Fences"
+        ],
+        "summary": "Spartanburg County shop that fabricates and installs wrought iron, including gates.",
+        "source": "https://www.yellowpages.com/boiling-springs-sc/mip/accent-iron-works-505201214"
+      },
+      {
+        "name": "Heirloom Stair & Iron",
+        "area": "Campobello",
+        "services": [
+          "Stairs",
+          "Stair railings",
+          "Iron work"
+        ],
+        "summary": "Northern Spartanburg County stair builder listed for stairs, stair railings and iron work.",
+        "source": "https://www.yellowpages.com/campobello-sc/mip/heirloom-stair-iron-15285553"
+      },
+      {
+        "name": "Iron Man Wrought Iron Work",
+        "area": "Piedmont",
+        "services": [
+          "Wrought iron",
+          "Ornamental iron"
+        ],
+        "summary": "Piedmont business listed for wrought iron and ornamental iron work.",
+        "source": "https://www.yellowpages.com/piedmont-sc/mip/iron-man-wrought-iron-work-930662"
+      }
+    ]
   }
 ]

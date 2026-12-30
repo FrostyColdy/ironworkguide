@@ -24,8 +24,8 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 - [x] Tampa, FL
 - [x] Orlando, FL
 - [x] Nashville, TN
-- [ ] Raleigh–Durham, NC
-- [ ] Greenville–Spartanburg, SC
+- [x] Raleigh–Durham, NC
+- [x] Greenville–Spartanburg, SC
 - [ ] Charleston, SC
 - [ ] Savannah, GA
 - [ ] New Orleans, LA
@@ -75,8 +75,8 @@ Work top to bottom within each list. Tick `[x]` in the same pull request that ad
 - [x] Balcony railing cost
 - [x] Spiral staircase cost
 - [x] Gate opener cost (swing vs. slide, solar vs. hardwired)
-- [ ] Sliding driveway gate cost
-- [ ] Wrought iron gate cost (walk gates and garden gates)
+- [x] Sliding driveway gate cost
+- [x] Wrought iron gate cost (walk gates and garden gates)
 - [ ] Pool fence cost (aluminum and iron)
 - [ ] Window guard / security bar cost
 - [ ] Iron railing repair and restoration cost
